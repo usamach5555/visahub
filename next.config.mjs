@@ -35,6 +35,18 @@ const nextConfig = {
     ignoreBuildErrors: true,
   },
 
+  async redirects() {
+    // One host only: canonicals, sitemap and structured data use the apex domain.
+    return [
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "www.visaprocessinfo.com" }],
+        destination: "https://visaprocessinfo.com/:path*",
+        permanent: true,
+      },
+    ];
+  },
+
   async rewrites() {
     return [
       // /sitemap.xml -> sitemap index
