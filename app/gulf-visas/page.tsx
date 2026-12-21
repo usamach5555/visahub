@@ -57,15 +57,22 @@ const GROUPS: { title: string; blurb: string; slugs: string[] }[] = [
   {
     title: "Kuwait and Saudi Arabia",
     blurb: "Work visa status for Pakistani workers in Kuwait and the Umrah visa route through Nusuk.",
-    slugs: ["kuwait-work-visa-pakistanis-status-2026", "umrah-visa-nusuk-apply-directly"],
+    slugs: [
+      "kuwait-work-visa-pakistanis-status-2026",
+      "saudi-package-visa-pakistanis-what-is-known",
+      "saudi-family-entry-visa-skilled-workers-pakistani-expats",
+      "umrah-visa-nusuk-apply-directly",
+    ],
   },
   {
-    title: "Pakistani passport holders: related updates",
+    title: "Pakistani passport holders: UK, US and home services",
     blurb: "Home-country services and the latest on travel to Europe and the United States.",
     slugs: [
       "pak-id-online-passport-visa-services-overseas-pakistanis-2027",
       "eu-entry-exit-system-uae-advisory-airport-queues",
       "us-immigrant-visa-pause-ended-pakistan-visa-bond",
+      "us-spouse-immigrant-visa-pakistan-wait-time-2026",
+      "uk-visa-changes-january-2027-graduate-visa-settlement",
     ],
   },
 ];
