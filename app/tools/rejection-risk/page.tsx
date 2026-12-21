@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import { fitTitle, fitDescription } from "@/lib/seo";
 import RejectionRiskAnalyzer from "@/components/RejectionRiskAnalyzer";
 
 export const metadata: Metadata = {
-  title: "Visa Rejection Risk Analyzer — Assess Your Application Risk",
-  description: "Analyze your visa rejection risk before applying. Our tool identifies weak points in your application and provides specific strategies to reduce your chances of refusal.",
+  title: { absolute: fitTitle("Visa Rejection Risk Analyzer — Assess Your Application Risk | VisaProcessInfo") },
+  description: fitDescription("Analyze your visa rejection risk before applying. Our tool identifies weak points in your application and provides specific strategies to reduce your chances of refusal."),
   alternates: { canonical: "https://visaprocessinfo.com/tools/rejection-risk" },
 };
 
