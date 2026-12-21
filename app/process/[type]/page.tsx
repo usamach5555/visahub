@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { fitTitle, fitDescription } from "@/lib/seo";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import Image from "next/image";
@@ -23,8 +24,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const process = getProcessBySlug(type);
   if (!process) return {};
   return {
-    title: process.title,
-    description: process.metaDescription,
+    title: { absolute: fitTitle(`${process.title} | VisaProcessInfo`) },
+    description: fitDescription(process.metaDescription),
     alternates: { canonical: `https://visaprocessinfo.com/process/${process.slug}` },
   };
 }
