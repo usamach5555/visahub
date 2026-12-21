@@ -23,9 +23,9 @@ import { COUNTRIES_EXTENDED } from "@/data/countries-extended";
 import { faqSchema } from "@/lib/jsonld";
 
 export const metadata: Metadata = {
-  title: { absolute: "VisaProcessInfo — Visa & Immigration Guides for 127 Countries" },
+  title: { absolute: "VisaProcessInfo — Visa Guides for 127 Countries" },
   description:
-    "Your complete resource for study visas, work visas, tourist visas, and immigration guides for 127 countries worldwide. Step-by-step guides, fee breakdowns, and processing times — updated for 2026.",
+    "Study, work, tourist and immigration visa guides for 127 countries: step-by-step processes, fee breakdowns and processing times, updated for 2026.",
   alternates: { canonical: "https://visaprocessinfo.com" },
 };
 
