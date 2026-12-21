@@ -1088,4 +1088,83 @@ export const COUNTRY_GUIDES: EditorialArticle[] = [
       },
     ],
   },
+
+  {
+    slug: "qatar-free-visa-on-arrival-pakistan-india-thailand",
+    title: "Qatar Free Visa on Arrival for Pakistanis, Indians and Thais: What Is Confirmed (Dec 2026)",
+    metaDescription:
+      "Qatar's Ministry of Interior lists a free 30-day visa on arrival for Pakistani, Indian and Thai passport holders. The listed conditions, the Discover Qatar hotel rule, and what is still unconfirmed after the December entry-refusal reports.",
+    category: "country-guide",
+    publishedAt: "2026-12-21",
+    lastVerified: "2026-12-21",
+    readingTimeMinutes: 5,
+    tags: ["qatar visa", "qatar visa on arrival", "pakistan qatar visa", "discover qatar", "hayya"],
+    sources: [
+      { label: "Qatar offers free 30-day visa for Pakistani citizens — ARY News, 31 Oct 2026", url: "https://arynews.tv/qatar-offers-free-30-day-visa-for-pakistani-citizens" },
+      { label: "How to Get Qatar Free 30-Day Tourist Visa as a Pakistani — ProPakistani, 3 Nov 2026", url: "https://propakistani.pk/2026/11/03/how-to-get-qatar-free-30-day-tourist-visa-as-a-pakistani/" },
+      { label: "Qatar's Free Visa Entry turns into Nightmare for Pakistanis at Doha Airport — Daily Pakistan, 5 Dec 2026", url: "https://en.dailypakistan.com.pk/05-Dec-2026/qatars-free-visa-entry-turns-into-nightmare-for-pakistanis-at-doha-airport" },
+      { label: "Qatar suspends visa-on-arrival for Pakistani nationals — Wego, 6 Apr 2026", url: "https://blog.wego.com/qatar-suspends-visa-on-arrival-for-pakistani-nationals-amid-middle-east-crisis/" },
+    ],
+    sections: [
+      {
+        heading: "The short version",
+        body: `- Qatar's Ministry of Interior (MOI) lists a **free tourist visa on arrival for ordinary passport holders from Pakistan, India and Thailand**, for **up to 30 days or the length of the hotel booking**.\n- Pakistani media reported the facility on **31 October and 1 November 2026**, after Qatar had suspended visa on arrival for Pakistanis earlier in the year.\n- On **5 December 2026**, Pakistani media reported that some travellers were **refused entry at Doha** and that airlines were waiting for instructions. **We found no official MOI statement explaining this**, so treat the situation as unsettled.\n\nThis page is based on news reports of the MOI listing. Read the MOI notice yourself and ask your airline before you buy a ticket.`,
+      },
+      {
+        heading: "What happened, in order",
+        body: `| When | What was reported |\n|---|---|\n| April 2026 | Qatar temporarily suspended visa on arrival for Pakistanis during the regional crisis; Pakistanis had to get a visa in advance through the Hayya platform (Wego) |\n| 31 Oct – 3 Nov 2026 | Pakistani outlets reported that the MOI listed a free 30-day visa on arrival for Pakistanis, with four conditions (ARY News, ProPakistani) |\n| 5 Dec 2026 | Reports of refused entries at Doha; a Qatar Airways official was reportedly quoted as saying the matter was being handled between governments and had not reached airport immigration (Daily Pakistan) |`,
+      },
+      {
+        heading: "Conditions reported for the free visa",
+        body: `The conditions below come from news coverage of the MOI listing, and the three outlets do not all list the same items:\n\n- A **passport valid for at least three months** (Daily Pakistan). Older MOI wording quoted by airlines said six months, so **carry a passport with six months' validity** to be safe.\n- A **confirmed return ticket**.\n- **Valid health insurance** from an accredited provider.\n- A **confirmed hotel booking**. The MOI says the booking must be made through the **Discover Qatar** website; bookings made on other travel sites may not be accepted.\n\nThe stay may be limited to the dates of the hotel booking, which is why the maximum is "30 days *or* the hotel period".`,
+      },
+      {
+        heading: "What we could not confirm",
+        body: `ProPakistani notes that **another MOI page for Pakistani travellers** also mentions **proof of financial resources** and a **polio vaccination certificate** for people arriving directly from Pakistan. Daily Pakistan says the older arrangement required **QAR 5,000** in funds. We could not check which of these still apply to the new category.\n\nAlso unconfirmed: how many travellers were refused, why, and whether the facility is currently working at the airport. Wego's travel guide, last seen by us, still described the facility as suspended for Pakistanis, which shows how quickly the position has changed.`,
+      },
+      {
+        heading: "What to do before you book",
+        body: `1. Open the **Ministry of Interior's visa page** for your nationality and read the current conditions.\n2. Ask your **airline** whether it will board you on a visa-on-arrival basis. Airlines are responsible for checking entry documents and may refuse boarding.\n3. If you want certainty, check whether you can obtain a visa **in advance through the Hayya platform**, which was the route for Pakistanis during the suspension.\n4. Book the hotel through **Discover Qatar** and keep the confirmation, return ticket and insurance certificate printed or offline.\n5. Do not pay anyone who promises a guaranteed visa on arrival. Visa on arrival is a border decision.\n\nIndian and Thai travellers: reports say the visa on arrival for these nationalities does not look new, but the same Discover Qatar hotel rule is listed for them. Check your own conditions on the MOI page.`,
+      },
+    ],
+  },
+
+  {
+    slug: "dubai-residence-visa-renewal-grace-period-fines",
+    title: "Dubai Residence Visa Renewal 2026: Grace Period, Fines and the New WhatsApp Service",
+    metaDescription:
+      "How to renew a Dubai residence visa: the 60- and 180-day grace periods, the AED 50-a-day overstay fine, the Salama WhatsApp service started 7 December 2026, the medical test, and which reported 2026 changes are not yet confirmed.",
+    category: "country-guide",
+    publishedAt: "2026-12-21",
+    lastVerified: "2026-12-21",
+    readingTimeMinutes: 6,
+    tags: ["dubai visa renewal", "uae residence visa", "grace period", "overstay fine", "GDRFA", "salama"],
+    sources: [
+      { label: "Dubai Residence Visa Renewal in 2026: Fees, Process and New Rules — EGSH (commercial; cites GDRFA, ICP, Dubai Health)", url: "https://egsh.ae/insights/residence-visa-renewal-dubai" },
+      { label: "Dubai visa rules have changed: 8 major updates for 2026 — Time Out Dubai", url: "https://www.timeoutdubai.com/news/important-dubai-visa-updates-changes-2026" },
+      { label: "Federal Authority for Identity, Citizenship, Customs & Port Security (ICP)", url: "https://icp.gov.ae/en/" },
+    ],
+    sections: [
+      {
+        heading: "What is new",
+        body: `- **Salama on WhatsApp.** Since **7 December 2026**, Dubai residents and sponsors can renew or cancel a residence permit through the GDRFA's **Salama** service on WhatsApp (**04 313 9999**), for **eligible applications only**. Normal checks still apply, so approval is not automatic.\n- **Traffic fines first.** Time Out Dubai reported that residents renewing their residency are now prompted to **settle outstanding traffic fines** before completing the renewal.\n- **Unified Health Screening.** Dubai Health introduced it in **February 2026** for people who need both a residency medical fitness test and an occupational health exam.`,
+      },
+      {
+        heading: "Grace periods and the overstay fine",
+        body: `| Category | Grace period after expiry or cancellation |\n|---|---|\n| Private-sector employee, government employee, family member on a standard visa | 60 days |\n| Golden Visa and Green Visa holders | 180 days |\n\nThe fine is **AED 50 per day**, starting the day after the grace period ends. For example, if a visa expires on 1 March, the 60-day grace period ends on 30 April, and renewing on 20 April means **no overstay fine**. Ten chargeable days would cost AED 500.\n\nOther websites describe the grace periods differently, and some claim a grace period for *visit* visas was abolished. We could not confirm that against an official page, so check the GDRFA or ICP service page for your exact visa type.`,
+      },
+      {
+        heading: "Costs reported for a two-year renewal",
+        body: `EGSH, a commercial service provider that cites GDRFA, ICP and Dubai Health, lists these items (AED):\n\n| Item | Amount |\n|---|---|\n| GDRFA charges (residence fee, in-country fee, Knowledge and Innovation Dirhams, delivery) | 740 for 1 or 2 years; 840 for 3 years |\n| Emirates ID | 100 per year plus 100 smart service; 300 for two years |\n| Late Emirates ID fee | 20 per day after 30 days, capped at 1,000 |\n| Medical fitness test | 270 standard (24 working hours), 700 premium, 1,020 VIP |\n| Work permit renewal (two years, by employer category) | 250, 1,200 or 3,450 |\n\nTotals depend on your employer, visa type and the typing centre or app you use, so we are not printing a single total. Confirm each fee on the official service page before you pay.`,
+      },
+      {
+        heading: "Documents you usually need",
+        body: `- Passport copy and a recent photo with a white background.\n- Proof of **health insurance**.\n- A **medical fitness certificate** for applicants aged 18 and over. Children under 18 are exempt. The Dubai Health exam includes a blood test and a chest X-ray.\n- For Green Visa renewals, a passport valid for at least six months.\n- For family sponsorship: the sponsor's passport, residence permit and Emirates ID, **proof of income** (EGSH cites ICP for a minimum of AED 4,000, or AED 3,000 with employer-provided housing), housing proof, and marriage or birth certificates where needed.\n\nThe exact list depends on your visa category and can change, so use the GDRFA or ICP service page for your case.`,
+      },
+      {
+        heading: "Safe renewal checklist",
+        body: `1. Start **at least a month before expiry**, not after.\n2. Check and clear **traffic fines** first.\n3. Book the medical test and keep the certificate ready.\n4. Use the **official GDRFA/ICP channels or the Salama WhatsApp number** above. Type web addresses yourself and be careful with lookalike sites and unsolicited calls.\n5. Keep the new visa and Emirates ID record and check the expiry date on both.`,
+      },
+    ],
+  },
 ];
