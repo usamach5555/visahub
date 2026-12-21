@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import { fitTitle, fitDescription } from "@/lib/seo";
 import DocumentChecklistGenerator from "@/components/DocumentChecklistGenerator";
 
 export const metadata: Metadata = {
-  title: "Visa Document Checklist Generator — Complete Visa Documents List",
-  description: "Generate a complete visa document checklist for any country and visa type. Track your progress, print or download your personalized checklist. Never miss a required document again.",
+  title: { absolute: fitTitle("Visa Document Checklist Generator — Complete Visa Documents List | VisaProcessInfo") },
+  description: fitDescription("Generate a complete visa document checklist for any country and visa type. Track your progress, print or download your personalized checklist. Never miss a required document again."),
   alternates: { canonical: "https://visaprocessinfo.com/tools/document-checklist" },
 };
 
