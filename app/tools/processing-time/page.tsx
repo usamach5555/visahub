@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import { fitTitle, fitDescription } from "@/lib/seo";
 import ProcessingTimeEstimator from "@/components/ProcessingTimeEstimator";
 
 export const metadata: Metadata = {
-  title: "Visa Processing Time Estimator — How Long Will Your Visa Take?",
-  description: "Estimate your visa processing time for any country. See a full timeline from document preparation to decision, including embassy processing times for study, work, tourist, and business visas.",
+  title: { absolute: fitTitle("Visa Processing Time Estimator — How Long Will Your Visa Take? | VisaProcessInfo") },
+  description: fitDescription("Estimate your visa processing time for any country. See a full timeline from document preparation to decision, including embassy processing times for study, work, tourist, and business visas."),
   alternates: { canonical: "https://visaprocessinfo.com/tools/processing-time" },
 };
 

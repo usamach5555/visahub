@@ -1,4 +1,5 @@
 import { CountryExtended, VISA_TYPE_LABELS, VISA_TYPES_EXTENDED, type VisaTypeExtended } from "@/data/countries-extended";
+import { fitTitle, fitDescription } from "@/lib/seo";
 import type { PageType } from "@/lib/slug-parser";
 import { COUNTRY_OVERRIDES } from "@/lib/country-specific-content";
 import { CURATED_COMBOS } from "@/lib/index-policy";
@@ -2211,6 +2212,9 @@ export function generatePageContent(
       metaTitle = `${country.name} Visa Guide ${yr} | VisaProcessInfo`;
       metaDescription = `${country.name} visa information and guides for ${yr}.`;
   }
+
+  metaTitle = fitTitle(metaTitle);
+  metaDescription = fitDescription(metaDescription);
 
   // Append extra sections and official sources section if override provides them
   if (override?.extraSections?.length) {

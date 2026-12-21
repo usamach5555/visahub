@@ -56,6 +56,7 @@ export function getAllSitemapEntries(): SitemapEntry[] {
 
   const staticPages: SitemapEntry[] = [
     { url: BASE,                                     lastModified: CONTENT_LAST_VERIFIED, changeFrequency: "weekly",  priority: 1.00 },
+    { url: `${BASE}/gulf-visas`,                     lastModified: "2026-12-21", changeFrequency: "weekly",  priority: 0.88 },
     { url: `${BASE}/tools`,                          lastModified: CONTENT_LAST_VERIFIED, changeFrequency: "monthly", priority: 0.88 },
     { url: `${BASE}/tools/eligibility-checker`,      lastModified: CONTENT_LAST_VERIFIED, changeFrequency: "monthly", priority: 0.85 },
     { url: `${BASE}/tools/cost-calculator`,          lastModified: CONTENT_LAST_VERIFIED, changeFrequency: "monthly", priority: 0.85 },

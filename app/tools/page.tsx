@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import { fitTitle, fitDescription } from "@/lib/seo";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Free Visa Tools — Calculator, Eligibility Checker, Document Checklist & More",
-  description: "Free visa application tools: cost calculator, eligibility checker, processing time estimator, document checklist generator, country comparison tool, and rejection risk analyzer. Everything you need to prepare your visa application.",
+  title: { absolute: fitTitle("Free Visa Tools — Calculator, Eligibility Checker, Document Checklist & More | VisaProcessInfo") },
+  description: fitDescription("Free visa application tools: cost calculator, eligibility checker, processing time estimator, document checklist generator, country comparison tool, and rejection risk analyzer. Everything you need to prepare your visa application."),
   alternates: { canonical: "https://visaprocessinfo.com/tools" },
 };
 

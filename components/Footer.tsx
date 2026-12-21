@@ -139,6 +139,7 @@ export default function Footer() {
               <li><Link href="/about" className="text-sm text-gray-400 hover:text-white transition-colors py-1.5 block">About Us</Link></li>
               <li><Link href="/editorial-policy" className="text-sm text-gray-400 hover:text-white transition-colors py-1.5 block">Editorial Policy</Link></li>
               <li><Link href="/guides" className="text-sm text-gray-400 hover:text-white transition-colors py-1.5 block">Expert Visa Guides</Link></li>
+              <li><Link href="/gulf-visas" className="text-sm text-gray-400 hover:text-white transition-colors py-1.5 block">Gulf Visa Updates</Link></li>
               <li><Link href="/contact" className="text-sm text-gray-400 hover:text-white transition-colors py-1.5 block">Contact &amp; Feedback</Link></li>
             </ul>
 

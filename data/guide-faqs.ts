@@ -1,0 +1,266 @@
+/**
+ * Short FAQs for the news-style guides. Each answer repeats only what the
+ * matching guide already states and sources; nothing here adds new claims.
+ */
+export interface GuideFaq {
+  question: string;
+  answer: string;
+}
+
+export const GUIDE_FAQS: Record<string, GuideFaq[]> = {
+  "qatar-free-visa-on-arrival-pakistan-india-thailand": [
+    {
+      question: "Is the free Qatar visa on arrival open for Pakistanis in December 2026?",
+      answer:
+        "Qatar's Ministry of Interior lists a free tourist visa on arrival of up to 30 days for Pakistani, Indian and Thai passport holders. Pakistani media reported on 5 December 2026 that some travellers were refused entry at Doha, and we found no official statement explaining it, so confirm with your airline before you travel.",
+    },
+    {
+      question: "What conditions apply to the free visa on arrival?",
+      answer:
+        "Reports list a passport valid for at least three months (older wording said six), a confirmed return ticket, valid health insurance and a confirmed hotel booking made through the Discover Qatar website. The stay may be limited to the hotel booking dates.",
+    },
+    {
+      question: "Do Pakistanis need QAR 5,000 or a polio certificate?",
+      answer:
+        "That was reported for the older arrangement, and one Ministry of Interior page for Pakistani travellers also mentions financial proof and a polio certificate for people flying directly from Pakistan. We could not confirm which apply to the new category, so check the Ministry page.",
+    },
+  ],
+  "dubai-residence-visa-renewal-grace-period-fines": [
+    {
+      question: "How long is the grace period after a Dubai residence visa expires?",
+      answer:
+        "Secondary guides citing GDRFA give 60 days for private-sector employees, government employees and family members on a standard visa, and 180 days for Golden Visa and Green Visa holders. Check the GDRFA service page for your exact visa type.",
+    },
+    {
+      question: "How much is the overstay fine in Dubai?",
+      answer:
+        "The reported fine is AED 50 per day, starting the day after the grace period ends. Renewing inside the grace period means no overstay fine.",
+    },
+    {
+      question: "Can I renew a Dubai residence visa on WhatsApp?",
+      answer:
+        "Since 7 December 2026, Dubai residents and sponsors can renew or cancel a residence permit through GDRFA's Salama service on WhatsApp (04 313 9999) for eligible applications only. Normal checks still apply.",
+    },
+  ],
+  "uae-visit-visa-pakistan-status-december-2026": [
+    {
+      question: "Is there a UAE visa ban on Pakistanis?",
+      answer:
+        "Both governments have repeatedly said there is no official ban, and we found no published UAE policy. Applicants nevertheless report delays, extra screening and many refusals.",
+    },
+    {
+      question: "How do Pakistanis apply for a UAE visit visa?",
+      answer:
+        "Reports say visit visas resumed around 1 to 2 August 2026 for applicants using registered travel agents, or a sponsor in the UAE. Individual applicants generally cannot apply on their own for an ordinary visit visa.",
+    },
+    {
+      question: "Are UAE transit visas available to Pakistanis?",
+      answer:
+        "On 11 December 2026 Emirates support reportedly told a passenger that UAE immigration was not issuing the visa Pakistani nationals need for a Dubai stopover. This is a secondhand report, and no formal announcement has been found.",
+    },
+  ],
+  "eu-entry-exit-system-uae-advisory-airport-queues": [
+    {
+      question: "What did the UAE advise travellers to Europe on 21 December 2026?",
+      answer:
+        "The UAE Ministry of Foreign Affairs advised citizens and residents travelling to Europe to allow extra airport time because of the EU's new biometric border checks, which could cause long queues and missed connections.",
+    },
+    {
+      question: "What does the Entry/Exit System collect?",
+      answer:
+        "According to the report, it replaces manual passport stamping for eligible non-EU travellers with digital records, collecting facial images and fingerprints at first registration and verifying them on later entries and exits.",
+    },
+    {
+      question: "How can I avoid missing my connection in Europe?",
+      answer:
+        "The advice is to arrive early, be ready for biometric registration on your first entry, avoid tight connections at the first Schengen airport and monitor airline and airport updates. A single protected ticket is safer than separate tickets.",
+    },
+  ],
+  "kuwait-work-visa-pakistanis-status-2026": [
+    {
+      question: "Is Kuwait work visa open for Pakistanis?",
+      answer:
+        "Pakistan's government said in May 2025 that Kuwait lifted its 19-year visa ban and resumed work, family, visit, dependent, tourist and commercial visas. A labour agreement was reportedly under preparation, and we found no confirmation that it has been signed.",
+    },
+    {
+      question: "How do I get a Kuwait work visa?",
+      answer:
+        "A registered Kuwaiti employer requests the work permit through the Public Authority for Manpower (PAM), and you complete the medical and document steps. You cannot simply buy a work visa from an agent.",
+    },
+    {
+      question: "How can I avoid Kuwait visa scams?",
+      answer:
+        "Be cautious of visit visas sold as work visas, guaranteed visas or jobs, large payments before a written offer, agents holding your passport, and special quota claims. Report suspect agents to the Bureau of Emigration and Overseas Employment.",
+    },
+  ],
+  "us-immigrant-visa-pause-ended-pakistan-visa-bond": [
+    {
+      question: "Is the US immigrant visa pause for Pakistan still in effect?",
+      answer:
+        "The State Department reportedly said the pause, which began on 21 January 2026 for 75 countries including Pakistan, was no longer in effect as of 21 August 2026 after a court ruling. Normal eligibility, vetting and public-charge checks still apply.",
+    },
+    {
+      question: "Does the US visa bond apply to Pakistanis?",
+      answer:
+        "Dawn and the Express Tribune reported that Pakistan is not on the list of 50 countries covered by the permanent visa bond programme, which can require a refundable bond of $10,000 to $20,000 for B-1 and B-2 visas. Check again before you apply, since lists can change.",
+    },
+    {
+      question: "Were tourist and student visas affected by the pause?",
+      answer:
+        "No. The pause applied to immigrant visas. Non-immigrant visas such as tourist, student and work visas were not part of it.",
+    },
+  ],
+  "pak-id-online-passport-visa-services-overseas-pakistanis-2027": [
+    {
+      question: "When do online passport and visa services start for overseas Pakistanis?",
+      answer:
+        "Interior Minister Mohsin Naqvi announced that passport, NICOP and visa services will be available through the Pak ID platform from 1 January 2027.",
+    },
+    {
+      question: "What are the fees and steps?",
+      answer:
+        "The announcement did not give eligibility, fees or step-by-step procedures, so treat the details as announced but not yet confirmed until NADRA publishes them.",
+    },
+    {
+      question: "Should I pay agents for priority NICOP or passport appointments?",
+      answer:
+        "NADRA warned against private firms selling preferential appointments, said it has authorised none, and urged people to use official offices and platforms such as Pak ID.",
+    },
+  ],
+  "qatar-family-residence-visa-salary-documents-2026": [
+    {
+      question: "What salary do I need to sponsor my family in Qatar?",
+      answer:
+        "Secondary guides report QAR 10,000 a month, or QAR 6,000 if your employer provides family housing shown in your contract, plus a valid Qatar ID and a technical, specialised or non-labour profession. Confirm on Metrash.",
+    },
+    {
+      question: "How do I apply for a Qatar family residence visa?",
+      answer:
+        "Apply through the Metrash app or Ministry of Interior e-services. After arrival the family completes a medical test, biometrics and Qatar ID issuance.",
+    },
+    {
+      question: "What is the difference between a family residence visa and a family visit visa?",
+      answer:
+        "A residence visa lets the family live in Qatar and leads to a Qatar ID. A visit visa is for a short stay, does not give a Qatar ID and does not allow work.",
+    },
+  ],
+  "qatar-visit-visa-hayya-family-visit-companion": [
+    {
+      question: "How do I apply for a Qatar family visit visa?",
+      answer:
+        "A resident can apply online through Metrash or the Ministry of Interior website: Visa, Issue Visa, Family Visit, Family Visit Application. Each person, including infants, needs their own visa and health insurance.",
+    },
+    {
+      question: "How much is the Qatar family visit visa fee?",
+      answer:
+        "Qatar Living says official family-visit sources do not publish the government fee, so we do not quote one. Check the amount shown in the Ministry service when you apply.",
+    },
+    {
+      question: "What is the Qatar A4 companion visa?",
+      answer:
+        "Outlets report it is for companions of GCC citizens, applied for online through Hayya with a non-refundable QAR 100 fee and no embassy visit.",
+    },
+  ],
+  "dubai-family-visa-sponsorship-salary-documents-2026": [
+    {
+      question: "What salary is needed to sponsor family in Dubai?",
+      answer:
+        "Guides citing the UAE Government portal, ICP and GDRFA Dubai give AED 4,000 a month, or AED 3,000 if your employer provides accommodation, plus a valid residence visa, Emirates ID and suitable housing. Confirm on the GDRFA or ICP page.",
+    },
+    {
+      question: "Who can I sponsor?",
+      answer:
+        "A spouse and children (guides say unmarried daughters of any age and sons under 25). Parents follow a separate, stricter route in Dubai, reported to need a salary of at least AED 10,000.",
+    },
+    {
+      question: "How long can a dependant's visa last?",
+      answer:
+        "Guides report 1, 2 or 3 years, and never beyond the sponsor's own residence permit.",
+    },
+  ],
+  "uae-freelance-visa-azad-visa-explained-2026": [
+    {
+      question: "Is there an official azad visa in the UAE?",
+      answer:
+        "No. Azad visa is a popular term for a visa not tied to a real employer, not an official UAE category. Working on a visit visa is a violation. The lawful route is a freelance permit with a matching residence visa.",
+    },
+    {
+      question: "How much does a freelance visa cost in Dubai?",
+      answer:
+        "Reported figures for Dubai's GoFreelance route are a permit of AED 7,500 a year plus about AED 20 in fees, an establishment card of about AED 2,000 and a two-year visa of about AED 5,042. First-year totals are quoted between about AED 9,000 and AED 20,000.",
+    },
+    {
+      question: "Do I need an NOC to freelance in the UAE?",
+      answer:
+        "If you are currently employed in the UAE, guides say you generally need a No Objection Certificate from your sponsor before you freelance legally.",
+    },
+  ],
+  "uk-visa-changes-january-2027-graduate-visa-settlement": [
+    {
+      question: "How long is the UK Graduate visa from 2027?",
+      answer:
+        "The standard Graduate visa falls from two years to 18 months for applications from 1 January 2027. PhD graduates keep 36 months. The government has said it intends to restore 36 months for graduates of high-performing universities, but no date is set.",
+    },
+    {
+      question: "Does Skilled Worker settlement really take 10 years?",
+      answer:
+        "From 27 January 2027 the standard wait for indefinite leave to remain rises from five to 10 years for many Skilled Worker holders. Reported exemptions include people earning at least £50,271 from their sponsor, eligible public service professionals and some existing care workers.",
+    },
+    {
+      question: "Did the family visa income threshold change?",
+      answer:
+        "No. From 4 January 2027 decision-makers can check that the employment and income used as evidence are genuine, but the financial threshold itself is unchanged.",
+    },
+  ],
+  "saudi-package-visa-pakistanis-what-is-known": [
+    {
+      question: "What is the Saudi Package Visa?",
+      answer:
+        "A pilot announced by the Saudi Tourism Authority on 7 July 2026 that lets eligible travellers book flights, accommodation and a tourist visa in one purchase through qualified travel providers.",
+    },
+    {
+      question: "Can Pakistanis use the Package Visa?",
+      answer:
+        "Arab News does not say whether Pakistani passport holders qualify automatically, and it names no approved providers. Confirm eligibility with the provider and Saudi tourism channels before paying.",
+    },
+    {
+      question: "How much does the Package Visa cost?",
+      answer:
+        "ProPakistani reported a minimum of SAR 4,000 per adult for the first two days, SAR 1,000 per extra day, and SAR 402.21 for the visa fee and insurance. Arab News did not state prices, so treat these figures as reported, not confirmed.",
+    },
+  ],
+  "saudi-family-entry-visa-skilled-workers-pakistani-expats": [
+    {
+      question: "Who can a skilled worker bring to Saudi Arabia under the new measure?",
+      answer:
+        "The report lists the worker's spouse, sons younger than 25 and unmarried daughters. It does not say whether parents or other relatives are included.",
+    },
+    {
+      question: "Is the visa processed together with the worker's own visa?",
+      answer:
+        "Yes. Family entry visas are processed alongside the worker's employment visa, so the family does not wait until the worker has arrived. Residency formalities are completed after entry under existing rules.",
+    },
+    {
+      question: "How do I apply, and what does it cost?",
+      answer:
+        "The report does not give application steps, fees or processing times, and does not define skilled. Ask your employer and check the Ministry of Interior's official channels.",
+    },
+  ],
+  "us-spouse-immigrant-visa-pakistan-wait-time-2026": [
+    {
+      question: "How long is the US spouse visa wait for Pakistanis?",
+      answer:
+        "Dawn reported in December 2026 that the embassy was scheduling interviews for immediate relatives whose documents were completed in September 2025, not counting petition approval time. The columnist advises preparing for two years or more, which is her estimate.",
+    },
+    {
+      question: "What did the court order?",
+      answer:
+        "Dawn reports a federal judge ruled the January 2026 immigrant visa freeze illegal in August, and in early December ordered the State Department to take all reasonable steps to reconsider affected applications by 19 March 2027.",
+    },
+    {
+      question: "Are spousal visas subject to annual quotas?",
+      answer:
+        "No. Dawn notes that spousal immigrant visas remain exempt from annual quotas, and petitions can still be filed.",
+    },
+  ],
+};

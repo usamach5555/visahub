@@ -1088,4 +1088,605 @@ export const COUNTRY_GUIDES: EditorialArticle[] = [
       },
     ],
   },
+
+  {
+    slug: "qatar-free-visa-on-arrival-pakistan-india-thailand",
+    title: "Qatar Free Visa on Arrival for Pakistanis: What Is Confirmed",
+    metaDescription:
+      "Qatar's Ministry of Interior lists a free 30-day visa on arrival for Pakistani, Indian and Thai passport holders. The listed conditions, the Discover Qatar hotel rule, and what is still unconfirmed after the December entry-refusal reports.",
+    category: "country-guide",
+    publishedAt: "2026-12-21",
+    lastVerified: "2026-12-21",
+    readingTimeMinutes: 5,
+    tags: ["qatar visa", "qatar visa on arrival", "pakistan qatar visa", "discover qatar", "hayya"],
+    sources: [
+      { label: "Qatar offers free 30-day visa for Pakistani citizens — ARY News, 31 Oct 2026", url: "https://arynews.tv/qatar-offers-free-30-day-visa-for-pakistani-citizens" },
+      { label: "How to Get Qatar Free 30-Day Tourist Visa as a Pakistani — ProPakistani, 3 Nov 2026", url: "https://propakistani.pk/2026/11/03/how-to-get-qatar-free-30-day-tourist-visa-as-a-pakistani/" },
+      { label: "Qatar's Free Visa Entry turns into Nightmare for Pakistanis at Doha Airport — Daily Pakistan, 5 Dec 2026", url: "https://en.dailypakistan.com.pk/05-Dec-2026/qatars-free-visa-entry-turns-into-nightmare-for-pakistanis-at-doha-airport" },
+      { label: "Qatar suspends visa-on-arrival for Pakistani nationals — Wego, 6 Apr 2026", url: "https://blog.wego.com/qatar-suspends-visa-on-arrival-for-pakistani-nationals-amid-middle-east-crisis/" },
+    ],
+    sections: [
+      {
+        heading: "The short version",
+        body: `- Qatar's Ministry of Interior (MOI) lists a **free tourist visa on arrival for ordinary passport holders from Pakistan, India and Thailand**, for **up to 30 days or the length of the hotel booking**.\n- Pakistani media reported the facility on **31 October and 1 November 2026**, after Qatar had suspended visa on arrival for Pakistanis earlier in the year.\n- On **5 December 2026**, Pakistani media reported that some travellers were **refused entry at Doha** and that airlines were waiting for instructions. **We found no official MOI statement explaining this**, so treat the situation as unsettled.\n\nThis page is based on news reports of the MOI listing. Read the MOI notice yourself and ask your airline before you buy a ticket.`,
+      },
+      {
+        heading: "What happened, in order",
+        body: `| When | What was reported |\n|---|---|\n| April 2026 | Qatar temporarily suspended visa on arrival for Pakistanis during the regional crisis; Pakistanis had to get a visa in advance through the Hayya platform (Wego) |\n| 31 Oct – 3 Nov 2026 | Pakistani outlets reported that the MOI listed a free 30-day visa on arrival for Pakistanis, with four conditions (ARY News, ProPakistani) |\n| 5 Dec 2026 | Reports of refused entries at Doha; a Qatar Airways official was reportedly quoted as saying the matter was being handled between governments and had not reached airport immigration (Daily Pakistan) |`,
+      },
+      {
+        heading: "Conditions reported for the free visa",
+        body: `The conditions below come from news coverage of the MOI listing, and the three outlets do not all list the same items:\n\n- A **passport valid for at least three months** (Daily Pakistan). Older MOI wording quoted by airlines said six months, so **carry a passport with six months' validity** to be safe.\n- A **confirmed return ticket**.\n- **Valid health insurance** from an accredited provider.\n- A **confirmed hotel booking**. The MOI says the booking must be made through the **Discover Qatar** website; bookings made on other travel sites may not be accepted.\n\nThe stay may be limited to the dates of the hotel booking, which is why the maximum is "30 days or the hotel period".`,
+      },
+      {
+        heading: "What we could not confirm",
+        body: `ProPakistani notes that **another MOI page for Pakistani travellers** also mentions **proof of financial resources** and a **polio vaccination certificate** for people arriving directly from Pakistan. Daily Pakistan says the older arrangement required **QAR 5,000** in funds. We could not check which of these still apply to the new category.\n\nAlso unconfirmed: how many travellers were refused, why, and whether the facility is currently working at the airport. Wego's travel guide, last seen by us, still described the facility as suspended for Pakistanis, which shows how quickly the position has changed.`,
+      },
+      {
+        heading: "What to do before you book",
+        body: `1. Open the **Ministry of Interior's visa page** for your nationality and read the current conditions.\n2. Ask your **airline** whether it will board you on a visa-on-arrival basis. Airlines are responsible for checking entry documents and may refuse boarding.\n3. If you want certainty, check whether you can obtain a visa **in advance through the Hayya platform**, which was the route for Pakistanis during the suspension.\n4. Book the hotel through **Discover Qatar** and keep the confirmation, return ticket and insurance certificate printed or offline.\n5. Do not pay anyone who promises a guaranteed visa on arrival. Visa on arrival is a border decision.\n\nIndian and Thai travellers: reports say the visa on arrival for these nationalities does not look new, but the same Discover Qatar hotel rule is listed for them. Check your own conditions on the MOI page.`,
+      },
+    ],
+  },
+
+  {
+    slug: "dubai-residence-visa-renewal-grace-period-fines",
+    title: "Dubai Residence Visa Renewal 2026: Grace Period and Fines",
+    metaDescription:
+      "How to renew a Dubai residence visa: the 60- and 180-day grace periods, the AED 50-a-day overstay fine, the Salama WhatsApp service started 7 December 2026, the medical test, and which reported 2026 changes are not yet confirmed.",
+    category: "country-guide",
+    publishedAt: "2026-12-21",
+    lastVerified: "2026-12-21",
+    readingTimeMinutes: 6,
+    tags: ["dubai visa renewal", "uae residence visa", "grace period", "overstay fine", "GDRFA", "salama"],
+    sources: [
+      { label: "Dubai Residence Visa Renewal in 2026: Fees, Process and New Rules — EGSH (commercial; cites GDRFA, ICP, Dubai Health)", url: "https://egsh.ae/insights/residence-visa-renewal-dubai" },
+      { label: "Dubai visa rules have changed: 8 major updates for 2026 — Time Out Dubai", url: "https://www.timeoutdubai.com/news/important-dubai-visa-updates-changes-2026" },
+      { label: "Federal Authority for Identity, Citizenship, Customs & Port Security (ICP)", url: "https://icp.gov.ae/en/" },
+    ],
+    sections: [
+      {
+        heading: "What is new",
+        body: `- **Salama on WhatsApp.** Since **7 December 2026**, Dubai residents and sponsors can renew or cancel a residence permit through the GDRFA's **Salama** service on WhatsApp (**04 313 9999**), for **eligible applications only**. Normal checks still apply, so approval is not automatic.\n- **Traffic fines first.** Time Out Dubai reported that residents renewing their residency are now prompted to **settle outstanding traffic fines** before completing the renewal.\n- **Unified Health Screening.** Dubai Health introduced it in **February 2026** for people who need both a residency medical fitness test and an occupational health exam.`,
+      },
+      {
+        heading: "Grace periods and the overstay fine",
+        body: `| Category | Grace period after expiry or cancellation |\n|---|---|\n| Private-sector employee, government employee, family member on a standard visa | 60 days |\n| Golden Visa and Green Visa holders | 180 days |\n\nThe fine is **AED 50 per day**, starting the day after the grace period ends. For example, if a visa expires on 1 March, the 60-day grace period ends on 30 April, and renewing on 20 April means **no overstay fine**. Ten chargeable days would cost AED 500.\n\nOther websites describe the grace periods differently, and some claim a grace period for *visit* visas was abolished. We could not confirm that against an official page, so check the GDRFA or ICP service page for your exact visa type.`,
+      },
+      {
+        heading: "Costs reported for a two-year renewal",
+        body: `EGSH, a commercial service provider that cites GDRFA, ICP and Dubai Health, lists these items (AED):\n\n| Item | Amount |\n|---|---|\n| GDRFA charges (residence fee, in-country fee, Knowledge and Innovation Dirhams, delivery) | 740 for 1 or 2 years; 840 for 3 years |\n| Emirates ID | 100 per year plus 100 smart service; 300 for two years |\n| Late Emirates ID fee | 20 per day after 30 days, capped at 1,000 |\n| Medical fitness test | 270 standard (24 working hours), 700 premium, 1,020 VIP |\n| Work permit renewal (two years, by employer category) | 250, 1,200 or 3,450 |\n\nTotals depend on your employer, visa type and the typing centre or app you use, so we are not printing a single total. Confirm each fee on the official service page before you pay.`,
+      },
+      {
+        heading: "Documents you usually need",
+        body: `- Passport copy and a recent photo with a white background.\n- Proof of **health insurance**.\n- A **medical fitness certificate** for applicants aged 18 and over. Children under 18 are exempt. The Dubai Health exam includes a blood test and a chest X-ray.\n- For Green Visa renewals, a passport valid for at least six months.\n- For family sponsorship: the sponsor's passport, residence permit and Emirates ID, **proof of income** (EGSH cites ICP for a minimum of AED 4,000, or AED 3,000 with employer-provided housing), housing proof, and marriage or birth certificates where needed.\n\nThe exact list depends on your visa category and can change, so use the GDRFA or ICP service page for your case.`,
+      },
+      {
+        heading: "Safe renewal checklist",
+        body: `1. Start **at least a month before expiry**, not after.\n2. Check and clear **traffic fines** first.\n3. Book the medical test and keep the certificate ready.\n4. Use the **official GDRFA/ICP channels or the Salama WhatsApp number** above. Type web addresses yourself and be careful with lookalike sites and unsolicited calls.\n5. Keep the new visa and Emirates ID record and check the expiry date on both.`,
+      },
+    ],
+  },
+
+  {
+    slug: "uae-visit-visa-pakistan-status-december-2026",
+    title: "UAE Visit Visa for Pakistanis: Open or Not? (Dec 2026)",
+    metaDescription:
+      "Visit visas for Pakistani passport holders reopened through registered UAE travel agents in August 2026, but refusals stay high and Emirates reportedly told a passenger transit visas are not being issued. What is confirmed and what is not.",
+    category: "country-guide",
+    publishedAt: "2026-12-21",
+    lastVerified: "2026-12-21",
+    readingTimeMinutes: 6,
+    tags: ["uae visa pakistan", "dubai visit visa pakistan", "uae visa ban", "transit visa", "pakistani passport"],
+    sources: [
+      { label: "UAE Restarts Visit Visas for Pakistanis — ProPakistani, 2 Aug 2026", url: "https://propakistani.pk/2026/08/02/uae-restarts-visit-visas-for-pakistanis/" },
+      { label: "Pakistan dismisses reports of UAE visa restriction — VisaVerge, Sept 2026", url: "https://www.visaverge.com/uae/pakistan-dismisses-reports-of-uae-visa-restriction-on-pakistanis-says-foreign-office-spokesperson/" },
+      { label: "UAE not issuing transit visas to Pakistanis, Emirates tells passenger — The Thursday Times, 11 Dec 2026", url: "https://thursdaytimes.com/2026/12/11/news/international/uae-not-issuing-transit-visas-to-pakistanis-emirates/" },
+      { label: "UAE Visit Visas for Pakistanis: What Is Open and What Is Not — Pakistan Era, 14 Aug 2026", url: "https://pakera.pk/uae-visit-visa-pakistan-position/" },
+    ],
+    sections: [
+      {
+        heading: "Quick answer",
+        body: `**Yes, UAE visit visas for Pakistani passport holders are being issued, but not easily, and not through a published UAE rule.**\n\n- Visit visas were **reported reopened on about 1–2 August 2026** for Pakistanis applying through **registered travel agencies**, according to travel-industry representatives and a UAE embassy official quoted by Pakistani media.\n- Both governments have repeatedly said there is **no official ban**. Applicants nevertheless report long delays, extra screening and many refusals.\n- On **11 December 2026**, Emirates support reportedly told a passenger that UAE immigration was **not issuing transit visas to Pakistani nationals**, so a Dubai Connect stopover was unavailable. That message is **secondhand** and no formal announcement has been found.`,
+      },
+      {
+        heading: "Timeline of what was reported",
+        body: `| Date | What happened | Source type |\n|---|---|---|\n| May 2026 | The Pakistani government told the Senate there was no evidence Pakistanis were being specifically targeted | Government statement, reported by media |\n| 1–2 Aug 2026 | Visit visas reported resumed through registered agents; family applications reported to do better than solo ones | Travel agents and a UAE embassy official |\n| 10 Sep 2026 | Pakistan's Foreign Office spokesperson said the UAE was still issuing visas and no official ban existed | Foreign Office briefing |\n| 10–11 Dec 2026 | Pakistan's Parliamentary Affairs Minister told the National Assembly the situation had become difficult and was "not limited to Pakistanis"; Emirates reportedly said transit visas were not being issued | Minister's statement; passenger's post |`,
+      },
+      {
+        heading: "How people are applying",
+        body: `Reports say Pakistanis generally cannot apply on their own for an ordinary visit visa. The usual routes are:\n\n- a **registered travel agent** in Pakistan, or\n- a **sponsor** in the UAE, such as a resident relative.\n\nFactors that were reported to help: a **solid bank statement**, a **previous travel history**, a **sponsor**, and **travelling with family**. Reports do not give a full official document list and fee amounts vary by agent, so ask for an itemised quote and the official application reference.\n\nA visit visa **is not permission to work**. Working on one is a violation and leaves a worker without the protections of registered overseas employment.`,
+      },
+      {
+        heading: "What the governments have said",
+        body: `Pakistan's Foreign Office spokesperson said on 10 September 2026 that delays and extra screening were **not a blanket stop**. He cited his own five-year averages: about **7,000–8,000** Pakistanis repatriated from the UAE per year against about **40,000–50,000** employed with UAE visas. These figures are his and were not independently verified.\n\nOn 10 December, the Parliamentary Affairs Minister said the UAE situation had become difficult since the regional war involving Iran, that security concerns affected nationals of several countries, and that the Foreign Ministry was in contact with the UAE government. We found **no published UAE policy** setting out any restriction.`,
+      },
+      {
+        heading: "What is still unconfirmed",
+        body: `- Whether any restriction exists on **transit** visas only, or on all visa types. The Thursday Times could not establish this.\n- **Refusal rates.** Agents say they are high, but no figures were published.\n- The **exact reopening date** and the full document list.\n- Any **official UAE confirmation** on a public page. The position comes from announcements and visa-sector reports, which agent-run sites may present with a commercial interest.`,
+      },
+      {
+        heading: "How to protect your money and your trip",
+        body: `1. **Do not pay for a visa you cannot verify.** Ask your agent for the application number and check the visa status on the official UAE immigration channels once issued.\n2. **Avoid non-refundable tickets and hotels** until the visa is in your hands.\n3. If you plan a **stopover in Dubai on a Pakistani passport**, ask the airline in writing whether the transit or stopover product is available for your passport before you book.\n4. Do not work on a visit visa. If you want a job in the UAE, use the registered overseas-employment route.\n5. Re-check before each trip. This position has changed several times in 2026.`,
+      },
+    ],
+  },
+
+  {
+    slug: "eu-entry-exit-system-uae-advisory-airport-queues",
+    title: "EES Border Checks: UAE Warns of 3-Hour Schengen Queues",
+    metaDescription:
+      "On 21 December 2026 the UAE Foreign Ministry warned travellers to Europe about long queues from the EU Entry/Exit System biometric checks. What EES is, who it affects, and how to avoid missing your connection.",
+    category: "country-guide",
+    publishedAt: "2026-12-21",
+    lastVerified: "2026-12-21",
+    readingTimeMinutes: 4,
+    tags: ["EES", "entry exit system", "schengen", "biometric border check", "airport queues", "uae advisory"],
+    sources: [
+      { label: "UAE issues travel advisory over delays linked to new Schengen entry system — The National, 21 Dec 2026", url: "https://thenationalnews.com/news/uae/2026/12/21/uae-issues-travel-advisory-over-delays-linked-to-new-schengen-entry-system" },
+    ],
+    sections: [
+      {
+        heading: "Quick answer",
+        body: `On **21 December 2026**, the UAE Ministry of Foreign Affairs advised UAE citizens and residents travelling to Europe to **allow extra airport time** because of the EU's new **biometric border checks**. The ministry warned that passport-control waits **could exceed three hours at some airports** during peak periods, which raises the risk of **missed onward flights**, especially on **short connections at the first Schengen airport**.\n\nThe advisory, as reported by The National, **does not name airports** and **gives no start date or rollout schedule**.`,
+      },
+      {
+        heading: "What the Entry/Exit System is",
+        body: `The EU's **Entry/Exit System (EES)** applies at **Schengen-zone borders**. According to the report:\n\n- It **replaces manual passport stamping** for eligible non-EU travellers with **digital entry and exit records**.\n- **Facial images and fingerprints** are collected at first registration and **verified on later entries and exits**.\n- It covers **non-EU nationals on short stays**, and is meant to **flag visa overstays** and strengthen border management.\n\nThe advisory mentions **no exemptions**. For eligibility, dates and which border points use it, check the official EU or national border-authority pages before you travel.`,
+      },
+      {
+        heading: "What this means for your trip",
+        body: `| Situation | Practical effect |\n|---|---|\n| First time entering the Schengen area | You are likely to be registered with a face image and fingerprints, which takes longer than a stamp |\n| Later trips | Your details are verified against the record rather than re-collected |\n| Short connection at the first Schengen airport | Highest risk of missing the next flight if queues are long |\n| Peak travel days | The ministry says waits could pass three hours at some airports |`,
+      },
+      {
+        heading: "The ministry's advice",
+        body: `- **Arrive early** for check-in, security and passport control.\n- Be **ready for biometric registration** on your first Schengen entry.\n- **Avoid tight connections**, especially at the first European airport.\n- Check **passport validity** and entry conditions, and keep **tickets and accommodation documents** with you.\n- **Monitor airline and airport updates** before and during the trip.\n\nIf you book a multi-leg itinerary on separate tickets, a long queue can cost you the whole onward flight. A single ticket with a protected connection is safer.`,
+      },
+      {
+        heading: "What we could not verify",
+        body: `This guide rests on **one news report of the UAE advisory**. We did not find the advisory text on an official page, and the report gives no airports, dates or exemptions. Treat the "three hours" figure as the ministry's warning for peak periods, not an average wait.`,
+      },
+    ],
+  },
+
+  {
+    slug: "kuwait-work-visa-pakistanis-status-2026",
+    title: "Kuwait Work Visa for Pakistanis 2026: Is It Open?",
+    metaDescription:
+      "Kuwait lifted its 19-year visa ban on Pakistanis in May 2025 and now issues work, family, visit and tourist visas. How hiring works through PAM, what is still unconfirmed in Dec 2026, and the scams to avoid.",
+    category: "country-guide",
+    publishedAt: "2026-12-21",
+    lastVerified: "2026-12-21",
+    readingTimeMinutes: 6,
+    tags: ["kuwait visa", "kuwait work visa pakistan", "kuwait visa ban lifted", "PAM", "overseas employment"],
+    sources: [
+      { label: "Kuwait ends 19-year visa ban on Pakistanis, thousands of jobs ahead — Gulf News", url: "https://gulfnews.com/world/asia/pakistan/thousands-of-jobs-ahead-as-kuwait-ends-longstanding-visa-ban-on-pakistanis-1.500156329" },
+      { label: "Kuwait lifts visa ban on Pakistani citizens after 19-year hiatus — Geo News, 27 May 2025", url: "https://www.geo.tv/amp/606360-kuwait-lifts-visa-ban-on-pakistani-citizens-after-19-year-hiatus" },
+      { label: "Kuwait lifts 19-year visa ban on Pakistanis — Dawn", url: "https://www.dawn.com/news/1913873/kuwait-lifts-19-year-visa-ban-on-pakistanis" },
+      { label: "Pakistan says will resume exporting skilled workers to Kuwait — Arab News", url: "https://www.arabnews.com/node/2610587/pakistan" },
+      { label: "Kuwait Work Visa for Pakistanis 2026: Is It Open? — HCM Global (recruiter blog, secondary)", url: "https://hcmglobalgroup.com/kuwait-work-visa-pakistanis-2026" },
+    ],
+    sections: [
+      {
+        heading: "Quick answer",
+        body: `**Yes. Kuwait's visa ban on Pakistanis was lifted in May 2025, after about 19 years.**\n\n- Pakistan's Ministry of Overseas Pakistanis said Kuwait resumed issuing **work, family, visit, dependent, tourist and commercial visas** to Pakistani nationals. The ministry's focal person said these visas can be obtained through Kuwait's **online platform**.\n- Gulf News reported opportunities mainly in **healthcare, oil and energy, and skilled labour**, and an initial batch of about **1,200 nurses**.\n- Pakistan's overseas-employment ministry later said it would **resume exporting skilled workers** to Kuwait (Arab News).\n\nThe ban lifting does **not** mean every job offer is genuine, and it does not remove the need for a real employer.`,
+      },
+      {
+        heading: "What is confirmed and what is not",
+        body: `| Item | Status |\n|---|---|\n| Visa ban lifted (May 2025) | Reported by Dawn, Geo, Gulf News and others, citing Pakistan's government |\n| Visa categories reopened | Work, family, visit, dependent, tourist, commercial, as stated by Pakistan's ministry focal person |\n| Applications through an online platform | Stated by the same official |\n| Labour agreement (MoU) between Pakistan and Kuwait | A recruiter blog says the countries agreed in Feb 2026 to prepare one; **we found no confirmation that it has been signed** |\n| Fees, exact document sequence, visa validity | **Not confirmed**: no official fee schedule found |`,
+      },
+      {
+        heading: "How hiring usually works",
+        body: `A worker cannot simply "buy" a work visa. The typical path, as summarised by a recruiter blog and not by an official page, is:\n\n1. Get a **written offer** from a registered Kuwaiti employer.\n2. Confirm the employer is registered and has access to Kuwait's **Public Authority for Manpower (PAM)** system.\n3. The **employer** requests the work permit through PAM.\n4. Complete the **medical and document** steps.\n5. When the visa is issued, check your **name, employer and dates**.\n6. Complete residence and registration after you arrive.\n\nDocuments commonly asked for: passport, CNIC copies, educational and trade certificates (attested), the offer letter, a medical fitness report, police clearance if required, and photos. Nurses and other health workers also need a professional licence path. **Confirm the exact list with the employer and the official portal.**`,
+      },
+      {
+        heading: "Scams to avoid",
+        body: `Gulf visa demand attracts fake agents. Be cautious if you see:\n\n- a **visit visa sold as a work visa**,\n- a "**guaranteed**" visa or job,\n- **large payments before you have a written offer**,\n- an agent **holding your passport**,\n- urgent social-media offers, or "**special quota**" and "direct visa" claims.\n\nPakistani workers can check overseas-employment rules with the **Bureau of Emigration and Overseas Employment** and the **Pakistan Embassy in Kuwait**, and should report suspect agents there.`,
+      },
+      {
+        heading: "Before you pay anyone",
+        body: `1. Ask for the **employer's name and registration details** and verify them independently.\n2. Get the **offer and the cost breakdown in writing**.\n3. Never hand over your original passport to an agent before the visa process is clear.\n4. Check the **visa itself** on arrival-side official channels when issued, and make sure it is a **work** visa with your employer's name.\n5. Re-check this page's date: policies for Gulf labour recruitment change often.`,
+      },
+    ],
+  },
+
+  {
+    slug: "us-immigrant-visa-pause-ended-pakistan-visa-bond",
+    title: "US Immigrant Visa Pause Is Over: What Pakistanis Should Know",
+    metaDescription:
+      "The State Department says its 75-country immigrant visa pause, which included Pakistan, ended on 21 August 2026. Pakistan is also not on the new US visa-bond list of 50 countries. What is confirmed and what still applies.",
+    category: "country-guide",
+    publishedAt: "2026-12-21",
+    lastVerified: "2026-12-21",
+    readingTimeMinutes: 5,
+    tags: ["us immigrant visa pause", "pakistan us visa", "us visa bond", "green card", "immigrant visa"],
+    sources: [
+      { label: "US announces suspension of immigrant visa processing for Pakistan, 74 other countries from Jan 21 — Dawn, 14 Jan 2026", url: "https://www.dawn.com/news/1966944" },
+      { label: "US immigrant visa processing pause: Pakistanis can still submit applications — Dawn, 15 Jan 2026", url: "https://www.dawn.com/news/1967126" },
+      { label: "US Immigrant Visa Pause Lifted for Pakistan: Next Steps — Pakistan Era", url: "https://pakera.pk/us-immigrant-visa-pause-lifted-pakistan-court-order/" },
+      { label: "Pakistan gets a pass on new US visa bond rule — Dawn, 4 Aug 2026", url: "https://www.dawn.com/news/amp/2020480" },
+      { label: "US visa bond scheme leaves Pakistan out — Express Tribune, 5 Aug 2026", url: "https://tribune.com.pk/story/2622119/us-visa-bond-scheme-leaves-pakistan-out" },
+    ],
+    sections: [
+      {
+        heading: "Quick answer",
+        body: `- The US State Department **paused immigrant visa issuance** for nationals of **75 countries, including Pakistan**, from **21 January 2026**.\n- Law-firm and Pakistani news coverage say the State Department confirmed on its official page, updated **28 August 2026**, that the pause is **"no longer in effect" as of 21 August 2026**, after a federal court ruling.\n- Pakistan is **not on the list of 50 countries** covered by the permanent US **visa bond** programme, according to Dawn and the Express Tribune.\n- **Non-immigrant visas** (tourist, student, work) were **never part of the pause**.`,
+      },
+      {
+        heading: "Timeline",
+        body: `| Date | What happened |\n|---|---|\n| 14 Jan 2026 | State Department announced an immigrant-visa pause for Pakistan and 74 other countries, effective 21 January, over public-charge and vetting concerns |\n| 15 Jan 2026 | State Department clarified that applicants could still **submit applications and attend interviews**, but **no immigrant visas would be issued** during the pause |\n| 21 Jan 2026 | Pause took effect |\n| 1 Aug 2026 | Permanent visa bond rules took effect (Pakistan not covered) |\n| 21 Aug 2026 | Pause reported **no longer in effect** after a court ruling |\n| 28 Aug 2026 | State Department updated its page to say so |`,
+      },
+      {
+        heading: "What the end of the pause does and does not mean",
+        body: `Ending the pause removes **that** reason for refusing an immigrant visa. It does **not** mean automatic approval. Normal eligibility, security screening and **public-charge** checks still apply, and other country-specific measures may remain.\n\nPakistan Era reports that the **US Embassy in Islamabad says it is processing immigrant visas in all categories, but waits are long**. A separate report dated 21 December 2026 cites a Cato Institute estimate that **more than 200,000** immigrants worldwide are still waiting abroad for approval. That figure is an estimate, not an official statistic.\n\nIf your case was refused or delayed during the pause, ask the embassy or your lawyer how your case is being handled now. Court-ordered steps for re-reviewing earlier refusals were reported to be **on hold**, so do not assume anything.`,
+      },
+      {
+        heading: "The US visa bond: does it apply to Pakistanis?",
+        body: `Dawn reported that the US made its **visa bond programme permanent**. Under it, a consular officer may require selected applicants to post a **refundable bond of $10,000 to $20,000** before issuing a **B-1 business or B-2 tourist** visa.\n\n- It covers **50 countries**, including Bangladesh and Nepal. **Pakistan and India are not on the list.**\n- The bond is **not automatic**. Officers decide case by case.\n- It is **refunded** if you follow your visa conditions and leave the US before your authorised stay ends. Overstaying risks forfeiture.\n- Dawn says **no reason was given** for leaving Pakistan off the list.`,
+      },
+      {
+        heading: "What to do now",
+        body: `1. Use only the **official US embassy and State Department pages** for your case. Treat "guaranteed approval" offers as scams.\n2. If you applied before 21 January 2026, check your **case status** and keep your documents current.\n3. For a tourist or business visa, the bond rule is **not currently reported to apply to Pakistani passports**, but check again before you apply, since the list can change.\n4. Keep an eye on the embassy's announcements for interview wait times.`,
+      },
+    ],
+  },
+
+  {
+    slug: "pak-id-online-passport-visa-services-overseas-pakistanis-2027",
+    title: "Pak ID Online Passport and Visa Services for Pakistanis",
+    metaDescription:
+      "Interior Minister Mohsin Naqvi says overseas Pakistanis can get passport, NICOP and visa services through the Pak ID platform from 1 January 2027. What was announced, NADRA's warning about agents, and what is still unclear.",
+    category: "country-guide",
+    publishedAt: "2026-12-21",
+    lastVerified: "2026-12-21",
+    readingTimeMinutes: 4,
+    tags: ["pak id", "nadra", "nicop", "overseas pakistanis", "pakistan passport online", "uae pakistanis"],
+    sources: [
+      { label: "Pakistanis in UAE to get online passport and visa services from Jan 1, 2027 — Gulf Today, 13 Dec 2026", url: "https://www.gulftoday.ae/news/2026/12/13/pakistanis-in-uae-to-get-online-passport-and-visa-services-from-jan1-2027" },
+    ],
+    sections: [
+      {
+        heading: "Quick answer",
+        body: `Pakistan's Interior Minister **Mohsin Naqvi** announced that **overseas Pakistanis** will be able to get **passport, identity card (NICOP) and visa services** through the **Pak ID online platform** from **1 January 2027**, according to Gulf Today (13 December 2026).\n\nHe said people would **no longer need to visit embassies or stand in queues**, adding: "No waiting, no agent mafia and no recommendations."`,
+      },
+      {
+        heading: "What is clear",
+        body: `- **Services named:** passport, NICOP and visa services.\n- **Platform:** the **Pak ID** online platform. NADRA also promotes its **Pak ID mobile app** for ID cards, family registration certificates (FRCs) and other documents.\n- **Start date:** **1 January 2027**.\n- The app lets users **complete biometric verification, upload documents and track applications**, and officials say it handles **over 10,000 cases daily** (an official claim, not independently verified).`,
+      },
+      {
+        heading: "NADRA's warning about private agents",
+        body: `NADRA urged applicants to use **official offices and authorised online platforms**, including Pak ID. It warned against private firms that reportedly sell **preferential NICOP and passport appointments** in London for a fee while displaying government insignia, naming one company. NADRA says it has **authorised no such firms**, will **not take responsibility** for financial or data losses from unauthorised services, and that **legal action** is being started against them.\n\nThe lesson: **do not pay a third party for a "priority appointment"** unless NADRA or the embassy itself lists them.`,
+      },
+      {
+        heading: "What is still unclear",
+        body: `The report does **not** say:\n\n- the **eligibility, fees and step-by-step process** for the online passport and visa services,\n- whether the service is **only for the UAE** (the headline) or for **all overseas Pakistanis** (the body),\n- whether **biometric passport enrolment and delivery** will be fully online.\n\nUntil NADRA or the Ministry publishes a guide, treat the details as **announced, not yet confirmed**.`,
+      },
+      {
+        heading: "How to prepare",
+        body: `1. Bookmark **NADRA's official website and the Pak ID app** and avoid links sent over social media or messaging apps.\n2. Check your **CNIC/NICOP and passport expiry dates** and renew early.\n3. After 1 January 2027, read the **official instructions** before paying any fee.\n4. Report anyone offering a "guaranteed" or "priority" service in your name to NADRA.`,
+      },
+    ],
+  },
+
+  {
+    slug: "qatar-family-residence-visa-salary-documents-2026",
+    title: "Qatar Family Residence Visa 2026: Salary, Documents, Steps",
+    metaDescription:
+      "How to bring your wife and children to Qatar on a family residence visa: the QAR 10,000 salary rule (QAR 6,000 with employer housing), eligible professions, documents, Metrash steps and where sources disagree on fees.",
+    category: "country-guide",
+    publishedAt: "2026-12-21",
+    lastVerified: "2026-12-21",
+    readingTimeMinutes: 6,
+    tags: ["qatar family visa", "qatar family residence visa", "metrash", "qatar id", "family sponsorship"],
+    sources: [
+      { label: "Qatar Family Residence Visa 2026 — Qatar Visa Help (secondary)", url: "https://qatarvisahelp.com/qatar-family-residence-visa-2026/" },
+      { label: "Qatar Family Residence Visa 2026: Salary Rule and Fees — Wathim (secondary)", url: "https://www.wathim.com/blog/qatar-family-residence-visa-guide" },
+      { label: "Qatar Entry Visa vs Work Visa vs Family Residence Visa Explained — Qatar Living", url: "https://www.qatarliving.com/assets/article/qatar-entry-work-family-visa-explained" },
+      { label: "Apply for Family Residence Visa Qatar: 2026 Guide — Qatar Alive (secondary)", url: "https://qataralive.com/apply-family-residence-visa-qatar/" },
+    ],
+    sections: [
+      {
+        heading: "Quick answer",
+        body: `To sponsor your family for **long-term residence** in Qatar you generally need:\n\n- a valid **Qatar ID (QID)** of your own,\n- a salary of at least **QAR 10,000 a month**, or **QAR 6,000 if your employer provides family housing** (shown in your contract),\n- a **technical, specialised or non-labour profession** on your QID,\n- suitable accommodation and **health insurance** for each dependant.\n\nYou apply through the **Metrash app** or the **Ministry of Interior (MOI) e-services**. Most secondary guides we read agree on these figures, but we could not open the MOI page itself, so confirm the thresholds on Metrash before you plan around them.`,
+      },
+      {
+        heading: "Family residence vs family visit",
+        body: `| | Family residence visa | Family visit visa |\n|---|---|---|\n| Purpose | Family **lives** in Qatar | Short **visit** |\n| Qatar ID issued | Yes | No |\n| Typical length | Tied to residence permit (renewable) | About 30 to 90 days, as reported |\n| Medical test and biometrics | Yes, after arrival | Not generally |\n| Right to work | No | No |\n\nIf your goal is only a few weeks together, see our guide on Qatar visit and family visit visas.`,
+      },
+      {
+        heading: "Who qualifies as a sponsor",
+        body: `Secondary guides describe the MOI checks as automated and tied to your **contract and WPS-verified salary**:\n\n| Situation | Reported minimum |\n|---|---|\n| Salary without employer family housing | QAR 10,000 a month |\n| Private sector with employer-provided family housing | QAR 6,000 a month |\n\nTwo points that cause rejections:\n\n- A **cash housing allowance does not automatically count**. Reports say MOI wants **employer-provided family housing** shown in the contract or a company letter.\n- **Labour-classified jobs** (for example drivers, cleaners, general labourers) are generally **not eligible**, even at a higher salary.\n\nOlder pages mention QAR 7,000 with housing. We treat that as outdated and recommend using the figures above, then checking Metrash.`,
+      },
+      {
+        heading: "Documents usually requested",
+        body: `- Your **Qatar ID** and passport copy.\n- **Attested marriage certificate** and **attested birth certificates** for children. Attestation normally runs through your home country's foreign ministry and the Qatar embassy, so start early.\n- Passport copies and photos for each dependant.\n- Your **employment contract** or a salary/housing letter from your employer.\n- Proof of **accommodation** and **health insurance**.\n\nThe exact checklist can change per case, so use the one shown in Metrash.`,
+      },
+      {
+        heading: "Steps and costs",
+        body: `1. Check you meet the salary, housing and profession rules.\n2. Attest your family documents.\n3. Apply in **Metrash** or through MOI e-services (employers' PROs often file for staff).\n4. After approval and arrival, the family completes a **medical test, biometrics and Qatar ID** issuance.\n\n**Costs:** Qatar Living reports the current MOI fee for the initial family residence visa as **QAR 200**. Sources disagree on the later residence-permit/QID fee (figures of QAR 400 and QAR 500 per person per year appear), and one guide mentions QAR 500 to convert a visit visa. **We could not verify the fee schedule**, so use the amount shown in the MOI service when you apply. Typical approval times of two to four weeks are reported by secondary sites, not by MOI.`,
+      },
+    ],
+  },
+
+  {
+    slug: "qatar-visit-visa-hayya-family-visit-companion",
+    title: "Qatar Visit Visas 2026: Hayya, Family Visit and Companion",
+    metaDescription:
+      "Qatar visit visa routes in 2026: Hayya tourist visa, GCC resident visa, the QAR 100 companion visa for GCC citizens, family visit visas via Metrash, who needs one, and what sources say about fees.",
+    category: "country-guide",
+    publishedAt: "2026-12-21",
+    lastVerified: "2026-12-21",
+    readingTimeMinutes: 6,
+    tags: ["qatar visit visa", "hayya", "qatar family visit visa", "qatar tourist visa", "qatar companion visa"],
+    sources: [
+      { label: "Qatar Tourist Visa via Hayya: Step-by-Step Guide — Qatar Living, 22 Nov 2026", url: "https://www.qatarliving.com/en/article/qatar-tourist-visa-hayya-how-to-apply" },
+      { label: "Qatar Family Visit Visa: How to Apply Online — Qatar Living, 22 Nov 2026", url: "https://www.qatarliving.com/en/article/qatar-family-visit-visa-apply-online" },
+      { label: "Qatar Publishes New Fee for Companion Visa — Legit.ng", url: "https://www.legit.ng/world/1742602-qatar-publishes-fee-companion-visa-applied-online/" },
+      { label: "Qatar Visit Visa for GCC Residents 2026 — Visarun (secondary)", url: "https://visarun.ai/blog/qatar-visit-visa-for-gcc-residents-2026" },
+      { label: "Qatar Family Visit Visa: Everything You Need to Know — Wego", url: "https://blog.wego.com/?p=108358" },
+    ],
+    sections: [
+      {
+        heading: "Quick answer",
+        body: `Which Qatar visit route you use depends on **who you are and who is inviting you**:\n\n| You are | Usual route |\n|---|---|\n| Visa-exempt nationality | Enter without a prior visa (check the MOI list) |\n| Other nationality needing a visa | **Hayya tourist visa (A1)**, applied for before you travel |\n| Resident of another GCC country | Hayya **GCC resident visa (A2)** or the MOI visa on arrival, screened by profession |\n| Companion of a GCC citizen | **Hayya A4 companion visa**, applied online |\n| Relative of a Qatar resident | **Family visit visa** sponsored by the resident |\n\nQatar Tourism now calls what used to be "visa on arrival" **"visa-free entry"** in some places, but conditions still depend on nationality. Always use the official nationality checker rather than a friend's experience.`,
+      },
+      {
+        heading: "Hayya tourist visa (A1)",
+        body: `Qatar Living's step-by-step guide says visa-exempt nationalities may enter without a prior application, while nationalities that require a visa should apply for the tourist visa **through Hayya before travelling**, on the website or the Hayya app. **Each adult family member applies on their own account.** The same guide says official MOI material does **not publish a fixed fee** for the Hayya tourist visa: the amount, if any, appears at checkout.\n\nSome third-party guides quote about **QAR 100** for certain e-visas and visa-on-arrival categories, and approval times of a few working days. Treat those as indicative.`,
+      },
+      {
+        heading: "GCC residents and the A4 companion visa",
+        body: `Visarun reports that, as of September 2026, GCC residents have two paid routes: the **Hayya GCC resident visa (A2)** approved before you fly, and the **MOI visa on arrival** at about **QAR 100 for up to 30 days**, both screened by profession. This is a secondary source, so check eligibility yourself.\n\nFor companions of **GCC citizens**, outlets report the **A4 companion visa** is applied for entirely online through the Hayya portal or app, with a **non-refundable QAR 100** fee and no embassy visit.`,
+      },
+      {
+        heading: "Family visit visa (sponsored by a Qatar resident)",
+        body: `If a family member lives and works in Qatar, they can apply for you through **Metrash or the MOI website**, with no office visit needed (Qatar Living):\n\n1. Open Metrash and tap **Visa**.\n2. Choose **Issue Visa**.\n3. Select **Family Visit**.\n4. Open **Family Visit Application**.\n\nWhat to expect, from Wego and other guides:\n\n- It is mainly for immediate family but, according to Wego, **can now also be issued to other relatives** of the resident.\n- **Each person, including infants, needs their own visa**, and visitors need **health insurance** for the stay.\n- The visa **does not allow work**.\n- Reported length is about **30 to 90 days**.\n- Qatar Living says official family-visit sources **do not publish the government fee**, so we are not quoting one. Some secondary sites mention **QAR 200** and a salary floor of **QAR 5,000** for the sponsor; we could not verify either.`,
+      },
+      {
+        heading: "Before you book",
+        body: `1. Confirm which route applies to **your passport** on the MOI visa service.\n2. Apply **before** buying non-refundable flights.\n3. Carry the visa PDF or Hayya QR code, a **hotel or host address**, a **return ticket** and **insurance**.\n4. For Pakistani, Indian and Thai passports, read our separate guide: there is a **hotel-booking rule through Discover Qatar** and the position at Doha airport has been unsettled.\n5. Use only official portals and be wary of anyone selling "guaranteed" visas.`,
+      },
+    ],
+  },
+
+  {
+    slug: "dubai-family-visa-sponsorship-salary-documents-2026",
+    title: "Dubai Family Visa 2026: Salary, Documents, Parents",
+    metaDescription:
+      "How to sponsor your wife, children or parents in Dubai: the AED 4,000 salary rule (AED 3,000 with housing), documents, the GDRFA vs ICP difference, the parents' route and typical timelines.",
+    category: "country-guide",
+    publishedAt: "2026-12-21",
+    lastVerified: "2026-12-21",
+    readingTimeMinutes: 6,
+    tags: ["dubai family visa", "uae family sponsorship", "gdrfa", "icp", "sponsor parents dubai"],
+    sources: [
+      { label: "Family visa sponsorship in the UAE in 2026 — Upper Setup (cites u.ae, ICP, GDRFA)", url: "https://uppersetup.com/en/blog/family-visa-sponsorship-in-the-uae-in-2026-spouse-children" },
+      { label: "UAE Family Visa Sponsorship 2026: Salary, Fees and Steps — Vivos Group (position at 8 Oct 2026)", url: "https://vivosgroup.com/ae/insights/uae-family-residence-visa-sponsorship/" },
+      { label: "UAE Family Visa: Sponsoring Your Wife and Children — Global Sky Visa", url: "https://www.globalskyvisa.ae/family-visa-dubai" },
+      { label: "Family Visa Sponsorship in Dubai — UAE Expert Hub", url: "https://www.uaeexperthub.com/process/family-visa-sponsorship-dubai/" },
+      { label: "Federal Authority for Identity, Citizenship, Customs & Port Security (ICP)", url: "https://icp.gov.ae/en/" },
+    ],
+    sections: [
+      {
+        heading: "Quick answer",
+        body: `To sponsor a spouse and children in the UAE, secondary guides that cite the **UAE Government portal (u.ae), ICP and GDRFA Dubai** all give the same test:\n\n- a **monthly salary of at least AED 4,000**, or **AED 3,000 if your employer provides your accommodation**,\n- a valid **UAE residence visa and Emirates ID**,\n- **suitable housing**. In Dubai, GDRFA asks for an attested **Ejari tenancy** or a **title deed** in the sponsor's name.\n\nThe figure is set at administrative level, so we could not match it to a published law. **Confirm it on the GDRFA Dubai or ICP service page** before you apply.`,
+      },
+      {
+        heading: "Who you can sponsor",
+        body: `- **Spouse.**\n- **Children:** guides say **unmarried daughters of any age** and **sons under 25**.\n- **Parents:** a separate, stricter route (below).\n\nThe dependant's visa can run **1, 2 or 3 years** but can never expire after **your own permit**. Women residents who meet the same income and housing test can sponsor eligible family members.`,
+      },
+      {
+        heading: "Documents usually needed",
+        body: `- Your **residence visa and Emirates ID**, valid at the time of application.\n- Each family member's **passport**, valid for at least six months, and photo.\n- **Attested marriage certificate** and **birth certificates**, usually attested in the home country and by the UAE embassy.\n- A **salary certificate** or attested employment contract. Business owners can use their **trade licence and bank statements** instead.\n- The **tenancy contract** (Ejari in Dubai) or title deed.\n- **Health insurance**, which Dubai law requires the sponsor to provide, plus the **medical fitness test** and Emirates ID for each family member once they are in the UAE.\n\nDubai residents typically open a **sponsor file at an Amer centre**, reported at about **AED 230** for a first-time file. Treat typing-centre quotes as indicative.`,
+      },
+      {
+        heading: "Parents: a different route",
+        body: `Standard family rules do not simply extend to parents. According to Vivos Group's October 2026 summary, **GDRFA Dubai uses a humanitarian route**: a **salary of at least AED 10,000**, an attested tenancy contract, **three months' bank statements**, committee review and a **guarantee of AED 5,000 per approved request** (maximum AED 15,000).\n\nThere is also a **humanitarian route for a wife and children** where the salary is under AED 4,000 and their permits expired or were cancelled inside the UAE. Check GDRFA directly before relying on these details.`,
+      },
+      {
+        heading: "Dubai (GDRFA) vs other emirates (ICP)",
+        body: `| | Dubai | Abu Dhabi, Sharjah and others |\n|---|---|---|\n| Authority | GDRFA Dubai | ICP |\n| Income test | AED 4,000, or 3,000 with housing | Same |\n| Housing proof | Ejari or title deed | Tenancy documents |\n| Sponsor file | Opened at an Amer centre | Active sponsor file required |\n| Processing | About 48 hours for the visa step, excluding medical and attestation (reported) | Varies |`,
+      },
+      {
+        heading: "Mistakes that delay applications",
+        body: `1. Attesting documents **late**. This is the slowest step.\n2. Applying when your **own visa is close to expiry**.\n3. Using a lookalike website. **Type official addresses yourself** and use the ICP smart app or GDRFA channels.\n4. Assuming a **visit visa converts easily** into a residence visa without checking the in-country status-change rules.\n5. Letting dependants' visas lapse. Renewal grace periods are covered in our Dubai residence-renewal guide.`,
+      },
+    ],
+  },
+
+  {
+    slug: "uae-freelance-visa-azad-visa-explained-2026",
+    title: "UAE Freelance Visa vs Azad Visa: Costs and Rules (2026)",
+    metaDescription:
+      "People often search for an 'azad visa' in the UAE. The legal alternative is a freelance permit and visa. Costs from AED 7,500, who needs an NOC, what is unconfirmed, and why working on a visit visa is a violation.",
+    category: "country-guide",
+    publishedAt: "2026-12-21",
+    lastVerified: "2026-12-21",
+    readingTimeMinutes: 6,
+    tags: ["uae freelance visa", "azad visa", "dubai freelancer permit", "gofreelance", "freelance visa cost"],
+    sources: [
+      { label: "Freelance visa in Dubai: permit vs LLC, cost, rules — Legarithm", url: "https://legarithm.io/uae/blog/freelance-permit-vs-llc/" },
+      { label: "Dubai Freelance Visa (2026): Costs, Requirements & Setup — Al Arabiya Group (secondary)", url: "https://alarabiyagroup.ae/dubai-freelance-visa-2026/" },
+      { label: "Dubai Freelance Visa 2026: Costs, Requirements and How to Apply — Jobs in Dubai", url: "https://jobsindubai.ae/moving-to-dubai/freelance-visa/" },
+      { label: "Freelance Visa UAE 2026: Permit, Cost and Setup Guide — Emirabiz", url: "https://emirabiz.com/uae-freelance-permit/" },
+      { label: "UAE Visit Visa From Pakistan: Current Position — Pakistan Era", url: "https://pakera.pk/uae-visit-visa-pakistan-position/" },
+    ],
+    sections: [
+      {
+        heading: "What people mean by an \"azad visa\"",
+        body: `In Roman Urdu and Hindi searches, **"azad visa"** (free visa) usually means a visa that is **not tied to a real employer or job**, so the holder looks for work freely. It is a popular term, **not an official UAE visa category**, and we found no UAE authority that issues a visa under that name.\n\nA visit visa is **not permission to work**. Pakistan Era notes that working on one is a violation and leaves the worker without the protections of registered overseas employment. If you want to work for yourself legally in the UAE, the lawful route is a **freelance permit with a matching residence visa**, explained below.`,
+      },
+      {
+        heading: "How a freelance visa actually works",
+        body: `A **freelance permit** authorises you to work independently in a listed activity. A **residence visa** is a separate step that lets you live in the UAE under that permit.\n\n- Typical requirements reported: valid passport (six months), educational certificates, a clean record, a medical test, and in some cases **two years of experience**.\n- If you are **currently employed in the UAE**, you generally need a **No Objection Certificate (NOC)** from your sponsor before you freelance legally.\n- The 5-year **Green Visa** for self-employed people has stricter conditions. Jobs in Dubai reports a **MOHRE freelance permit**, a degree or specialised diploma, and income of **AED 360,000 a year over the past two years** or proof of solvency.`,
+      },
+      {
+        heading: "What it costs",
+        body: `Published figures vary by source and free zone. Reported government-level items for Dubai's **GoFreelance** (Dubai Development Authority) route:\n\n| Item | Reported amount (AED) |\n|---|---|\n| Freelance permit | 7,500 a year, plus about 20 in Knowledge and Innovation Dirhams |\n| Establishment card | About 2,000 |\n| Two-year residence visa | About 5,042 |\n\nWith the medical test, Emirates ID and insurance, **first-year totals are quoted between about AED 9,000 and AED 20,000** depending on the free zone and what is included. Advertised "from AED 6,000" prices rarely cover everything. **Ask for a written itemised quote.**`,
+      },
+      {
+        heading: "What we could not confirm",
+        body: `- Emirabiz states that some Dubai clusters **suspended visa issuance in 2026** and that freelancers use permits from another emirate with Dubai residency. Another source lists the GoFreelance visa at AED 5,042. **These conflict**, so ask the free zone whether it currently issues the **residence visa** and not just the permit.\n- Exact eligibility lists, processing times and renewal costs.\n- Whether a freelance visa lets you **sponsor family** in your case. The family sponsorship income test still applies, so see our Dubai family visa guide.`,
+      },
+      {
+        heading: "Protect yourself",
+        body: `1. Do not buy a "free visa" or "azad visa" from an agent. If the person selling it is not your employer or a licensed free zone, you may be paying for a visit visa or nothing at all.\n2. Deal only with **licensed free zones or official government channels**. Check the permit on the authority's own site.\n3. Get **fees, validity and cancellation terms in writing**.\n4. Never hand your passport to a middleman.\n5. If you are unsure whether your plan is legal, ask the authority first and avoid working until your permit is issued.`,
+      },
+    ],
+  },
+  {
+    slug: "uk-visa-changes-january-2027-graduate-visa-settlement",
+    title: "UK Visa Changes From January 2027: What Applies to You",
+    metaDescription:
+      "Dated list of UK rule changes from 1 January 2027: Graduate visa cut to 18 months, 10-year settlement for many Skilled Worker holders from 27 January, and who is exempt.",
+    category: "country-guide",
+    publishedAt: "2026-12-21",
+    lastVerified: "2026-12-21",
+    readingTimeMinutes: 6,
+    tags: ["uk visa 2027", "graduate visa 18 months", "skilled worker settlement", "uk ilr 10 years", "uk immigration rules"],
+    sources: [
+      { label: "UK visa changes 2027: Who will have to wait longer for permanent residence? — Gulf News (last updated 13 Dec 2026)", url: "https://gulfnews.com/world/europe/uk-visa-changes-2027-who-will-have-to-wait-longer-for-permanent-residence-1.500782449" },
+      { label: "UK Reduces Stay Duration for Graduate International Students — ProPakistani", url: "https://propakistani.pk/2025/10/16/uk-reduces-stay-duration-for-graduate-international-students/amp/" },
+      { label: "UK Graduate visa cut to 18 months for 2027 graduates — Bloom Pakistan", url: "https://bloompakistan.com/?p=114275" },
+      { label: "Flash Alert 2026-072 — KPMG (English language requirement for settlement from 26 March 2027)", url: "https://kpmg.com/xx/en/our-insights/gms-flash-alert/2026/flash-alert-2026-072.html" },
+      { label: "GOV.UK: Immigration Rules and Statements of Changes", url: "https://www.gov.uk/government/collections/immigration-rules-statement-of-changes" },
+    ],
+    sections: [
+      {
+        heading: "Quick answer",
+        body: `Several UK rule changes take effect between **1 January and 27 January 2027**. The two that matter most to Pakistani students and workers are:\n\n- **Graduate visa:** the standard length falls from **two years to 18 months** for applications from **1 January 2027**. PhD graduates keep **36 months**.\n- **Skilled Worker settlement:** from **27 January 2027** the standard wait for indefinite leave to remain (ILR) rises from **five to 10 years** for many workers, with exemptions listed below.\n\nThis page is based on a Gulf News summary of the latest Statement of Changes plus two other reports. We could not open the full GOV.UK rules text, so check your own case against the official page before you act.`,
+      },
+      {
+        heading: "Dates at a glance",
+        body: `| Date | Change | Who it affects |\n|---|---|---|\n| 1 Jan 2027 | Graduate visa becomes 18 months (36 for PhD) | New Graduate visa applicants |\n| 1 Jan 2027 | Temporary Shortage List starts; Immigration Salary List closes | Employers sponsoring below degree level (RQF 6) |\n| 4 Jan 2027 | Family visa financial evidence checks | Sponsors using employment income |\n| 27 Jan 2027 | First phase of Earned Settlement: 10-year ILR route | Many Skilled Worker holders |\n| 26 Mar 2027 | English requirement for settlement rises from B1 to B2 | Many settlement applicants (KPMG) |\n\nGulf News gives both 31 December 2026 and 1 January 2027 for the closing of the Immigration Salary List, so treat that date as unclear.`,
+      },
+      {
+        heading: "Graduate visa: 18 months",
+        body: `The reduction applies to **graduates applying from 1 January 2027**. A report from Bloom Pakistan says students who finished before 2027 keep the current two years, but the Gulf News summary speaks of applications from 1 January, so confirm which date counts for you.\n\n- **PhD graduates** keep **36 months**.\n- The government has said it intends to restore 36 months for graduates of high-performing universities, but **no date is set**.\n- The Graduate visa cannot be extended. You switch to another route, such as Skilled Worker, if you qualify.`,
+      },
+      {
+        heading: "Skilled Worker: settlement in 10 years",
+        body: `From **27 January 2027** the standard qualifying period for ILR rises from five to **10 years** for many Skilled Worker holders. Gulf News notes that there is **no blanket exemption for people already in the UK**.\n\nReported exemptions that keep the five-year route:\n\n- **Higher earners:** at least **£50,271** from the sponsor at the time of application, and meeting the occupation's going rate, which can be higher.\n- **Public service professionals:** eligible healthcare and education jobs at RQF Level 6 or above.\n- **Existing care workers** who applied to enter or switch before **12 May 2025** and meet a **£25,000** earnings test.\n- **Certain support workers** such as nursing auxiliaries and teaching assistants on national pay scales who applied before 12 May 2025.\n\nPeople who qualify through the higher-earner or transitional routes are described as getting a **one-off chance to apply after five years**, generally within **28 days** of completing the five-year period. Do not rely on that without reading the rule that covers you.`,
+      },
+      {
+        heading: "Family visas and employers",
+        body: `- **Family visas:** from **4 January 2027** decision-makers can check whether the employment and income used as financial evidence are genuine. The financial threshold itself is **unchanged**.\n- **Employers:** the Temporary Shortage List replaces the Immigration Salary List for roles below RQF Level 6. Listed occupations close on **31 July 2028**, and continued eligibility after that is not guaranteed.`,
+      },
+      {
+        heading: "What to do now",
+        body: `1. **Graduating soon?** Count your Graduate visa from the date you can apply, and plan a switch to Skilled Worker early.\n2. **Already on Skilled Worker?** Check your pay against £50,271 and your job's going rate, and ask your employer whether you fit a transitional group.\n3. **Planning settlement in 2027 or later?** Allow for a **B2 English** requirement from 26 March 2027 (reported by KPMG).\n4. **Never pay an agent** who guarantees a UK visa or sponsorship. Check the sponsor on the official register.\n\nReports also say English and settlement proposals will continue into 2027 and 2028, so rules may change again.`,
+      },
+    ],
+  },
+  {
+    slug: "saudi-package-visa-pakistanis-what-is-known",
+    title: "Saudi Package Visa for Pakistanis: What Is Known",
+    metaDescription:
+      "Saudi Arabia's Package Visa bundles flights, hotel and an e-tourist visa in one booking. What the Saudi Tourism Authority announced in July 2026, what is reported, and what is still unclear.",
+    category: "country-guide",
+    publishedAt: "2026-12-21",
+    lastVerified: "2026-12-21",
+    readingTimeMinutes: 5,
+    tags: ["saudi package visa", "saudi tourist visa pakistan", "saudi etourist visa", "visit saudi arabia", "package visa pilot"],
+    sources: [
+      { label: "Saudi Arabia launches 'Package Visa' to simplify travel for Pakistanis, other visitors — Arab News Pakistan (7 Jul 2026)", url: "https://www.arabnews.pk/node/2649936" },
+      { label: "All You Need to Know About Saudi Arabia's New Package Visa for Pakistanis — ProPakistani (13 Jul 2026)", url: "https://propakistani.pk/2026/07/13/all-you-need-to-know-about-saudi-arabias-new-package-visa-for-pakistanis/amp/" },
+      { label: "KSA launches 'Package Visa' — Daily Times (8 Jul 2026)", url: "https://dailytimes.com.pk/1519166/ksa-launches-package-visa-to-simplify-travel-for-pakistanis-other-visitors/" },
+      { label: "Saudi Arabia's official tourist visa portal", url: "https://visa.visitsaudi.com/" },
+    ],
+    sections: [
+      {
+        heading: "Quick answer",
+        body: `The **Package Visa** is a pilot announced by the Saudi Tourism Authority on **7 July 2026**. Eligible travellers book flights, a hotel and a tourist visa **in one purchase** from a qualified travel provider, rather than applying for the visa separately.\n\nIt is **not** the same as the normal tourist e-visa, and it is **not** an Umrah visa. Arab News says it starts with **selected international travel providers** before wider expansion. Arab News does not say which Pakistani agents or platforms are included, so do not assume any agent who says "Package Visa" is authorised.`,
+      },
+      {
+        heading: "What Arab News and ProPakistani report",
+        body: `| Point | Arab News (7 Jul 2026) | ProPakistani (13 Jul 2026) |\n|---|---|---|\n| What it is | Tourist visa applied for as part of an integrated travel package | Digital option to book flights, hotels, insurance and e-tourist visa in one transaction |\n| Provider | "Qualified travel and tourism service providers", none named | Not confirmed in the text we saw |\n| Price | Not stated | Minimum package SAR 4,000 per adult for the first two days, plus SAR 1,000 per extra day; visa fee and travel health insurance SAR 402.21 |\n| Eligibility | "Eligible travellers", no criteria | Not confirmed in the text we saw |\n\nThe price figures come from **one secondary report** and are not in the Arab News article, so treat them as **reported, not confirmed**. We could not open the Saudi Tourism Authority announcement.`,
+      },
+      {
+        heading: "What is still unclear",
+        body: `- Which **Pakistani passport holders** qualify automatically.\n- Which **providers and platforms** are approved.\n- **Validity, length of stay** and whether it is single or multiple entry.\n- **Which countries** are in the first phase, and when it expands.\n\nPakistani travel to Saudi Arabia is large, with industry estimates cited by Arab News of about **2.87 million trips in 2025**, which is also why scammers target the topic.`,
+      },
+      {
+        heading: "Before you pay",
+        body: `1. Ask the agent for the **provider's name as shown by Saudi tourism channels**, not a screenshot.\n2. Check the **total price** against the figures above and ask what is refundable if the visa is refused.\n3. If you only want a visit and your passport qualifies, compare with the **regular e-visa** on the official portal, which does not need a package.\n4. Never send passport copies to an unknown number or pay into a personal account.\n5. Remember that **Umrah, Hajj and work** each have their own routes. A tourist package does not cover them.`,
+      },
+    ],
+  },
+  {
+    slug: "saudi-family-entry-visa-skilled-workers-pakistani-expats",
+    title: "Saudi Family Visa for Skilled Workers: What Changed",
+    metaDescription:
+      "Saudi Arabia lets eligible skilled workers arrange family entry visas while their own visa is processed. Who is covered, what the Ministry of Interior announced, and what is still not published.",
+    category: "country-guide",
+    publishedAt: "2026-12-21",
+    lastVerified: "2026-12-21",
+    readingTimeMinutes: 4,
+    tags: ["saudi family visa", "saudi family entry visa", "skilled expatriate workers", "saudi dependants", "pakistani workers saudi arabia"],
+    sources: [
+      { label: "Saudi Arabia eases family visa rules for workers from Pakistan, other countries — Pakistan Observer (dated 8 Oct 2026)", url: "https://pakobserver.net/?p=780816" },
+      { label: "Saudi Ministry of Interior (Absher)", url: "https://www.absher.sa/" },
+    ],
+    sections: [
+      {
+        heading: "Quick answer",
+        body: `Saudi Arabia's Ministry of Interior has announced a measure that lets **eligible skilled expatriate workers** arrange **entry visas for certain family members at the same time** as their own employment visa, instead of waiting until the worker has arrived.\n\nThe only source we found is a **Pakistan Observer report dated 8 October 2026**. It names Pakistan in the headline but does not list countries, and it **does not define "skilled"**. We could not open the Ministry of Interior's own notice, so check Absher or your employer's Qiwa account before you plan anything.`,
+      },
+      {
+        heading: "Who is reported to be covered",
+        body: `Qualifying dependants are listed as:\n\n- the worker's **spouse**\n- **sons younger than 25**\n- **unmarried daughters**\n\nThe report does not say whether parents or other relatives are included, and it does not say whether the age limit is exactly 25.`,
+      },
+      {
+        heading: "How it is said to work",
+        body: `- Family entry visas are **processed alongside the worker's own employment visa**, so the family does not wait for that to finish first.\n- After dependants enter the Kingdom, their **residency formalities** are completed under Saudi Arabia's existing laws and administrative rules.\n- The Ministry of Interior announced it, **developed with the Ministries of Foreign Affairs and Human Resources and Social Development**.`,
+      },
+      {
+        heading: "What has not been published",
+        body: `- What counts as a **skilled** worker, and whether every nationality is eligible.\n- The **application steps**, platform, **fees** and processing time.\n- Whether the visa is for **visit or residence** until formalities are done.\n\nUntil these are published, ask your employer's government-relations officer what applies to your job title and contract.`,
+      },
+      {
+        heading: "Checklist before you bring family",
+        body: `1. Get **written confirmation** from your employer that you qualify.\n2. Prepare **attested marriage and birth certificates**, as for any family visa.\n3. Confirm **housing and cost of living** before travel, since fees and insurance rules can apply.\n4. Do not pay anyone who promises a "special family visa" outside the official platforms.`,
+      },
+    ],
+  },
+  {
+    slug: "us-spouse-immigrant-visa-pakistan-wait-time-2026",
+    title: "US Spouse Visa From Pakistan: Wait Time After the Freeze",
+    metaDescription:
+      "Dawn reports US immigrant visas for Pakistani spouses fell sharply in 2026 and interviews now follow documents completed in September 2025. What the court ordered, and what to plan for.",
+    category: "country-guide",
+    publishedAt: "2026-12-21",
+    lastVerified: "2026-12-21",
+    readingTimeMinutes: 5,
+    tags: ["us spouse visa pakistan", "immigrant visa freeze", "ir1 cr1 pakistan", "us embassy islamabad", "immediate relative visa wait"],
+    sources: [
+      { label: "Marriage visa freeze — Dawn (19 Dec 2026), an opinion column by Rafia Zakaria", url: "https://www.dawn.com/news/2052249/marriage-visa-freeze" },
+      { label: "Status of U.S. Visa Services by Country — Boundless (4 Dec 2026)", url: "https://www.boundless.com/blog/us-embassy-and-consulate-statuses" },
+      { label: "US Embassy warns Pakistanis: no visas for giving birth — ARY News (4 Dec 2026)", url: "https://arynews.tv/us-embassy-warns-pakistani-citizens-no-visas-for-giving-birth" },
+      { label: "US Embassy Islamabad", url: "https://pk.usembassy.gov/" },
+    ],
+    sections: [
+      {
+        heading: "Quick answer",
+        body: `A Dawn column published on **19 December 2026** reports that, as of December, the US Embassy in Islamabad was **scheduling interviews for immediate relatives of US citizens whose documents were completed in September 2025**. That is a gap of roughly **15 months**, and it **does not include the time to approve the petition first**.\n\nThe author advises couples to be ready for **two years or longer**. That is her estimate, not an official processing time. This guide separates the reported facts from her opinion, and we could not confirm figures on the State Department site, so check it before making plans.`,
+      },
+      {
+        heading: "What Dawn reports as fact",
+        body: `- Pakistan was one of **75 countries** hit by an immigrant visa "freeze" in **January 2026**.\n- A **federal judge ruled the freeze illegal in August**, but the ruling has been **implemented slowly**.\n- In early December the judge ordered the State Department to take **"all reasonable steps" to reconsider affected applications by 19 March 2027**.\n- About **4,500 spousal visas** went to Pakistani nationals from **March 2025 to February 2026**, yet only **10** were issued in **February 2026**, a fall of more than 98% on the previous February.\n- **Petitions can still be filed**.\n- **Spousal immigrant visas are exempt from annual quotas.**`,
+      },
+      {
+        heading: "What is opinion, not fact",
+        body: `The columnist argues the measures are part of a wider effort to **cut US migration sharply**, and that **normal processing might not return until 2029 or later**. She also says long waits strain engagements and careers. These are her views and a forecast, so do not treat them as official dates.`,
+      },
+      {
+        heading: "How this relates to the earlier pause",
+        body: `Our guide on the **US immigrant visa pause and visa bond** covers the State Department's statement that the pause was no longer in effect from **21 August 2026** after the court ruling. The Dawn column describes what applicants see in practice: **slow restarts and long queues**. Both can be true, so read the official line and the on-the-ground waiting time together.`,
+      },
+      {
+        heading: "What to do if you are waiting",
+        body: `1. **Keep filing and keep your documents current.** Expired civil documents or medical results delay an interview.\n2. **Check your case status** on the official USCIS and NVC systems, not on third-party sites.\n3. **Do not pay anyone for a "fast-track" appointment.** The embassy does not sell priority slots.\n4. **Tourist or fiancé travel is a separate matter.** A visitor visa cannot be used to marry and stay, and the embassy has warned that visitor visas must not be used for **giving birth** in the US.\n5. Consider a **lawyer licensed in the US** for complicated cases, and verify them on the state bar's site.\n\nWe are not lawyers, and this is general information, not legal advice.`,
+      },
+    ],
+  },
 ];

@@ -4,7 +4,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "Editorial Policy",
   description:
-    "VisaProcessInfo editorial policy: how we research, verify, and update visa guides. Our fact-checking process, correction policy, source standards, and update schedule.",
+    "How VisaProcessInfo researches, verifies and updates visa guides: our fact-checking process, source standards, correction policy and update schedule.",
   alternates: { canonical: "https://visaprocessinfo.com/editorial-policy" },
 };
 

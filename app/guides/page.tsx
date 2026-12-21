@@ -5,7 +5,7 @@ import { EDITORIAL_ARTICLES } from "@/data/editorial-articles";
 export const metadata: Metadata = {
   title: "Visa Guides — Expert Immigration Advice",
   description:
-    "In-depth visa guides covering rejection analysis, problem-solving, and country comparisons. Expert immigration editorial content to help you apply with confidence.",
+    "In-depth visa guides on refusals, problem-solving and country comparisons, researched from official government sources to help you apply with confidence.",
   alternates: { canonical: "https://visaprocessinfo.com/guides" },
 };
 
@@ -54,6 +54,34 @@ export default function GuidesIndexPage() {
       </div>
 
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        {/* Latest updates */}
+        <div className="mb-14">
+          <div className="flex items-center justify-between mb-6">
+            <h2 className="text-2xl font-bold text-primary-800">Latest updates</h2>
+            <Link href="/gulf-visas" className="text-sm text-primary-600 font-medium hover:underline">
+              Gulf visa hub →
+            </Link>
+          </div>
+          <div className="grid gap-4 sm:grid-cols-2">
+            {[...EDITORIAL_ARTICLES]
+              .sort((a, b) => (b.lastVerified ?? b.publishedAt).localeCompare(a.lastVerified ?? a.publishedAt) || b.publishedAt.localeCompare(a.publishedAt))
+              .slice(0, 6)
+              .map((article) => (
+                <Link
+                  key={article.slug}
+                  href={`/guides/${article.slug}`}
+                  className="block bg-white border border-gray-200 rounded-xl p-5 hover:border-primary-300 hover:shadow-md transition-all group"
+                >
+                  <h3 className="font-bold text-primary-800 mb-2 text-sm leading-snug group-hover:text-primary-600 transition-colors">
+                    {article.title}
+                  </h3>
+                  <p className="text-xs text-gray-500 leading-relaxed line-clamp-3">{article.metaDescription}</p>
+                  <div className="mt-3 text-xs text-gray-500">Checked {article.lastVerified ?? article.publishedAt}</div>
+                </Link>
+              ))}
+          </div>
+        </div>
+
         {categories.map((cat) => {
           const articles = EDITORIAL_ARTICLES.filter((a) => a.category === cat);
           return (

@@ -6,7 +6,7 @@ import Breadcrumb from "@/components/Breadcrumb";
 export const metadata: Metadata = {
   title: "Disclaimer",
   description:
-    "Full disclaimer for VisaProcessInfo. Our content is for general informational purposes only and does not constitute legal or immigration advice. Read before using this website.",
+    "VisaProcessInfo disclaimer: our content is general information only and is not legal or immigration advice. Read it before relying on any guide.",
   alternates: { canonical: "https://visaprocessinfo.com/disclaimer" },
 };
 

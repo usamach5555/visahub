@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import { fitTitle, fitDescription } from "@/lib/seo";
 import CountryComparisonTool from "@/components/CountryComparisonTool";
 
 export const metadata: Metadata = {
-  title: "Country Comparison Tool — Compare Visa Requirements Side by Side",
-  description: "Compare visa fees, processing times, difficulty levels, and requirements across 2-3 countries side by side. Make informed decisions about where to apply with our free comparison tool.",
+  title: { absolute: fitTitle("Country Comparison Tool — Compare Visa Requirements Side by Side | VisaProcessInfo") },
+  description: fitDescription("Compare visa fees, processing times, difficulty levels, and requirements across 2-3 countries side by side. Make informed decisions about where to apply with our free comparison tool."),
   alternates: { canonical: "https://visaprocessinfo.com/tools/country-comparison" },
 };
 
