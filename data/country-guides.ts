@@ -1248,4 +1248,123 @@ export const COUNTRY_GUIDES: EditorialArticle[] = [
       },
     ],
   },
+
+  {
+    slug: "kuwait-work-visa-pakistanis-status-2026",
+    title: "Kuwait Work Visa for Pakistanis 2026: Is It Open?",
+    metaDescription:
+      "Kuwait lifted its 19-year visa ban on Pakistanis in May 2025 and now issues work, family, visit and tourist visas. How hiring works through PAM, what is still unconfirmed in Dec 2026, and the scams to avoid.",
+    category: "country-guide",
+    publishedAt: "2026-12-21",
+    lastVerified: "2026-12-21",
+    readingTimeMinutes: 6,
+    tags: ["kuwait visa", "kuwait work visa pakistan", "kuwait visa ban lifted", "PAM", "overseas employment"],
+    sources: [
+      { label: "Kuwait ends 19-year visa ban on Pakistanis, thousands of jobs ahead — Gulf News", url: "https://gulfnews.com/world/asia/pakistan/thousands-of-jobs-ahead-as-kuwait-ends-longstanding-visa-ban-on-pakistanis-1.500156329" },
+      { label: "Kuwait lifts visa ban on Pakistani citizens after 19-year hiatus — Geo News, 27 May 2025", url: "https://www.geo.tv/amp/606360-kuwait-lifts-visa-ban-on-pakistani-citizens-after-19-year-hiatus" },
+      { label: "Kuwait lifts 19-year visa ban on Pakistanis — Dawn", url: "https://www.dawn.com/news/1913873/kuwait-lifts-19-year-visa-ban-on-pakistanis" },
+      { label: "Pakistan says will resume exporting skilled workers to Kuwait — Arab News", url: "https://www.arabnews.com/node/2610587/pakistan" },
+      { label: "Kuwait Work Visa for Pakistanis 2026: Is It Open? — HCM Global (recruiter blog, secondary)", url: "https://hcmglobalgroup.com/kuwait-work-visa-pakistanis-2026" },
+    ],
+    sections: [
+      {
+        heading: "Quick answer",
+        body: `**Yes. Kuwait's visa ban on Pakistanis was lifted in May 2025, after about 19 years.**\n\n- Pakistan's Ministry of Overseas Pakistanis said Kuwait resumed issuing **work, family, visit, dependent, tourist and commercial visas** to Pakistani nationals. The ministry's focal person said these visas can be obtained through Kuwait's **online platform**.\n- Gulf News reported opportunities mainly in **healthcare, oil and energy, and skilled labour**, and an initial batch of about **1,200 nurses**.\n- Pakistan's overseas-employment ministry later said it would **resume exporting skilled workers** to Kuwait (Arab News).\n\nThe ban lifting does **not** mean every job offer is genuine, and it does not remove the need for a real employer.`,
+      },
+      {
+        heading: "What is confirmed and what is not",
+        body: `| Item | Status |\n|---|---|\n| Visa ban lifted (May 2025) | Reported by Dawn, Geo, Gulf News and others, citing Pakistan's government |\n| Visa categories reopened | Work, family, visit, dependent, tourist, commercial, as stated by Pakistan's ministry focal person |\n| Applications through an online platform | Stated by the same official |\n| Labour agreement (MoU) between Pakistan and Kuwait | A recruiter blog says the countries agreed in Feb 2026 to prepare one; **we found no confirmation that it has been signed** |\n| Fees, exact document sequence, visa validity | **Not confirmed**: no official fee schedule found |`,
+      },
+      {
+        heading: "How hiring usually works",
+        body: `A worker cannot simply "buy" a work visa. The typical path, as summarised by a recruiter blog and not by an official page, is:\n\n1. Get a **written offer** from a registered Kuwaiti employer.\n2. Confirm the employer is registered and has access to Kuwait's **Public Authority for Manpower (PAM)** system.\n3. The **employer** requests the work permit through PAM.\n4. Complete the **medical and document** steps.\n5. When the visa is issued, check your **name, employer and dates**.\n6. Complete residence and registration after you arrive.\n\nDocuments commonly asked for: passport, CNIC copies, educational and trade certificates (attested), the offer letter, a medical fitness report, police clearance if required, and photos. Nurses and other health workers also need a professional licence path. **Confirm the exact list with the employer and the official portal.**`,
+      },
+      {
+        heading: "Scams to avoid",
+        body: `Gulf visa demand attracts fake agents. Be cautious if you see:\n\n- a **visit visa sold as a work visa**,\n- a "**guaranteed**" visa or job,\n- **large payments before you have a written offer**,\n- an agent **holding your passport**,\n- urgent social-media offers, or "**special quota**" and "direct visa" claims.\n\nPakistani workers can check overseas-employment rules with the **Bureau of Emigration and Overseas Employment** and the **Pakistan Embassy in Kuwait**, and should report suspect agents there.`,
+      },
+      {
+        heading: "Before you pay anyone",
+        body: `1. Ask for the **employer's name and registration details** and verify them independently.\n2. Get the **offer and the cost breakdown in writing**.\n3. Never hand over your original passport to an agent before the visa process is clear.\n4. Check the **visa itself** on arrival-side official channels when issued, and make sure it is a **work** visa with your employer's name.\n5. Re-check this page's date: policies for Gulf labour recruitment change often.`,
+      },
+    ],
+  },
+
+  {
+    slug: "us-immigrant-visa-pause-ended-pakistan-visa-bond",
+    title: "US Immigrant Visa Pause Is Over: What Pakistanis Should Know",
+    metaDescription:
+      "The State Department says its 75-country immigrant visa pause, which included Pakistan, ended on 21 August 2026. Pakistan is also not on the new US visa-bond list of 50 countries. What is confirmed and what still applies.",
+    category: "country-guide",
+    publishedAt: "2026-12-21",
+    lastVerified: "2026-12-21",
+    readingTimeMinutes: 5,
+    tags: ["us immigrant visa pause", "pakistan us visa", "us visa bond", "green card", "immigrant visa"],
+    sources: [
+      { label: "US announces suspension of immigrant visa processing for Pakistan, 74 other countries from Jan 21 — Dawn, 14 Jan 2026", url: "https://www.dawn.com/news/1966944" },
+      { label: "US immigrant visa processing pause: Pakistanis can still submit applications — Dawn, 15 Jan 2026", url: "https://www.dawn.com/news/1967126" },
+      { label: "US Immigrant Visa Pause Lifted for Pakistan: Next Steps — Pakistan Era", url: "https://pakera.pk/us-immigrant-visa-pause-lifted-pakistan-court-order/" },
+      { label: "Pakistan gets a pass on new US visa bond rule — Dawn, 4 Aug 2026", url: "https://www.dawn.com/news/amp/2020480" },
+      { label: "US visa bond scheme leaves Pakistan out — Express Tribune, 5 Aug 2026", url: "https://tribune.com.pk/story/2622119/us-visa-bond-scheme-leaves-pakistan-out" },
+    ],
+    sections: [
+      {
+        heading: "Quick answer",
+        body: `- The US State Department **paused immigrant visa issuance** for nationals of **75 countries, including Pakistan**, from **21 January 2026**.\n- Law-firm and Pakistani news coverage say the State Department confirmed on its official page, updated **28 August 2026**, that the pause is **"no longer in effect" as of 21 August 2026**, after a federal court ruling.\n- Pakistan is **not on the list of 50 countries** covered by the permanent US **visa bond** programme, according to Dawn and the Express Tribune.\n- **Non-immigrant visas** (tourist, student, work) were **never part of the pause**.`,
+      },
+      {
+        heading: "Timeline",
+        body: `| Date | What happened |\n|---|---|\n| 14 Jan 2026 | State Department announced an immigrant-visa pause for Pakistan and 74 other countries, effective 21 January, over public-charge and vetting concerns |\n| 15 Jan 2026 | State Department clarified that applicants could still **submit applications and attend interviews**, but **no immigrant visas would be issued** during the pause |\n| 21 Jan 2026 | Pause took effect |\n| 1 Aug 2026 | Permanent visa bond rules took effect (Pakistan not covered) |\n| 21 Aug 2026 | Pause reported **no longer in effect** after a court ruling |\n| 28 Aug 2026 | State Department updated its page to say so |`,
+      },
+      {
+        heading: "What the end of the pause does and does not mean",
+        body: `Ending the pause removes **that** reason for refusing an immigrant visa. It does **not** mean automatic approval. Normal eligibility, security screening and **public-charge** checks still apply, and other country-specific measures may remain.\n\nPakistan Era reports that the **US Embassy in Islamabad says it is processing immigrant visas in all categories, but waits are long**. A separate report dated 21 December 2026 cites a Cato Institute estimate that **more than 200,000** immigrants worldwide are still waiting abroad for approval. That figure is an estimate, not an official statistic.\n\nIf your case was refused or delayed during the pause, ask the embassy or your lawyer how your case is being handled now. Court-ordered steps for re-reviewing earlier refusals were reported to be **on hold**, so do not assume anything.`,
+      },
+      {
+        heading: "The US visa bond: does it apply to Pakistanis?",
+        body: `Dawn reported that the US made its **visa bond programme permanent**. Under it, a consular officer may require selected applicants to post a **refundable bond of $10,000 to $20,000** before issuing a **B-1 business or B-2 tourist** visa.\n\n- It covers **50 countries**, including Bangladesh and Nepal. **Pakistan and India are not on the list.**\n- The bond is **not automatic**. Officers decide case by case.\n- It is **refunded** if you follow your visa conditions and leave the US before your authorised stay ends. Overstaying risks forfeiture.\n- Dawn says **no reason was given** for leaving Pakistan off the list.`,
+      },
+      {
+        heading: "What to do now",
+        body: `1. Use only the **official US embassy and State Department pages** for your case. Treat "guaranteed approval" offers as scams.\n2. If you applied before 21 January 2026, check your **case status** and keep your documents current.\n3. For a tourist or business visa, the bond rule is **not currently reported to apply to Pakistani passports**, but check again before you apply, since the list can change.\n4. Keep an eye on the embassy's announcements for interview wait times.`,
+      },
+    ],
+  },
+
+  {
+    slug: "pak-id-online-passport-visa-services-overseas-pakistanis-2027",
+    title: "Pak ID Online Passport and Visa Services for Pakistanis",
+    metaDescription:
+      "Interior Minister Mohsin Naqvi says overseas Pakistanis can get passport, NICOP and visa services through the Pak ID platform from 1 January 2027. What was announced, NADRA's warning about agents, and what is still unclear.",
+    category: "country-guide",
+    publishedAt: "2026-12-21",
+    lastVerified: "2026-12-21",
+    readingTimeMinutes: 4,
+    tags: ["pak id", "nadra", "nicop", "overseas pakistanis", "pakistan passport online", "uae pakistanis"],
+    sources: [
+      { label: "Pakistanis in UAE to get online passport and visa services from Jan 1, 2027 — Gulf Today, 13 Dec 2026", url: "https://www.gulftoday.ae/news/2026/12/13/pakistanis-in-uae-to-get-online-passport-and-visa-services-from-jan1-2027" },
+    ],
+    sections: [
+      {
+        heading: "Quick answer",
+        body: `Pakistan's Interior Minister **Mohsin Naqvi** announced that **overseas Pakistanis** will be able to get **passport, identity card (NICOP) and visa services** through the **Pak ID online platform** from **1 January 2027**, according to Gulf Today (13 December 2026).\n\nHe said people would **no longer need to visit embassies or stand in queues**, adding: "No waiting, no agent mafia and no recommendations."`,
+      },
+      {
+        heading: "What is clear",
+        body: `- **Services named:** passport, NICOP and visa services.\n- **Platform:** the **Pak ID** online platform. NADRA also promotes its **Pak ID mobile app** for ID cards, family registration certificates (FRCs) and other documents.\n- **Start date:** **1 January 2027**.\n- The app lets users **complete biometric verification, upload documents and track applications**, and officials say it handles **over 10,000 cases daily** (an official claim, not independently verified).`,
+      },
+      {
+        heading: "NADRA's warning about private agents",
+        body: `NADRA urged applicants to use **official offices and authorised online platforms**, including Pak ID. It warned against private firms that reportedly sell **preferential NICOP and passport appointments** in London for a fee while displaying government insignia, naming one company. NADRA says it has **authorised no such firms**, will **not take responsibility** for financial or data losses from unauthorised services, and that **legal action** is being started against them.\n\nThe lesson: **do not pay a third party for a "priority appointment"** unless NADRA or the embassy itself lists them.`,
+      },
+      {
+        heading: "What is still unclear",
+        body: `The report does **not** say:\n\n- the **eligibility, fees and step-by-step process** for the online passport and visa services,\n- whether the service is **only for the UAE** (the headline) or for **all overseas Pakistanis** (the body),\n- whether **biometric passport enrolment and delivery** will be fully online.\n\nUntil NADRA or the Ministry publishes a guide, treat the details as **announced, not yet confirmed**.`,
+      },
+      {
+        heading: "How to prepare",
+        body: `1. Bookmark **NADRA's official website and the Pak ID app** and avoid links sent over social media or messaging apps.\n2. Check your **CNIC/NICOP and passport expiry dates** and renew early.\n3. After 1 January 2027, read the **official instructions** before paying any fee.\n4. Report anyone offering a "guaranteed" or "priority" service in your name to NADRA.`,
+      },
+    ],
+  },
 ];
