@@ -5,7 +5,7 @@ import { EDITORIAL_ARTICLES } from "@/data/editorial-articles";
 export const metadata: Metadata = {
   title: "Visa Guides — Expert Immigration Advice",
   description:
-    "In-depth visa guides covering rejection analysis, problem-solving, and country comparisons. Expert immigration editorial content to help you apply with confidence.",
+    "In-depth visa guides on refusals, problem-solving and country comparisons, researched from official government sources to help you apply with confidence.",
   alternates: { canonical: "https://visaprocessinfo.com/guides" },
 };
 
