@@ -8,6 +8,11 @@ import {
 } from "@/data/editorial-articles";
 import { breadcrumbSchema, articleSchema } from "@/lib/jsonld";
 import AdSlot from "@/components/ads/AdSlot";
+import { fitTitle, fitDescription } from "@/lib/seo";
+import { SITE_URL } from "@/lib/site";
+
+const DEFAULT_OG_IMAGE =
+  "https://images.unsplash.com/photo-1553697388-94e804e2f0f6?w=1200&h=630&auto=format&q=85&fit=crop";
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -21,15 +26,27 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const article = getEditorialBySlug(slug);
   if (!article) return {};
+  const title = fitTitle(`${article.title} | VisaProcessInfo`);
+  const description = fitDescription(article.metaDescription);
+  const url = `${SITE_URL}/guides/${article.slug}`;
   return {
-    title: article.title,
-    description: article.metaDescription,
-    alternates: { canonical: `https://visaprocessinfo.com/guides/${article.slug}` },
+    title: { absolute: title },
+    description,
+    alternates: { canonical: url },
     openGraph: {
-      title: article.title,
-      description: article.metaDescription,
+      title,
+      description,
+      url,
+      siteName: "VisaProcessInfo",
       type: "article",
       publishedTime: article.publishedAt,
+      images: [{ url: DEFAULT_OG_IMAGE, width: 1200, height: 630, alt: article.title }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description,
+      images: [DEFAULT_OG_IMAGE],
     },
   };
 }
