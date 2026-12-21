@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { fitTitle, fitDescription } from "@/lib/seo";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import Image from "next/image";
@@ -56,8 +57,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   // OG images at 1200×630 for social media (hero images use default 1920×1080)
   const imageUrl = getVisaTypeImageUrl(visa.slug, 1200, 630);
   return {
-    title: `${visa.name} Guide ${new Date().getFullYear()} — Requirements, Process & Countries`,
-    description: `Complete ${visa.name.toLowerCase()} guide for ${new Date().getFullYear()}. Requirements, step-by-step process, fees, and country-specific information for 127 destinations worldwide.`,
+    title: { absolute: fitTitle(`${visa.name} Guide ${new Date().getFullYear()} — Requirements, Process & Countries | VisaProcessInfo`) },
+    description: fitDescription(`Complete ${visa.name.toLowerCase()} guide for ${new Date().getFullYear()}. Requirements, step-by-step process, fees, and country-specific information for 127 destinations worldwide.`),
     alternates: { canonical: `https://visaprocessinfo.com/visa/${visa.slug}` },
     openGraph: {
       images: [{ url: imageUrl, width: 1200, height: 630, alt: `${visa.name} guide` }],
