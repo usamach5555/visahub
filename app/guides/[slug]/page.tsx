@@ -6,7 +6,8 @@ import {
   getEditorialBySlug,
   getAllEditorialSlugs,
 } from "@/data/editorial-articles";
-import { breadcrumbSchema, articleSchema } from "@/lib/jsonld";
+import { breadcrumbSchema, articleSchema, faqSchema } from "@/lib/jsonld";
+import { GUIDE_FAQS } from "@/data/guide-faqs";
 import AdSlot from "@/components/ads/AdSlot";
 import { fitTitle, fitDescription } from "@/lib/seo";
 import { SITE_URL } from "@/lib/site";
@@ -72,9 +73,21 @@ export default async function EditorialGuidePage({ params }: Props) {
   const article = getEditorialBySlug(slug);
   if (!article) notFound();
 
-  const relatedArticles = EDITORIAL_ARTICLES.filter(
-    (a) => a.slug !== slug && a.category === article.category
-  ).slice(0, 3);
+  // Related guides: rank by shared tags first, then by recency, so a Qatar
+  // guide links to other Qatar/Gulf guides instead of an arbitrary country.
+  const tagSet = new Set(article.tags.map((t) => t.toLowerCase()));
+  const relatedArticles = EDITORIAL_ARTICLES.filter((a) => a.slug !== slug)
+    .map((a) => ({
+      a,
+      score:
+        a.tags.reduce((n, t) => n + (tagSet.has(t.toLowerCase()) ? 2 : 0), 0) +
+        (a.category === article.category ? 1 : 0),
+    }))
+    .filter((x) => x.score > 0)
+    .sort((x, y) => y.score - x.score || y.a.publishedAt.localeCompare(x.a.publishedAt))
+    .slice(0, 3)
+    .map((x) => x.a);
+  const faqs = GUIDE_FAQS[slug] ?? [];
 
   const articleLd = articleSchema({
     title: article.title,
@@ -94,6 +107,9 @@ export default async function EditorialGuidePage({ params }: Props) {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd) }} />
+      {faqs.length > 0 && (
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
+      )}
 
       {/* Hero */}
       <div className="bg-gradient-to-br from-primary-950 via-primary-900 to-primary-800 text-white pt-24 pb-10">
@@ -274,6 +290,23 @@ export default async function EditorialGuidePage({ params }: Props) {
                 </div>
               </div>
             </div>
+
+            {/* FAQ */}
+            {faqs.length > 0 && (
+              <section className="mt-10">
+                <h2 className="text-xl font-bold text-primary-800 mb-3 pb-2 border-b border-gray-100">
+                  Frequently asked questions
+                </h2>
+                <div className="space-y-4">
+                  {faqs.map((f) => (
+                    <div key={f.question}>
+                      <h3 className="font-semibold text-primary-800 text-sm mb-1">{f.question}</h3>
+                      <p className="text-sm text-gray-700 leading-relaxed">{f.answer}</p>
+                    </div>
+                  ))}
+                </div>
+              </section>
+            )}
 
             {/* Related guides */}
             {relatedArticles.length > 0 && (
