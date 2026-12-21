@@ -1367,4 +1367,171 @@ export const COUNTRY_GUIDES: EditorialArticle[] = [
       },
     ],
   },
+
+  {
+    slug: "qatar-family-residence-visa-salary-documents-2026",
+    title: "Qatar Family Residence Visa 2026: Salary, Documents, Steps",
+    metaDescription:
+      "How to bring your wife and children to Qatar on a family residence visa: the QAR 10,000 salary rule (QAR 6,000 with employer housing), eligible professions, documents, Metrash steps and where sources disagree on fees.",
+    category: "country-guide",
+    publishedAt: "2026-12-21",
+    lastVerified: "2026-12-21",
+    readingTimeMinutes: 6,
+    tags: ["qatar family visa", "qatar family residence visa", "metrash", "qatar id", "family sponsorship"],
+    sources: [
+      { label: "Qatar Family Residence Visa 2026 — Qatar Visa Help (secondary)", url: "https://qatarvisahelp.com/qatar-family-residence-visa-2026/" },
+      { label: "Qatar Family Residence Visa 2026: Salary Rule and Fees — Wathim (secondary)", url: "https://www.wathim.com/blog/qatar-family-residence-visa-guide" },
+      { label: "Qatar Entry Visa vs Work Visa vs Family Residence Visa Explained — Qatar Living", url: "https://www.qatarliving.com/assets/article/qatar-entry-work-family-visa-explained" },
+      { label: "Apply for Family Residence Visa Qatar: 2026 Guide — Qatar Alive (secondary)", url: "https://qataralive.com/apply-family-residence-visa-qatar/" },
+    ],
+    sections: [
+      {
+        heading: "Quick answer",
+        body: `To sponsor your family for **long-term residence** in Qatar you generally need:\n\n- a valid **Qatar ID (QID)** of your own,\n- a salary of at least **QAR 10,000 a month**, or **QAR 6,000 if your employer provides family housing** (shown in your contract),\n- a **technical, specialised or non-labour profession** on your QID,\n- suitable accommodation and **health insurance** for each dependant.\n\nYou apply through the **Metrash app** or the **Ministry of Interior (MOI) e-services**. Most secondary guides we read agree on these figures, but we could not open the MOI page itself, so confirm the thresholds on Metrash before you plan around them.`,
+      },
+      {
+        heading: "Family residence vs family visit",
+        body: `| | Family residence visa | Family visit visa |\n|---|---|---|\n| Purpose | Family **lives** in Qatar | Short **visit** |\n| Qatar ID issued | Yes | No |\n| Typical length | Tied to residence permit (renewable) | About 30 to 90 days, as reported |\n| Medical test and biometrics | Yes, after arrival | Not generally |\n| Right to work | No | No |\n\nIf your goal is only a few weeks together, see our guide on Qatar visit and family visit visas.`,
+      },
+      {
+        heading: "Who qualifies as a sponsor",
+        body: `Secondary guides describe the MOI checks as automated and tied to your **contract and WPS-verified salary**:\n\n| Situation | Reported minimum |\n|---|---|\n| Salary without employer family housing | QAR 10,000 a month |\n| Private sector with employer-provided family housing | QAR 6,000 a month |\n\nTwo points that cause rejections:\n\n- A **cash housing allowance does not automatically count**. Reports say MOI wants **employer-provided family housing** shown in the contract or a company letter.\n- **Labour-classified jobs** (for example drivers, cleaners, general labourers) are generally **not eligible**, even at a higher salary.\n\nOlder pages mention QAR 7,000 with housing. We treat that as outdated and recommend using the figures above, then checking Metrash.`,
+      },
+      {
+        heading: "Documents usually requested",
+        body: `- Your **Qatar ID** and passport copy.\n- **Attested marriage certificate** and **attested birth certificates** for children. Attestation normally runs through your home country's foreign ministry and the Qatar embassy, so start early.\n- Passport copies and photos for each dependant.\n- Your **employment contract** or a salary/housing letter from your employer.\n- Proof of **accommodation** and **health insurance**.\n\nThe exact checklist can change per case, so use the one shown in Metrash.`,
+      },
+      {
+        heading: "Steps and costs",
+        body: `1. Check you meet the salary, housing and profession rules.\n2. Attest your family documents.\n3. Apply in **Metrash** or through MOI e-services (employers' PROs often file for staff).\n4. After approval and arrival, the family completes a **medical test, biometrics and Qatar ID** issuance.\n\n**Costs:** Qatar Living reports the current MOI fee for the initial family residence visa as **QAR 200**. Sources disagree on the later residence-permit/QID fee (figures of QAR 400 and QAR 500 per person per year appear), and one guide mentions QAR 500 to convert a visit visa. **We could not verify the fee schedule**, so use the amount shown in the MOI service when you apply. Typical approval times of two to four weeks are reported by secondary sites, not by MOI.`,
+      },
+    ],
+  },
+
+  {
+    slug: "qatar-visit-visa-hayya-family-visit-companion",
+    title: "Qatar Visit Visas 2026: Hayya, Family Visit and Companion",
+    metaDescription:
+      "Qatar visit visa routes in 2026: Hayya tourist visa, GCC resident visa, the QAR 100 companion visa for GCC citizens, family visit visas via Metrash, who needs one, and what sources say about fees.",
+    category: "country-guide",
+    publishedAt: "2026-12-21",
+    lastVerified: "2026-12-21",
+    readingTimeMinutes: 6,
+    tags: ["qatar visit visa", "hayya", "qatar family visit visa", "qatar tourist visa", "qatar companion visa"],
+    sources: [
+      { label: "Qatar Tourist Visa via Hayya: Step-by-Step Guide — Qatar Living, 22 Nov 2026", url: "https://www.qatarliving.com/en/article/qatar-tourist-visa-hayya-how-to-apply" },
+      { label: "Qatar Family Visit Visa: How to Apply Online — Qatar Living, 22 Nov 2026", url: "https://www.qatarliving.com/en/article/qatar-family-visit-visa-apply-online" },
+      { label: "Qatar Publishes New Fee for Companion Visa — Legit.ng", url: "https://www.legit.ng/world/1742602-qatar-publishes-fee-companion-visa-applied-online/" },
+      { label: "Qatar Visit Visa for GCC Residents 2026 — Visarun (secondary)", url: "https://visarun.ai/blog/qatar-visit-visa-for-gcc-residents-2026" },
+      { label: "Qatar Family Visit Visa: Everything You Need to Know — Wego", url: "https://blog.wego.com/?p=108358" },
+    ],
+    sections: [
+      {
+        heading: "Quick answer",
+        body: `Which Qatar visit route you use depends on **who you are and who is inviting you**:\n\n| You are | Usual route |\n|---|---|\n| Visa-exempt nationality | Enter without a prior visa (check the MOI list) |\n| Other nationality needing a visa | **Hayya tourist visa (A1)**, applied for before you travel |\n| Resident of another GCC country | Hayya **GCC resident visa (A2)** or the MOI visa on arrival, screened by profession |\n| Companion of a GCC citizen | **Hayya A4 companion visa**, applied online |\n| Relative of a Qatar resident | **Family visit visa** sponsored by the resident |\n\nQatar Tourism now calls what used to be "visa on arrival" **"visa-free entry"** in some places, but conditions still depend on nationality. Always use the official nationality checker rather than a friend's experience.`,
+      },
+      {
+        heading: "Hayya tourist visa (A1)",
+        body: `Qatar Living's step-by-step guide says visa-exempt nationalities may enter without a prior application, while nationalities that require a visa should apply for the tourist visa **through Hayya before travelling**, on the website or the Hayya app. **Each adult family member applies on their own account.** The same guide says official MOI material does **not publish a fixed fee** for the Hayya tourist visa: the amount, if any, appears at checkout.\n\nSome third-party guides quote about **QAR 100** for certain e-visas and visa-on-arrival categories, and approval times of a few working days. Treat those as indicative.`,
+      },
+      {
+        heading: "GCC residents and the A4 companion visa",
+        body: `Visarun reports that, as of September 2026, GCC residents have two paid routes: the **Hayya GCC resident visa (A2)** approved before you fly, and the **MOI visa on arrival** at about **QAR 100 for up to 30 days**, both screened by profession. This is a secondary source, so check eligibility yourself.\n\nFor companions of **GCC citizens**, outlets report the **A4 companion visa** is applied for entirely online through the Hayya portal or app, with a **non-refundable QAR 100** fee and no embassy visit.`,
+      },
+      {
+        heading: "Family visit visa (sponsored by a Qatar resident)",
+        body: `If a family member lives and works in Qatar, they can apply for you through **Metrash or the MOI website**, with no office visit needed (Qatar Living):\n\n1. Open Metrash and tap **Visa**.\n2. Choose **Issue Visa**.\n3. Select **Family Visit**.\n4. Open **Family Visit Application**.\n\nWhat to expect, from Wego and other guides:\n\n- It is mainly for immediate family but, according to Wego, **can now also be issued to other relatives** of the resident.\n- **Each person, including infants, needs their own visa**, and visitors need **health insurance** for the stay.\n- The visa **does not allow work**.\n- Reported length is about **30 to 90 days**.\n- Qatar Living says official family-visit sources **do not publish the government fee**, so we are not quoting one. Some secondary sites mention **QAR 200** and a salary floor of **QAR 5,000** for the sponsor; we could not verify either.`,
+      },
+      {
+        heading: "Before you book",
+        body: `1. Confirm which route applies to **your passport** on the MOI visa service.\n2. Apply **before** buying non-refundable flights.\n3. Carry the visa PDF or Hayya QR code, a **hotel or host address**, a **return ticket** and **insurance**.\n4. For Pakistani, Indian and Thai passports, read our separate guide: there is a **hotel-booking rule through Discover Qatar** and the position at Doha airport has been unsettled.\n5. Use only official portals and be wary of anyone selling "guaranteed" visas.`,
+      },
+    ],
+  },
+
+  {
+    slug: "dubai-family-visa-sponsorship-salary-documents-2026",
+    title: "Dubai Family Visa 2026: Salary, Documents, Parents",
+    metaDescription:
+      "How to sponsor your wife, children or parents in Dubai: the AED 4,000 salary rule (AED 3,000 with housing), documents, the GDRFA vs ICP difference, the parents' route and typical timelines.",
+    category: "country-guide",
+    publishedAt: "2026-12-21",
+    lastVerified: "2026-12-21",
+    readingTimeMinutes: 6,
+    tags: ["dubai family visa", "uae family sponsorship", "gdrfa", "icp", "sponsor parents dubai"],
+    sources: [
+      { label: "Family visa sponsorship in the UAE in 2026 — Upper Setup (cites u.ae, ICP, GDRFA)", url: "https://uppersetup.com/en/blog/family-visa-sponsorship-in-the-uae-in-2026-spouse-children" },
+      { label: "UAE Family Visa Sponsorship 2026: Salary, Fees and Steps — Vivos Group (position at 8 Oct 2026)", url: "https://vivosgroup.com/ae/insights/uae-family-residence-visa-sponsorship/" },
+      { label: "UAE Family Visa: Sponsoring Your Wife and Children — Global Sky Visa", url: "https://www.globalskyvisa.ae/family-visa-dubai" },
+      { label: "Family Visa Sponsorship in Dubai — UAE Expert Hub", url: "https://www.uaeexperthub.com/process/family-visa-sponsorship-dubai/" },
+      { label: "Federal Authority for Identity, Citizenship, Customs & Port Security (ICP)", url: "https://icp.gov.ae/en/" },
+    ],
+    sections: [
+      {
+        heading: "Quick answer",
+        body: `To sponsor a spouse and children in the UAE, secondary guides that cite the **UAE Government portal (u.ae), ICP and GDRFA Dubai** all give the same test:\n\n- a **monthly salary of at least AED 4,000**, or **AED 3,000 if your employer provides your accommodation**,\n- a valid **UAE residence visa and Emirates ID**,\n- **suitable housing**. In Dubai, GDRFA asks for an attested **Ejari tenancy** or a **title deed** in the sponsor's name.\n\nThe figure is set at administrative level, so we could not match it to a published law. **Confirm it on the GDRFA Dubai or ICP service page** before you apply.`,
+      },
+      {
+        heading: "Who you can sponsor",
+        body: `- **Spouse.**\n- **Children:** guides say **unmarried daughters of any age** and **sons under 25**.\n- **Parents:** a separate, stricter route (below).\n\nThe dependant's visa can run **1, 2 or 3 years** but can never expire after **your own permit**. Women residents who meet the same income and housing test can sponsor eligible family members.`,
+      },
+      {
+        heading: "Documents usually needed",
+        body: `- Your **residence visa and Emirates ID**, valid at the time of application.\n- Each family member's **passport**, valid for at least six months, and photo.\n- **Attested marriage certificate** and **birth certificates**, usually attested in the home country and by the UAE embassy.\n- A **salary certificate** or attested employment contract. Business owners can use their **trade licence and bank statements** instead.\n- The **tenancy contract** (Ejari in Dubai) or title deed.\n- **Health insurance**, which Dubai law requires the sponsor to provide, plus the **medical fitness test** and Emirates ID for each family member once they are in the UAE.\n\nDubai residents typically open a **sponsor file at an Amer centre**, reported at about **AED 230** for a first-time file. Treat typing-centre quotes as indicative.`,
+      },
+      {
+        heading: "Parents: a different route",
+        body: `Standard family rules do not simply extend to parents. According to Vivos Group's October 2026 summary, **GDRFA Dubai uses a humanitarian route**: a **salary of at least AED 10,000**, an attested tenancy contract, **three months' bank statements**, committee review and a **guarantee of AED 5,000 per approved request** (maximum AED 15,000).\n\nThere is also a **humanitarian route for a wife and children** where the salary is under AED 4,000 and their permits expired or were cancelled inside the UAE. Check GDRFA directly before relying on these details.`,
+      },
+      {
+        heading: "Dubai (GDRFA) vs other emirates (ICP)",
+        body: `| | Dubai | Abu Dhabi, Sharjah and others |\n|---|---|---|\n| Authority | GDRFA Dubai | ICP |\n| Income test | AED 4,000, or 3,000 with housing | Same |\n| Housing proof | Ejari or title deed | Tenancy documents |\n| Sponsor file | Opened at an Amer centre | Active sponsor file required |\n| Processing | About 48 hours for the visa step, excluding medical and attestation (reported) | Varies |`,
+      },
+      {
+        heading: "Mistakes that delay applications",
+        body: `1. Attesting documents **late**. This is the slowest step.\n2. Applying when your **own visa is close to expiry**.\n3. Using a lookalike website. **Type official addresses yourself** and use the ICP smart app or GDRFA channels.\n4. Assuming a **visit visa converts easily** into a residence visa without checking the in-country status-change rules.\n5. Letting dependants' visas lapse. Renewal grace periods are covered in our Dubai residence-renewal guide.`,
+      },
+    ],
+  },
+
+  {
+    slug: "uae-freelance-visa-azad-visa-explained-2026",
+    title: "UAE Freelance Visa vs Azad Visa: Costs and Rules (2026)",
+    metaDescription:
+      "People often search for an 'azad visa' in the UAE. The legal alternative is a freelance permit and visa. Costs from AED 7,500, who needs an NOC, what is unconfirmed, and why working on a visit visa is a violation.",
+    category: "country-guide",
+    publishedAt: "2026-12-21",
+    lastVerified: "2026-12-21",
+    readingTimeMinutes: 6,
+    tags: ["uae freelance visa", "azad visa", "dubai freelancer permit", "gofreelance", "freelance visa cost"],
+    sources: [
+      { label: "Freelance visa in Dubai: permit vs LLC, cost, rules — Legarithm", url: "https://legarithm.io/uae/blog/freelance-permit-vs-llc/" },
+      { label: "Dubai Freelance Visa (2026): Costs, Requirements & Setup — Al Arabiya Group (secondary)", url: "https://alarabiyagroup.ae/dubai-freelance-visa-2026/" },
+      { label: "Dubai Freelance Visa 2026: Costs, Requirements and How to Apply — Jobs in Dubai", url: "https://jobsindubai.ae/moving-to-dubai/freelance-visa/" },
+      { label: "Freelance Visa UAE 2026: Permit, Cost and Setup Guide — Emirabiz", url: "https://emirabiz.com/uae-freelance-permit/" },
+      { label: "UAE Visit Visa From Pakistan: Current Position — Pakistan Era", url: "https://pakera.pk/uae-visit-visa-pakistan-position/" },
+    ],
+    sections: [
+      {
+        heading: "What people mean by an \"azad visa\"",
+        body: `In Roman Urdu and Hindi searches, **"azad visa"** (free visa) usually means a visa that is **not tied to a real employer or job**, so the holder looks for work freely. It is a popular term, **not an official UAE visa category**, and we found no UAE authority that issues a visa under that name.\n\nA visit visa is **not permission to work**. Pakistan Era notes that working on one is a violation and leaves the worker without the protections of registered overseas employment. If you want to work for yourself legally in the UAE, the lawful route is a **freelance permit with a matching residence visa**, explained below.`,
+      },
+      {
+        heading: "How a freelance visa actually works",
+        body: `A **freelance permit** authorises you to work independently in a listed activity. A **residence visa** is a separate step that lets you live in the UAE under that permit.\n\n- Typical requirements reported: valid passport (six months), educational certificates, a clean record, a medical test, and in some cases **two years of experience**.\n- If you are **currently employed in the UAE**, you generally need a **No Objection Certificate (NOC)** from your sponsor before you freelance legally.\n- The 5-year **Green Visa** for self-employed people has stricter conditions. Jobs in Dubai reports a **MOHRE freelance permit**, a degree or specialised diploma, and income of **AED 360,000 a year over the past two years** or proof of solvency.`,
+      },
+      {
+        heading: "What it costs",
+        body: `Published figures vary by source and free zone. Reported government-level items for Dubai's **GoFreelance** (Dubai Development Authority) route:\n\n| Item | Reported amount (AED) |\n|---|---|\n| Freelance permit | 7,500 a year, plus about 20 in Knowledge and Innovation Dirhams |\n| Establishment card | About 2,000 |\n| Two-year residence visa | About 5,042 |\n\nWith the medical test, Emirates ID and insurance, **first-year totals are quoted between about AED 9,000 and AED 20,000** depending on the free zone and what is included. Advertised "from AED 6,000" prices rarely cover everything. **Ask for a written itemised quote.**`,
+      },
+      {
+        heading: "What we could not confirm",
+        body: `- Emirabiz states that some Dubai clusters **suspended visa issuance in 2026** and that freelancers use permits from another emirate with Dubai residency. Another source lists the GoFreelance visa at AED 5,042. **These conflict**, so ask the free zone whether it currently issues the **residence visa** and not just the permit.\n- Exact eligibility lists, processing times and renewal costs.\n- Whether a freelance visa lets you **sponsor family** in your case. The family sponsorship income test still applies, so see our Dubai family visa guide.`,
+      },
+      {
+        heading: "Protect yourself",
+        body: `1. Do not buy a "free visa" or "azad visa" from an agent. If the person selling it is not your employer or a licensed free zone, you may be paying for a visit visa or nothing at all.\n2. Deal only with **licensed free zones or official government channels**. Check the permit on the authority's own site.\n3. Get **fees, validity and cancellation terms in writing**.\n4. Never hand your passport to a middleman.\n5. If you are unsure whether your plan is legal, ask the authority first and avoid working until your permit is issued.`,
+      },
+    ],
+  },
 ];
