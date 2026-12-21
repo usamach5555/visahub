@@ -1091,7 +1091,7 @@ export const COUNTRY_GUIDES: EditorialArticle[] = [
 
   {
     slug: "qatar-free-visa-on-arrival-pakistan-india-thailand",
-    title: "Qatar Free Visa on Arrival for Pakistanis, Indians and Thais: What Is Confirmed (Dec 2026)",
+    title: "Qatar Free Visa on Arrival for Pakistanis: What Is Confirmed",
     metaDescription:
       "Qatar's Ministry of Interior lists a free 30-day visa on arrival for Pakistani, Indian and Thai passport holders. The listed conditions, the Discover Qatar hotel rule, and what is still unconfirmed after the December entry-refusal reports.",
     category: "country-guide",
@@ -1131,7 +1131,7 @@ export const COUNTRY_GUIDES: EditorialArticle[] = [
 
   {
     slug: "dubai-residence-visa-renewal-grace-period-fines",
-    title: "Dubai Residence Visa Renewal 2026: Grace Period, Fines and the New WhatsApp Service",
+    title: "Dubai Residence Visa Renewal 2026: Grace Period and Fines",
     metaDescription:
       "How to renew a Dubai residence visa: the 60- and 180-day grace periods, the AED 50-a-day overstay fine, the Salama WhatsApp service started 7 December 2026, the medical test, and which reported 2026 changes are not yet confirmed.",
     category: "country-guide",
@@ -1164,6 +1164,87 @@ export const COUNTRY_GUIDES: EditorialArticle[] = [
       {
         heading: "Safe renewal checklist",
         body: `1. Start **at least a month before expiry**, not after.\n2. Check and clear **traffic fines** first.\n3. Book the medical test and keep the certificate ready.\n4. Use the **official GDRFA/ICP channels or the Salama WhatsApp number** above. Type web addresses yourself and be careful with lookalike sites and unsolicited calls.\n5. Keep the new visa and Emirates ID record and check the expiry date on both.`,
+      },
+    ],
+  },
+
+  {
+    slug: "uae-visit-visa-pakistan-status-december-2026",
+    title: "UAE Visit Visa for Pakistanis: Open or Not? (Dec 2026)",
+    metaDescription:
+      "Visit visas for Pakistani passport holders reopened through registered UAE travel agents in August 2026, but refusals stay high and Emirates reportedly told a passenger transit visas are not being issued. What is confirmed and what is not.",
+    category: "country-guide",
+    publishedAt: "2026-12-21",
+    lastVerified: "2026-12-21",
+    readingTimeMinutes: 6,
+    tags: ["uae visa pakistan", "dubai visit visa pakistan", "uae visa ban", "transit visa", "pakistani passport"],
+    sources: [
+      { label: "UAE Restarts Visit Visas for Pakistanis — ProPakistani, 2 Aug 2026", url: "https://propakistani.pk/2026/08/02/uae-restarts-visit-visas-for-pakistanis/" },
+      { label: "Pakistan dismisses reports of UAE visa restriction — VisaVerge, Sept 2026", url: "https://www.visaverge.com/uae/pakistan-dismisses-reports-of-uae-visa-restriction-on-pakistanis-says-foreign-office-spokesperson/" },
+      { label: "UAE not issuing transit visas to Pakistanis, Emirates tells passenger — The Thursday Times, 11 Dec 2026", url: "https://thursdaytimes.com/2026/12/11/news/international/uae-not-issuing-transit-visas-to-pakistanis-emirates/" },
+      { label: "UAE Visit Visas for Pakistanis: What Is Open and What Is Not — Pakistan Era, 14 Aug 2026", url: "https://pakera.pk/uae-visit-visa-pakistan-position/" },
+    ],
+    sections: [
+      {
+        heading: "Quick answer",
+        body: `**Yes, UAE visit visas for Pakistani passport holders are being issued, but not easily, and not through a published UAE rule.**\n\n- Visit visas were **reported reopened on about 1–2 August 2026** for Pakistanis applying through **registered travel agencies**, according to travel-industry representatives and a UAE embassy official quoted by Pakistani media.\n- Both governments have repeatedly said there is **no official ban**. Applicants nevertheless report long delays, extra screening and many refusals.\n- On **11 December 2026**, Emirates support reportedly told a passenger that UAE immigration was **not issuing transit visas to Pakistani nationals**, so a Dubai Connect stopover was unavailable. That message is **secondhand** and no formal announcement has been found.`,
+      },
+      {
+        heading: "Timeline of what was reported",
+        body: `| Date | What happened | Source type |\n|---|---|---|\n| May 2026 | The Pakistani government told the Senate there was no evidence Pakistanis were being specifically targeted | Government statement, reported by media |\n| 1–2 Aug 2026 | Visit visas reported resumed through registered agents; family applications reported to do better than solo ones | Travel agents and a UAE embassy official |\n| 10 Sep 2026 | Pakistan's Foreign Office spokesperson said the UAE was still issuing visas and no official ban existed | Foreign Office briefing |\n| 10–11 Dec 2026 | Pakistan's Parliamentary Affairs Minister told the National Assembly the situation had become difficult and was "not limited to Pakistanis"; Emirates reportedly said transit visas were not being issued | Minister's statement; passenger's post |`,
+      },
+      {
+        heading: "How people are applying",
+        body: `Reports say Pakistanis generally cannot apply on their own for an ordinary visit visa. The usual routes are:\n\n- a **registered travel agent** in Pakistan, or\n- a **sponsor** in the UAE, such as a resident relative.\n\nFactors that were reported to help: a **solid bank statement**, a **previous travel history**, a **sponsor**, and **travelling with family**. Reports do not give a full official document list and fee amounts vary by agent, so ask for an itemised quote and the official application reference.\n\nA visit visa **is not permission to work**. Working on one is a violation and leaves a worker without the protections of registered overseas employment.`,
+      },
+      {
+        heading: "What the governments have said",
+        body: `Pakistan's Foreign Office spokesperson said on 10 September 2026 that delays and extra screening were **not a blanket stop**. He cited his own five-year averages: about **7,000–8,000** Pakistanis repatriated from the UAE per year against about **40,000–50,000** employed with UAE visas. These figures are his and were not independently verified.\n\nOn 10 December, the Parliamentary Affairs Minister said the UAE situation had become difficult since the regional war involving Iran, that security concerns affected nationals of several countries, and that the Foreign Ministry was in contact with the UAE government. We found **no published UAE policy** setting out any restriction.`,
+      },
+      {
+        heading: "What is still unconfirmed",
+        body: `- Whether any restriction exists on **transit** visas only, or on all visa types. The Thursday Times could not establish this.\n- **Refusal rates.** Agents say they are high, but no figures were published.\n- The **exact reopening date** and the full document list.\n- Any **official UAE confirmation** on a public page. The position comes from announcements and visa-sector reports, which agent-run sites may present with a commercial interest.`,
+      },
+      {
+        heading: "How to protect your money and your trip",
+        body: `1. **Do not pay for a visa you cannot verify.** Ask your agent for the application number and check the visa status on the official UAE immigration channels once issued.\n2. **Avoid non-refundable tickets and hotels** until the visa is in your hands.\n3. If you plan a **stopover in Dubai on a Pakistani passport**, ask the airline in writing whether the transit or stopover product is available for your passport before you book.\n4. Do not work on a visit visa. If you want a job in the UAE, use the registered overseas-employment route.\n5. Re-check before each trip. This position has changed several times in 2026.`,
+      },
+    ],
+  },
+
+  {
+    slug: "eu-entry-exit-system-uae-advisory-airport-queues",
+    title: "EES Border Checks: UAE Warns of 3-Hour Schengen Queues",
+    metaDescription:
+      "On 21 December 2026 the UAE Foreign Ministry warned travellers to Europe about long queues from the EU Entry/Exit System biometric checks. What EES is, who it affects, and how to avoid missing your connection.",
+    category: "country-guide",
+    publishedAt: "2026-12-21",
+    lastVerified: "2026-12-21",
+    readingTimeMinutes: 4,
+    tags: ["EES", "entry exit system", "schengen", "biometric border check", "airport queues", "uae advisory"],
+    sources: [
+      { label: "UAE issues travel advisory over delays linked to new Schengen entry system — The National, 21 Dec 2026", url: "https://thenationalnews.com/news/uae/2026/12/21/uae-issues-travel-advisory-over-delays-linked-to-new-schengen-entry-system" },
+    ],
+    sections: [
+      {
+        heading: "Quick answer",
+        body: `On **21 December 2026**, the UAE Ministry of Foreign Affairs advised UAE citizens and residents travelling to Europe to **allow extra airport time** because of the EU's new **biometric border checks**. The ministry warned that passport-control waits **could exceed three hours at some airports** during peak periods, which raises the risk of **missed onward flights**, especially on **short connections at the first Schengen airport**.\n\nThe advisory, as reported by The National, **does not name airports** and **gives no start date or rollout schedule**.`,
+      },
+      {
+        heading: "What the Entry/Exit System is",
+        body: `The EU's **Entry/Exit System (EES)** applies at **Schengen-zone borders**. According to the report:\n\n- It **replaces manual passport stamping** for eligible non-EU travellers with **digital entry and exit records**.\n- **Facial images and fingerprints** are collected at first registration and **verified on later entries and exits**.\n- It covers **non-EU nationals on short stays**, and is meant to **flag visa overstays** and strengthen border management.\n\nThe advisory mentions **no exemptions**. For eligibility, dates and which border points use it, check the official EU or national border-authority pages before you travel.`,
+      },
+      {
+        heading: "What this means for your trip",
+        body: `| Situation | Practical effect |\n|---|---|\n| First time entering the Schengen area | You are likely to be registered with a face image and fingerprints, which takes longer than a stamp |\n| Later trips | Your details are verified against the record rather than re-collected |\n| Short connection at the first Schengen airport | Highest risk of missing the next flight if queues are long |\n| Peak travel days | The ministry says waits could pass three hours at some airports |`,
+      },
+      {
+        heading: "The ministry's advice",
+        body: `- **Arrive early** for check-in, security and passport control.\n- Be **ready for biometric registration** on your first Schengen entry.\n- **Avoid tight connections**, especially at the first European airport.\n- Check **passport validity** and entry conditions, and keep **tickets and accommodation documents** with you.\n- **Monitor airline and airport updates** before and during the trip.\n\nIf you book a multi-leg itinerary on separate tickets, a long queue can cost you the whole onward flight. A single ticket with a protected connection is safer.`,
+      },
+      {
+        heading: "What we could not verify",
+        body: `This guide rests on **one news report of the UAE advisory**. We did not find the advisory text on an official page, and the report gives no airports, dates or exemptions. Treat the "three hours" figure as the ministry's warning for peak periods, not an average wait.`,
       },
     ],
   },
