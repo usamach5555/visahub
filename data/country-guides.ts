@@ -1116,7 +1116,7 @@ export const COUNTRY_GUIDES: EditorialArticle[] = [
       },
       {
         heading: "Conditions reported for the free visa",
-        body: `The conditions below come from news coverage of the MOI listing, and the three outlets do not all list the same items:\n\n- A **passport valid for at least three months** (Daily Pakistan). Older MOI wording quoted by airlines said six months, so **carry a passport with six months' validity** to be safe.\n- A **confirmed return ticket**.\n- **Valid health insurance** from an accredited provider.\n- A **confirmed hotel booking**. The MOI says the booking must be made through the **Discover Qatar** website; bookings made on other travel sites may not be accepted.\n\nThe stay may be limited to the dates of the hotel booking, which is why the maximum is "30 days *or* the hotel period".`,
+        body: `The conditions below come from news coverage of the MOI listing, and the three outlets do not all list the same items:\n\n- A **passport valid for at least three months** (Daily Pakistan). Older MOI wording quoted by airlines said six months, so **carry a passport with six months' validity** to be safe.\n- A **confirmed return ticket**.\n- **Valid health insurance** from an accredited provider.\n- A **confirmed hotel booking**. The MOI says the booking must be made through the **Discover Qatar** website; bookings made on other travel sites may not be accepted.\n\nThe stay may be limited to the dates of the hotel booking, which is why the maximum is "30 days or the hotel period".`,
       },
       {
         heading: "What we could not confirm",
@@ -1531,6 +1531,161 @@ export const COUNTRY_GUIDES: EditorialArticle[] = [
       {
         heading: "Protect yourself",
         body: `1. Do not buy a "free visa" or "azad visa" from an agent. If the person selling it is not your employer or a licensed free zone, you may be paying for a visit visa or nothing at all.\n2. Deal only with **licensed free zones or official government channels**. Check the permit on the authority's own site.\n3. Get **fees, validity and cancellation terms in writing**.\n4. Never hand your passport to a middleman.\n5. If you are unsure whether your plan is legal, ask the authority first and avoid working until your permit is issued.`,
+      },
+    ],
+  },
+  {
+    slug: "uk-visa-changes-january-2027-graduate-visa-settlement",
+    title: "UK Visa Changes From January 2027: What Applies to You",
+    metaDescription:
+      "Dated list of UK rule changes from 1 January 2027: Graduate visa cut to 18 months, 10-year settlement for many Skilled Worker holders from 27 January, and who is exempt.",
+    category: "country-guide",
+    publishedAt: "2026-12-21",
+    lastVerified: "2026-12-21",
+    readingTimeMinutes: 6,
+    tags: ["uk visa 2027", "graduate visa 18 months", "skilled worker settlement", "uk ilr 10 years", "uk immigration rules"],
+    sources: [
+      { label: "UK visa changes 2027: Who will have to wait longer for permanent residence? — Gulf News (last updated 13 Dec 2026)", url: "https://gulfnews.com/world/europe/uk-visa-changes-2027-who-will-have-to-wait-longer-for-permanent-residence-1.500782449" },
+      { label: "UK Reduces Stay Duration for Graduate International Students — ProPakistani", url: "https://propakistani.pk/2025/10/16/uk-reduces-stay-duration-for-graduate-international-students/amp/" },
+      { label: "UK Graduate visa cut to 18 months for 2027 graduates — Bloom Pakistan", url: "https://bloompakistan.com/?p=114275" },
+      { label: "Flash Alert 2026-072 — KPMG (English language requirement for settlement from 26 March 2027)", url: "https://kpmg.com/xx/en/our-insights/gms-flash-alert/2026/flash-alert-2026-072.html" },
+      { label: "GOV.UK: Immigration Rules and Statements of Changes", url: "https://www.gov.uk/government/collections/immigration-rules-statement-of-changes" },
+    ],
+    sections: [
+      {
+        heading: "Quick answer",
+        body: `Several UK rule changes take effect between **1 January and 27 January 2027**. The two that matter most to Pakistani students and workers are:\n\n- **Graduate visa:** the standard length falls from **two years to 18 months** for applications from **1 January 2027**. PhD graduates keep **36 months**.\n- **Skilled Worker settlement:** from **27 January 2027** the standard wait for indefinite leave to remain (ILR) rises from **five to 10 years** for many workers, with exemptions listed below.\n\nThis page is based on a Gulf News summary of the latest Statement of Changes plus two other reports. We could not open the full GOV.UK rules text, so check your own case against the official page before you act.`,
+      },
+      {
+        heading: "Dates at a glance",
+        body: `| Date | Change | Who it affects |\n|---|---|---|\n| 1 Jan 2027 | Graduate visa becomes 18 months (36 for PhD) | New Graduate visa applicants |\n| 1 Jan 2027 | Temporary Shortage List starts; Immigration Salary List closes | Employers sponsoring below degree level (RQF 6) |\n| 4 Jan 2027 | Family visa financial evidence checks | Sponsors using employment income |\n| 27 Jan 2027 | First phase of Earned Settlement: 10-year ILR route | Many Skilled Worker holders |\n| 26 Mar 2027 | English requirement for settlement rises from B1 to B2 | Many settlement applicants (KPMG) |\n\nGulf News gives both 31 December 2026 and 1 January 2027 for the closing of the Immigration Salary List, so treat that date as unclear.`,
+      },
+      {
+        heading: "Graduate visa: 18 months",
+        body: `The reduction applies to **graduates applying from 1 January 2027**. A report from Bloom Pakistan says students who finished before 2027 keep the current two years, but the Gulf News summary speaks of applications from 1 January, so confirm which date counts for you.\n\n- **PhD graduates** keep **36 months**.\n- The government has said it intends to restore 36 months for graduates of high-performing universities, but **no date is set**.\n- The Graduate visa cannot be extended. You switch to another route, such as Skilled Worker, if you qualify.`,
+      },
+      {
+        heading: "Skilled Worker: settlement in 10 years",
+        body: `From **27 January 2027** the standard qualifying period for ILR rises from five to **10 years** for many Skilled Worker holders. Gulf News notes that there is **no blanket exemption for people already in the UK**.\n\nReported exemptions that keep the five-year route:\n\n- **Higher earners:** at least **£50,271** from the sponsor at the time of application, and meeting the occupation's going rate, which can be higher.\n- **Public service professionals:** eligible healthcare and education jobs at RQF Level 6 or above.\n- **Existing care workers** who applied to enter or switch before **12 May 2025** and meet a **£25,000** earnings test.\n- **Certain support workers** such as nursing auxiliaries and teaching assistants on national pay scales who applied before 12 May 2025.\n\nPeople who qualify through the higher-earner or transitional routes are described as getting a **one-off chance to apply after five years**, generally within **28 days** of completing the five-year period. Do not rely on that without reading the rule that covers you.`,
+      },
+      {
+        heading: "Family visas and employers",
+        body: `- **Family visas:** from **4 January 2027** decision-makers can check whether the employment and income used as financial evidence are genuine. The financial threshold itself is **unchanged**.\n- **Employers:** the Temporary Shortage List replaces the Immigration Salary List for roles below RQF Level 6. Listed occupations close on **31 July 2028**, and continued eligibility after that is not guaranteed.`,
+      },
+      {
+        heading: "What to do now",
+        body: `1. **Graduating soon?** Count your Graduate visa from the date you can apply, and plan a switch to Skilled Worker early.\n2. **Already on Skilled Worker?** Check your pay against £50,271 and your job's going rate, and ask your employer whether you fit a transitional group.\n3. **Planning settlement in 2027 or later?** Allow for a **B2 English** requirement from 26 March 2027 (reported by KPMG).\n4. **Never pay an agent** who guarantees a UK visa or sponsorship. Check the sponsor on the official register.\n\nReports also say English and settlement proposals will continue into 2027 and 2028, so rules may change again.`,
+      },
+    ],
+  },
+  {
+    slug: "saudi-package-visa-pakistanis-what-is-known",
+    title: "Saudi Package Visa for Pakistanis: What Is Known",
+    metaDescription:
+      "Saudi Arabia's Package Visa bundles flights, hotel and an e-tourist visa in one booking. What the Saudi Tourism Authority announced in July 2026, what is reported, and what is still unclear.",
+    category: "country-guide",
+    publishedAt: "2026-12-21",
+    lastVerified: "2026-12-21",
+    readingTimeMinutes: 5,
+    tags: ["saudi package visa", "saudi tourist visa pakistan", "saudi etourist visa", "visit saudi arabia", "package visa pilot"],
+    sources: [
+      { label: "Saudi Arabia launches 'Package Visa' to simplify travel for Pakistanis, other visitors — Arab News Pakistan (7 Jul 2026)", url: "https://www.arabnews.pk/node/2649936" },
+      { label: "All You Need to Know About Saudi Arabia's New Package Visa for Pakistanis — ProPakistani (13 Jul 2026)", url: "https://propakistani.pk/2026/07/13/all-you-need-to-know-about-saudi-arabias-new-package-visa-for-pakistanis/amp/" },
+      { label: "KSA launches 'Package Visa' — Daily Times (8 Jul 2026)", url: "https://dailytimes.com.pk/1519166/ksa-launches-package-visa-to-simplify-travel-for-pakistanis-other-visitors/" },
+      { label: "Saudi Arabia's official tourist visa portal", url: "https://visa.visitsaudi.com/" },
+    ],
+    sections: [
+      {
+        heading: "Quick answer",
+        body: `The **Package Visa** is a pilot announced by the Saudi Tourism Authority on **7 July 2026**. Eligible travellers book flights, a hotel and a tourist visa **in one purchase** from a qualified travel provider, rather than applying for the visa separately.\n\nIt is **not** the same as the normal tourist e-visa, and it is **not** an Umrah visa. Arab News says it starts with **selected international travel providers** before wider expansion. Arab News does not say which Pakistani agents or platforms are included, so do not assume any agent who says "Package Visa" is authorised.`,
+      },
+      {
+        heading: "What Arab News and ProPakistani report",
+        body: `| Point | Arab News (7 Jul 2026) | ProPakistani (13 Jul 2026) |\n|---|---|---|\n| What it is | Tourist visa applied for as part of an integrated travel package | Digital option to book flights, hotels, insurance and e-tourist visa in one transaction |\n| Provider | "Qualified travel and tourism service providers", none named | Not confirmed in the text we saw |\n| Price | Not stated | Minimum package SAR 4,000 per adult for the first two days, plus SAR 1,000 per extra day; visa fee and travel health insurance SAR 402.21 |\n| Eligibility | "Eligible travellers", no criteria | Not confirmed in the text we saw |\n\nThe price figures come from **one secondary report** and are not in the Arab News article, so treat them as **reported, not confirmed**. We could not open the Saudi Tourism Authority announcement.`,
+      },
+      {
+        heading: "What is still unclear",
+        body: `- Which **Pakistani passport holders** qualify automatically.\n- Which **providers and platforms** are approved.\n- **Validity, length of stay** and whether it is single or multiple entry.\n- **Which countries** are in the first phase, and when it expands.\n\nPakistani travel to Saudi Arabia is large, with industry estimates cited by Arab News of about **2.87 million trips in 2025**, which is also why scammers target the topic.`,
+      },
+      {
+        heading: "Before you pay",
+        body: `1. Ask the agent for the **provider's name as shown by Saudi tourism channels**, not a screenshot.\n2. Check the **total price** against the figures above and ask what is refundable if the visa is refused.\n3. If you only want a visit and your passport qualifies, compare with the **regular e-visa** on the official portal, which does not need a package.\n4. Never send passport copies to an unknown number or pay into a personal account.\n5. Remember that **Umrah, Hajj and work** each have their own routes. A tourist package does not cover them.`,
+      },
+    ],
+  },
+  {
+    slug: "saudi-family-entry-visa-skilled-workers-pakistani-expats",
+    title: "Saudi Family Visa for Skilled Workers: What Changed",
+    metaDescription:
+      "Saudi Arabia lets eligible skilled workers arrange family entry visas while their own visa is processed. Who is covered, what the Ministry of Interior announced, and what is still not published.",
+    category: "country-guide",
+    publishedAt: "2026-12-21",
+    lastVerified: "2026-12-21",
+    readingTimeMinutes: 4,
+    tags: ["saudi family visa", "saudi family entry visa", "skilled expatriate workers", "saudi dependants", "pakistani workers saudi arabia"],
+    sources: [
+      { label: "Saudi Arabia eases family visa rules for workers from Pakistan, other countries — Pakistan Observer (dated 8 Oct 2026)", url: "https://pakobserver.net/?p=780816" },
+      { label: "Saudi Ministry of Interior (Absher)", url: "https://www.absher.sa/" },
+    ],
+    sections: [
+      {
+        heading: "Quick answer",
+        body: `Saudi Arabia's Ministry of Interior has announced a measure that lets **eligible skilled expatriate workers** arrange **entry visas for certain family members at the same time** as their own employment visa, instead of waiting until the worker has arrived.\n\nThe only source we found is a **Pakistan Observer report dated 8 October 2026**. It names Pakistan in the headline but does not list countries, and it **does not define "skilled"**. We could not open the Ministry of Interior's own notice, so check Absher or your employer's Qiwa account before you plan anything.`,
+      },
+      {
+        heading: "Who is reported to be covered",
+        body: `Qualifying dependants are listed as:\n\n- the worker's **spouse**\n- **sons younger than 25**\n- **unmarried daughters**\n\nThe report does not say whether parents or other relatives are included, and it does not say whether the age limit is exactly 25.`,
+      },
+      {
+        heading: "How it is said to work",
+        body: `- Family entry visas are **processed alongside the worker's own employment visa**, so the family does not wait for that to finish first.\n- After dependants enter the Kingdom, their **residency formalities** are completed under Saudi Arabia's existing laws and administrative rules.\n- The Ministry of Interior announced it, **developed with the Ministries of Foreign Affairs and Human Resources and Social Development**.`,
+      },
+      {
+        heading: "What has not been published",
+        body: `- What counts as a **skilled** worker, and whether every nationality is eligible.\n- The **application steps**, platform, **fees** and processing time.\n- Whether the visa is for **visit or residence** until formalities are done.\n\nUntil these are published, ask your employer's government-relations officer what applies to your job title and contract.`,
+      },
+      {
+        heading: "Checklist before you bring family",
+        body: `1. Get **written confirmation** from your employer that you qualify.\n2. Prepare **attested marriage and birth certificates**, as for any family visa.\n3. Confirm **housing and cost of living** before travel, since fees and insurance rules can apply.\n4. Do not pay anyone who promises a "special family visa" outside the official platforms.`,
+      },
+    ],
+  },
+  {
+    slug: "us-spouse-immigrant-visa-pakistan-wait-time-2026",
+    title: "US Spouse Visa From Pakistan: Wait Time After the Freeze",
+    metaDescription:
+      "Dawn reports US immigrant visas for Pakistani spouses fell sharply in 2026 and interviews now follow documents completed in September 2025. What the court ordered, and what to plan for.",
+    category: "country-guide",
+    publishedAt: "2026-12-21",
+    lastVerified: "2026-12-21",
+    readingTimeMinutes: 5,
+    tags: ["us spouse visa pakistan", "immigrant visa freeze", "ir1 cr1 pakistan", "us embassy islamabad", "immediate relative visa wait"],
+    sources: [
+      { label: "Marriage visa freeze — Dawn (19 Dec 2026), an opinion column by Rafia Zakaria", url: "https://www.dawn.com/news/2052249/marriage-visa-freeze" },
+      { label: "Status of U.S. Visa Services by Country — Boundless (4 Dec 2026)", url: "https://www.boundless.com/blog/us-embassy-and-consulate-statuses" },
+      { label: "US Embassy warns Pakistanis: no visas for giving birth — ARY News (4 Dec 2026)", url: "https://arynews.tv/us-embassy-warns-pakistani-citizens-no-visas-for-giving-birth" },
+      { label: "US Embassy Islamabad", url: "https://pk.usembassy.gov/" },
+    ],
+    sections: [
+      {
+        heading: "Quick answer",
+        body: `A Dawn column published on **19 December 2026** reports that, as of December, the US Embassy in Islamabad was **scheduling interviews for immediate relatives of US citizens whose documents were completed in September 2025**. That is a gap of roughly **15 months**, and it **does not include the time to approve the petition first**.\n\nThe author advises couples to be ready for **two years or longer**. That is her estimate, not an official processing time. This guide separates the reported facts from her opinion, and we could not confirm figures on the State Department site, so check it before making plans.`,
+      },
+      {
+        heading: "What Dawn reports as fact",
+        body: `- Pakistan was one of **75 countries** hit by an immigrant visa "freeze" in **January 2026**.\n- A **federal judge ruled the freeze illegal in August**, but the ruling has been **implemented slowly**.\n- In early December the judge ordered the State Department to take **"all reasonable steps" to reconsider affected applications by 19 March 2027**.\n- About **4,500 spousal visas** went to Pakistani nationals from **March 2025 to February 2026**, yet only **10** were issued in **February 2026**, a fall of more than 98% on the previous February.\n- **Petitions can still be filed**.\n- **Spousal immigrant visas are exempt from annual quotas.**`,
+      },
+      {
+        heading: "What is opinion, not fact",
+        body: `The columnist argues the measures are part of a wider effort to **cut US migration sharply**, and that **normal processing might not return until 2029 or later**. She also says long waits strain engagements and careers. These are her views and a forecast, so do not treat them as official dates.`,
+      },
+      {
+        heading: "How this relates to the earlier pause",
+        body: `Our guide on the **US immigrant visa pause and visa bond** covers the State Department's statement that the pause was no longer in effect from **21 August 2026** after the court ruling. The Dawn column describes what applicants see in practice: **slow restarts and long queues**. Both can be true, so read the official line and the on-the-ground waiting time together.`,
+      },
+      {
+        heading: "What to do if you are waiting",
+        body: `1. **Keep filing and keep your documents current.** Expired civil documents or medical results delay an interview.\n2. **Check your case status** on the official USCIS and NVC systems, not on third-party sites.\n3. **Do not pay anyone for a "fast-track" appointment.** The embassy does not sell priority slots.\n4. **Tourist or fiancé travel is a separate matter.** A visitor visa cannot be used to marry and stay, and the embassy has warned that visitor visas must not be used for **giving birth** in the US.\n5. Consider a **lawyer licensed in the US** for complicated cases, and verify them on the state bar's site.\n\nWe are not lawyers, and this is general information, not legal advice.`,
       },
     ],
   },

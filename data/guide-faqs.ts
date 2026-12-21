@@ -195,4 +195,72 @@ export const GUIDE_FAQS: Record<string, GuideFaq[]> = {
         "If you are currently employed in the UAE, guides say you generally need a No Objection Certificate from your sponsor before you freelance legally.",
     },
   ],
+  "uk-visa-changes-january-2027-graduate-visa-settlement": [
+    {
+      question: "How long is the UK Graduate visa from 2027?",
+      answer:
+        "The standard Graduate visa falls from two years to 18 months for applications from 1 January 2027. PhD graduates keep 36 months. The government has said it intends to restore 36 months for graduates of high-performing universities, but no date is set.",
+    },
+    {
+      question: "Does Skilled Worker settlement really take 10 years?",
+      answer:
+        "From 27 January 2027 the standard wait for indefinite leave to remain rises from five to 10 years for many Skilled Worker holders. Reported exemptions include people earning at least £50,271 from their sponsor, eligible public service professionals and some existing care workers.",
+    },
+    {
+      question: "Did the family visa income threshold change?",
+      answer:
+        "No. From 4 January 2027 decision-makers can check that the employment and income used as evidence are genuine, but the financial threshold itself is unchanged.",
+    },
+  ],
+  "saudi-package-visa-pakistanis-what-is-known": [
+    {
+      question: "What is the Saudi Package Visa?",
+      answer:
+        "A pilot announced by the Saudi Tourism Authority on 7 July 2026 that lets eligible travellers book flights, accommodation and a tourist visa in one purchase through qualified travel providers.",
+    },
+    {
+      question: "Can Pakistanis use the Package Visa?",
+      answer:
+        "Arab News does not say whether Pakistani passport holders qualify automatically, and it names no approved providers. Confirm eligibility with the provider and Saudi tourism channels before paying.",
+    },
+    {
+      question: "How much does the Package Visa cost?",
+      answer:
+        "ProPakistani reported a minimum of SAR 4,000 per adult for the first two days, SAR 1,000 per extra day, and SAR 402.21 for the visa fee and insurance. Arab News did not state prices, so treat these figures as reported, not confirmed.",
+    },
+  ],
+  "saudi-family-entry-visa-skilled-workers-pakistani-expats": [
+    {
+      question: "Who can a skilled worker bring to Saudi Arabia under the new measure?",
+      answer:
+        "The report lists the worker's spouse, sons younger than 25 and unmarried daughters. It does not say whether parents or other relatives are included.",
+    },
+    {
+      question: "Is the visa processed together with the worker's own visa?",
+      answer:
+        "Yes. Family entry visas are processed alongside the worker's employment visa, so the family does not wait until the worker has arrived. Residency formalities are completed after entry under existing rules.",
+    },
+    {
+      question: "How do I apply, and what does it cost?",
+      answer:
+        "The report does not give application steps, fees or processing times, and does not define skilled. Ask your employer and check the Ministry of Interior's official channels.",
+    },
+  ],
+  "us-spouse-immigrant-visa-pakistan-wait-time-2026": [
+    {
+      question: "How long is the US spouse visa wait for Pakistanis?",
+      answer:
+        "Dawn reported in December 2026 that the embassy was scheduling interviews for immediate relatives whose documents were completed in September 2025, not counting petition approval time. The columnist advises preparing for two years or more, which is her estimate.",
+    },
+    {
+      question: "What did the court order?",
+      answer:
+        "Dawn reports a federal judge ruled the January 2026 immigrant visa freeze illegal in August, and in early December ordered the State Department to take all reasonable steps to reconsider affected applications by 19 March 2027.",
+    },
+    {
+      question: "Are spousal visas subject to annual quotas?",
+      answer:
+        "No. Dawn notes that spousal immigrant visas remain exempt from annual quotas, and petitions can still be filed.",
+    },
+  ],
 };
