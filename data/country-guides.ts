@@ -1689,4 +1689,48 @@ export const COUNTRY_GUIDES: EditorialArticle[] = [
       },
     ],
   },
+  {
+    slug: "oman-work-visa-pakistanis-fees-process-2026",
+    title: "Oman Work Visa for Pakistanis: Fees, Process, Rules",
+    metaDescription:
+      "How an Oman work visa works for Pakistanis: the employer applies, reported OMR 20 fee, two-year validity, documents, the domestic-worker permit route, and what is still unconfirmed.",
+    category: "country-guide",
+    publishedAt: "2026-12-22",
+    lastVerified: "2026-12-22",
+    readingTimeMinutes: 6,
+    tags: ["oman work visa", "oman visa pakistan", "royal oman police", "oman labour permit", "gulf work visa pakistanis"],
+    sources: [
+      { label: "Oman work visa for Pakistani nationals: fees, requirements, age limit and validity — Pakistan Observer (10 Nov 2026)", url: "https://pakobserver.net/?p=786768" },
+      { label: "Oman Jobs for Pakistanis with launch of new work permit service — Pakistan Observer (10 Oct 2026)", url: "https://pakobserver.net/?p=781244" },
+      { label: "Oman considers lifting restrictions on arrival of Pakistani skilled workers — ARY News (6 Oct 2026)", url: "https://arynews.tv/oman-considers-lifting-restrictions-on-arrival-of-pakistani-skilled-workers" },
+      { label: "Pakistan, Oman discuss bilateral ties, visa issues in Muscat — Arab News Pakistan", url: "https://www.arabnews.pk/node/2620819/pakistan" },
+      { label: "Royal Oman Police e-visa services", url: "https://evisa.rop.gov.om/" },
+    ],
+    sections: [
+      {
+        heading: "Quick answer",
+        body: `An Oman work visa is **requested by the employer, not by the worker**. Pakistan Observer (10 November 2026) reports that the employer, or an authorised signatory, files an electronic form on the **Royal Oman Police (ROP)** website, and that the visa is granted **at the employer's request and responsibility**. A labour permit from the Ministry of Labour is needed unless a government body invites the worker.\n\nThere is no route for a Pakistani to buy an Oman work visa from an agent and arrive without an employer. We could not open the ROP pages, so the figures below are **reported by a secondary source** and the article itself gives no link to the official page. Check the ROP site before paying anything.`,
+      },
+      {
+        heading: "Reported fee, validity and age",
+        body: `| Item | Reported detail |\n|---|---|\n| Who applies | Employer or authorised signatory, on the ROP website |\n| Fee | OMR 20 (about Rs 14,381 at the article's rate of Rs 719 per rial) |\n| Validity | 2 years from the passport stamping date, multiple entry |\n| Minimum age | 21 (no maximum stated) |\n| Local sponsor | A person with full legal competence |\n\nThe article does not say **who pays the fee** or whether it covers other charges. The rupee amount will change with the exchange rate. Treat the 2-year validity and the age limit as **reported, not confirmed**.`,
+      },
+      {
+        heading: "Documents usually listed",
+        body: `- Two **photographs**.\n- A **passport valid for at least six months**.\n- The **labour permit** and a copy.\n- An **original and copy of a medical certificate** attested by the Ministry of Health.\n- **Approvals or letters** for certain jobs, such as teaching, religious, media, medical and engineering roles.\n\nThe form is in Arabic for Arab nationals and in English for others.`,
+      },
+      {
+        heading: "Domestic, farm and fishing workers: a separate permit",
+        body: `On 10 October 2026 Pakistan Observer reported that Oman's Ministry of Labour put its **special work permit service** online through the ministry's electronic services portal or Sanad service centres.\n\n- It covers mainly **domestic and household jobs** (housekeepers, nannies, drivers, gardeners, security guards, private nurses), plus **agriculture, camel and livestock breeding, horse-related work and artisanal fishing**.\n- The **employer files**, not the worker. Corporate jobs follow other procedures.\n- Processing is reported at **1 to 10 days** if documents are complete.\n- Reported fees range from **101 rials** for one to three domestic workers up to **241 rials** for some agricultural permits. These are described as reported and may not be official.\n- A work permit **does not guarantee entry**: ROP visa rules still apply.`,
+      },
+      {
+        heading: "Easing for Punjab workers: not decided",
+        body: `ARY News reported on 6 October 2026 that Oman's Minister of Agriculture, Fisheries and Water Resources told Punjab Chief Minister Maryam Nawaz that Oman would **consider** easing restrictions on skilled workers from Punjab. Construction, aquaculture and agriculture were named as sectors that would welcome them.\n\nThis came from a **Punjab government handout**, not an Omani statement. The article does not describe the restrictions, and **no decision or timeline has been published**. Nobody can honestly sell a "Punjab quota" visa on this basis.`,
+      },
+      {
+        heading: "Before you pay anyone",
+        body: `1. Ask for the **employer's name, licence and job offer in writing**, and check the job through Pakistan's Bureau of Emigration and Overseas Employment before you hand over money.\n2. Remember the visit-visa trap: a **visit visa is not a work visa**, and Oman has said workers must apply from abroad rather than convert a tourist visa (as reported by secondary sources).\n3. Do not pay for a **"free visa"** or a **guaranteed** job.\n4. Keep your **medical certificate and documents** attested exactly as the employer's PRO instructs.\n5. Confirm who pays the **visa fee, medical and ticket** before you sign.`,
+      },
+    ],
+  },
 ];

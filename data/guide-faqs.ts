@@ -263,4 +263,21 @@ export const GUIDE_FAQS: Record<string, GuideFaq[]> = {
         "No. Dawn notes that spousal immigrant visas remain exempt from annual quotas, and petitions can still be filed.",
     },
   ],
+  "oman-work-visa-pakistanis-fees-process-2026": [
+    {
+      question: "Who applies for an Oman work visa?",
+      answer:
+        "The employer or an authorised signatory files an electronic form on the Royal Oman Police website, and the visa is granted at the employer's request and responsibility. A labour permit is needed unless a government body invites the worker.",
+    },
+    {
+      question: "How much is the Oman work visa fee for Pakistanis?",
+      answer:
+        "Pakistan Observer reported OMR 20 (about Rs 14,381 at the article's exchange rate) and two-year multiple-entry validity. It does not say who pays, and it links no official page, so confirm on the ROP site.",
+    },
+    {
+      question: "Has Oman eased restrictions on Punjab workers?",
+      answer:
+        "Not yet. Oman's minister only agreed to consider a proposal in October 2026, according to a Punjab government handout reported by ARY News. No decision or timeline has been published.",
+    },
+  ],
 };
