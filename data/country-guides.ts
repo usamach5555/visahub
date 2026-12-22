@@ -1733,4 +1733,45 @@ export const COUNTRY_GUIDES: EditorialArticle[] = [
       },
     ],
   },
+  {
+    slug: "philippines-e-visa-pakistan-residents-december-2026",
+    title: "Philippines e-Visa for Pakistan Residents: How It Works",
+    metaDescription:
+      "The Philippine Embassy in Islamabad fully launched e-Visas on 1 December 2026. How to apply on evisa.gov.ph, the e-Travel step, official processing times and the limits.",
+    category: "country-guide",
+    publishedAt: "2026-12-22",
+    lastVerified: "2026-12-22",
+    readingTimeMinutes: 5,
+    tags: ["philippines e-visa", "philippines visa pakistan", "evisa.gov.ph", "etravel philippines", "philippine embassy islamabad"],
+    sources: [
+      { label: "Another country launches e-visa system in Pakistan — Daily Pakistan (1 Dec 2026)", url: "https://en.dailypakistan.com.pk/01-Dec-2026/another-country-launches-e-visa-system-in-pakistan" },
+      { label: "Pakistanis can apply for Philippine e-Visas online from December 1 — Pakistan Observer (30 Nov 2026)", url: "https://pakobserver.net/pakistanis-can-apply-for-philippine-e-visas-online-from-december-1/" },
+      { label: "Frequently Asked Questions on the Philippine e-Visa — official portal", url: "https://evisa.gov.ph/frequently-ask-questions" },
+      { label: "Philippine e-Visa FAQs — Philippine Embassy in Tokyo (official FAQ text)", url: "https://tokyo.philembassy.net/consular-section/services/visa/non-immigrant-visa-requirements/non-immigrant-visa-requirements-for-temporary-visitors-to-the-philippines-9a/frequently-asked-questions-faqs-on-the-philippine-e-visa/" },
+      { label: "Philippine e-Visa official portal", url: "https://evisa.gov.ph/" },
+      { label: "Philippine e-Travel registration", url: "https://etravel.gov.ph/" },
+    ],
+    sections: [
+      {
+        heading: "Quick answer",
+        body: `The **Philippine Embassy in Islamabad** has fully implemented its **e-Visa** system for residents of Pakistan from **1 December 2026**. It was officially rolled out on **5 October 2026** but ran on a limited basis until then.\n\n- Apply online at **evisa.gov.ph** (the official portal).\n- The approved e-Visa is **digital or printed** and is **no longer stuck in your passport**.\n- After it is issued, complete the **e-Travel** form at **etravel.gov.ph** within **72 hours before arrival**.\n\nThe Embassy notice, as reported by Daily Pakistan and Pakistan Observer, **does not give fee amounts, documents or validity**. We could not open the Embassy's own notice, so use the portal for those details.`,
+      },
+      {
+        heading: "How to apply, step by step",
+        body: `1. Create an account and apply at **evisa.gov.ph**. Use only this government portal, not agents who "issue Philippine visas".\n2. **Pay the fee** by direct bank transfer or onsite at the Embassy, "as applicable". No amounts are given in the news reports.\n3. Wait for the Embassy to issue the e-Visa. An email goes to the address you registered.\n4. Download it, keep a **printed copy**, then complete **e-Travel registration** at etravel.gov.ph **only after the e-Visa is issued** and within **72 hours before you land**.`,
+      },
+      {
+        heading: "Processing time",
+        body: `The official e-Visa FAQ (as shown on the portal and the Philippine Embassy in Tokyo's site) says processing takes:\n\n| Type | Official processing time |\n|---|---|\n| Single entry | **7 to 12 working days** |\n| Multiple entry | **15 to 21 working days** |\n\nThe Embassy FAQ adds that there is **no expedited processing**, so apply early and do not buy tickets that cannot be changed before you are approved. Those timings come from the general e-Visa FAQ, not from a notice specific to Pakistan.`,
+      },
+      {
+        heading: "Limits you should know",
+        body: `- An e-Visa **cannot be converted** to another visa type.\n- The authorised stay **cannot be extended**.\n- It is for **temporary visits**. For **study, work or other non-tourism purposes**, apply for a regular visa sticker at the Embassy.\n- The reports say "residents of Pakistan who are eligible". They do not explain who counts as eligible, so check the portal's eligibility pages before paying.`,
+      },
+      {
+        heading: "What is still unclear",
+        body: `- **Fee amounts** and currency, and whether an extra convenience fee applies.\n- The **validity period** and length of stay for Pakistani applicants.\n- The **list of documents** required.\n- When **onsite payment** applies instead of bank transfer.\n- Whether the **e-Travel form** has a fee.\n\nThis is a news-based summary, not an official notice. Confirm each point on evisa.gov.ph or with the Embassy before you pay.`,
+      },
+    ],
+  },
 ];

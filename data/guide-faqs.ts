@@ -280,4 +280,21 @@ export const GUIDE_FAQS: Record<string, GuideFaq[]> = {
         "Not yet. Oman's minister only agreed to consider a proposal in October 2026, according to a Punjab government handout reported by ARY News. No decision or timeline has been published.",
     },
   ],
+  "philippines-e-visa-pakistan-residents-december-2026": [
+    {
+      question: "Can Pakistanis apply for a Philippine e-Visa now?",
+      answer:
+        "Yes. The Philippine Embassy in Islamabad fully implemented e-Visas for residents of Pakistan from 1 December 2026, after a limited launch on 5 October 2026. Applications go through evisa.gov.ph.",
+    },
+    {
+      question: "How long does the Philippine e-Visa take?",
+      answer:
+        "The official e-Visa FAQ gives 7 to 12 working days for single entry and 15 to 21 working days for multiple entry, with no expedited processing. This is the general FAQ, not a Pakistan-specific notice.",
+    },
+    {
+      question: "Do I need to register anything after the e-Visa is issued?",
+      answer:
+        "Yes. Complete the e-Travel registration at etravel.gov.ph only after the e-Visa is issued, and within 72 hours before arrival.",
+    },
+  ],
 };
