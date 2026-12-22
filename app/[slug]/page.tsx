@@ -27,6 +27,7 @@ import { getCountryBySlug } from "@/data/countries-extended";
 import { getCountryImageUrl, getSectionImageUrl, HERO_BLUR_PLACEHOLDER } from "@/lib/images";
 import { howToSchema } from "@/lib/jsonld";
 import AdSlot from "@/components/ads/AdSlot";
+import { EDITORIAL_ARTICLES } from "@/data/editorial-articles";
 
 // Page types where FAQPage schema is semantically appropriate (not schema spam)
 const FAQ_SCHEMA_PAGE_TYPES = new Set(["details", "faq", "country-hub", "requirements"]);
@@ -197,6 +198,19 @@ export default async function ProgrammaticPage({ params }: Props) {
       name: "VisaProcessInfo Editorial Team",
     },
   };
+
+  // Editorial guides that are genuinely about this country (word match on title, tags or slug).
+  const aliasSet = new Set<string>([country.name.toLowerCase(), country.slug.toLowerCase()]);
+  if (country.slug === "uk") ["uk", "united kingdom", "britain"].forEach((a) => aliasSet.add(a));
+  if (country.slug === "usa") ["us", "usa", "united states"].forEach((a) => aliasSet.add(a));
+  if (country.slug === "uae") ["uae", "dubai", "abu dhabi"].forEach((a) => aliasSet.add(a));
+  const aliasRe = new RegExp(`\\b(${[...aliasSet].map((a) => a.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|")})\\b`, "i");
+  const countryGuides = pt === "country-hub"
+    ? EDITORIAL_ARTICLES
+        .filter((a) => aliasRe.test(`${a.title} ${a.tags.join(" ")} ${a.slug.replace(/-/g, " ")}`))
+        .sort((a, b) => (b.lastVerified ?? b.publishedAt).localeCompare(a.lastVerified ?? a.publishedAt))
+        .slice(0, 6)
+    : [];
 
   // FAQPage schema only on page types where Q&A is the primary content
   const faqSchemaData = FAQ_SCHEMA_PAGE_TYPES.has(pt) ? {
@@ -524,6 +538,28 @@ export default async function ProgrammaticPage({ params }: Props) {
                 ))}
               </div>
             </section>
+            {/* Latest guides for this country (country hubs only) */}
+            {pt === "country-hub" && countryGuides.length > 0 && (
+              <section className="bg-white rounded-2xl border border-gray-200 p-5 sm:p-7">
+                <h2 className="text-xl sm:text-2xl font-bold text-primary-800 mb-1">
+                  Latest {country.name} visa guides
+                </h2>
+                <p className="text-sm text-gray-500 mb-5">
+                  Sourced guides that separate what is confirmed from what is only reported.
+                </p>
+                <ul className="space-y-3">
+                  {countryGuides.map((g) => (
+                    <li key={g.slug}>
+                      <Link href={`/guides/${g.slug}`} className="block rounded-xl border border-gray-200 p-4 hover:border-primary-300 hover:shadow-sm transition-all">
+                        <span className="font-semibold text-primary-800 text-sm leading-snug">{g.title}</span>
+                        <span className="block text-xs text-gray-500 mt-1 line-clamp-2">{g.metaDescription}</span>
+                        <span className="block text-xs text-gray-400 mt-1.5">Checked {g.lastVerified ?? g.publishedAt}</span>
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            )}
             {/* Editorial Disclaimer */}
             <div className="bg-gray-50 border border-gray-200 rounded-2xl p-5">
               <div className="flex items-start gap-3">
