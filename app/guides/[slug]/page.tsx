@@ -12,8 +12,7 @@ import AdSlot from "@/components/ads/AdSlot";
 import { fitTitle, fitDescription } from "@/lib/seo";
 import { SITE_URL } from "@/lib/site";
 
-const DEFAULT_OG_IMAGE =
-  "https://images.unsplash.com/photo-1553697388-94e804e2f0f6?w=1200&h=630&auto=format&q=85&fit=crop";
+const ogImageFor = (slug: string) => `${SITE_URL}/og/${slug}.jpg`;
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -41,13 +40,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       siteName: "VisaProcessInfo",
       type: "article",
       publishedTime: article.publishedAt,
-      images: [{ url: DEFAULT_OG_IMAGE, width: 1200, height: 630, alt: article.title }],
+      images: [{ url: ogImageFor(article.slug), width: 1200, height: 630, alt: article.title }],
     },
     twitter: {
       card: "summary_large_image",
       title,
       description,
-      images: [DEFAULT_OG_IMAGE],
+      images: [ogImageFor(article.slug)],
     },
   };
 }
@@ -95,6 +94,7 @@ export default async function EditorialGuidePage({ params }: Props) {
     url: `https://visaprocessinfo.com/guides/${article.slug}`,
     publishedAt: article.publishedAt,
     modifiedAt: article.lastVerified,
+    image: ogImageFor(article.slug),
   });
 
   const breadcrumbLd = breadcrumbSchema([
@@ -152,6 +152,16 @@ export default async function EditorialGuidePage({ params }: Props) {
 
           {/* Main content */}
           <article className="lg:col-span-2">
+
+            {/* Hero image */}
+            <img
+              src={`/og/${article.slug}.jpg`}
+              alt={`${article.title} - VisaProcessInfo guide`}
+              width={1200}
+              height={630}
+              className="w-full h-auto rounded-xl border border-gray-200 mb-6"
+              fetchPriority="high"
+            />
 
             {/* Trust signals */}
             <div className="flex flex-wrap gap-2 text-xs mb-8">
