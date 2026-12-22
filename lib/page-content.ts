@@ -2074,8 +2074,12 @@ export function generatePageContent(
       sections = sectionsCountryHub(country);
       heroTitle = `${country.name} Visa & Immigration Guide ${yr}`;
       heroSubtitle = `Complete guide to all visa types, requirements, fees, and processes for ${country.name}. Updated for ${yr}.`;
-      metaTitle = `${country.name} Visa Guide ${yr} — Types, Requirements & Fees | VisaProcessInfo`;
-      metaDescription = `Complete ${country.name} visa guide for ${yr}. All visa types, requirements, fees (from ${feeLabel(country, "visit")}), processing times, and step-by-step guides.`;
+      // People search "uk visa", not "united kingdom visa": use the short form in the snippet.
+      const hubName = country.slug === "uk" ? "UK" : country.name;
+      metaTitle = `${hubName} Visa Guide ${yr} — Types, Requirements & Fees | VisaProcessInfo`;
+      metaDescription = country.slug === "uk"
+        ? `UK visa guide for ${yr}: visitor, student, work and family visas, fees (from ${feeLabel(country, "visit")}), processing times and the latest rule changes.`
+        : `Complete ${country.name} visa guide for ${yr}. All visa types, requirements, fees (from ${feeLabel(country, "visit")}), processing times, and step-by-step guides.`;
       break;
 
     case "embassy":
