@@ -55,12 +55,13 @@ const GROUPS: { title: string; blurb: string; slugs: string[] }[] = [
     ],
   },
   {
-    title: "Kuwait and Saudi Arabia",
-    blurb: "Work visa status for Pakistani workers in Kuwait and the Umrah visa route through Nusuk.",
+    title: "Kuwait, Saudi Arabia and Oman",
+    blurb: "Work visas for Pakistani workers in Kuwait, Saudi Arabia and Oman, Saudi tourist and family routes, and the Umrah visa through Nusuk.",
     slugs: [
       "kuwait-work-visa-pakistanis-status-2026",
       "saudi-package-visa-pakistanis-what-is-known",
       "saudi-family-entry-visa-skilled-workers-pakistani-expats",
+      "oman-work-visa-pakistanis-fees-process-2026",
       "umrah-visa-nusuk-apply-directly",
     ],
   },
