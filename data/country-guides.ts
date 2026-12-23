@@ -1905,4 +1905,135 @@ export const COUNTRY_GUIDES: EditorialArticle[] = [
       },
     ],
   },
+  {
+    slug: "kuwait-visa-overstay-fine-kd-10-per-day-2026",
+    title: "Kuwait Overstay Fine: KD 10 a Day, Max KD 2,000",
+    metaDescription:
+      "Kuwait visa overstay fines under the 2025 residency law: KD 10 per day for visit visas (max KD 2,000), KD 2 to KD 4 a day for residency violations, no grace period, and how to avoid fines.",
+    category: "country-guide",
+    publishedAt: "2026-12-23",
+    lastVerified: "2026-12-23",
+    readingTimeMinutes: 5,
+    tags: ["kuwait overstay fine", "kuwait visit visa overstay", "kuwait residency law fines", "kuwait visa penalty", "kuwait iqama expired fine"],
+    sources: [
+      { label: "Kuwait's new residency law takes effect; hefty fines for violators — Gulf News", url: "https://gulfnews.com/world/gulf/kuwait/kuwaits-new-residency-law-takes-effect-hefty-fines-for-violators-1.500010914" },
+      { label: "Kuwait: Important updates on penalties and residency law violations — Deloitte Middle East", url: "https://www.deloitte.com/middle-east/en/services/tax/perspectives/deloitte-immigration-news-kuwait-important-updates-on-penalties-and-residency-law-violations.html" },
+      { label: "Know the fines for visit visa overstay in Kuwait — Arab Times (10 Feb 2026)", url: "https://www.arabtimesonline.com/news/know-the-fines-for-visit-visa-overstay-in-kuwait" },
+      { label: "Kuwait introduces new fines for residency and visit visa violations — ProPakistani", url: "https://propakistani.pk/2025/01/05/kuwait-introduces-new-fines-for-residency-and-visit-visa-violations/" },
+    ],
+    sections: [
+      {
+        heading: "The short answer",
+        body: `Under Kuwait's updated residency law, which took effect on 5 January 2025, a foreigner who overstays a **visit visa** is fined **KD 10 for each day**, up to a maximum of **KD 2,000**. Deloitte quotes this as Article 11 of the new rules, and it covers government, private, tourism, commercial, transit and family visits.\n\nThe Arab Times reported in February 2026 that Kuwait offers **no grace period**, so even one day after expiry counts as a violation. Treat the date on your visa as the last day you can stay.`,
+      },
+      {
+        heading: "Fine table",
+        body: `| Violation | Reported fine | Maximum |\n|---|---|---|\n| Overstaying a visit visa | KD 10 per day | KD 2,000 |\n| Failing to get or renew a residence permit (work visa holders) | KD 2 per day for the first month, then KD 4 per day | KD 1,200 |\n| Expired residency and not leaving | KD 2 per day for the first month, then KD 4 per day | KD 1,200 |\n| Domestic workers: residency expired or not renewed | KD 2 per day | KD 600 |\n\nThe amounts come from Gulf News, Deloitte and ProPakistani coverage of the law. Your own total can differ, so confirm it with the Ministry of Interior or Sahel service before paying.`,
+      },
+      {
+        heading: "Worked example",
+        body: `If a family visit visa expires and the visitor stays 12 extra days, the reported fine is 12 x KD 10 = **KD 120**. A stay of 30 extra days would be **KD 300**. The KD 2,000 cap is reached after 200 days of overstay at KD 10 a day.\n\nFor a work-visa holder who delays residency for 45 days, the reported scale is 30 days at KD 2 plus 15 days at KD 4, which is **KD 120**. These are simple calculations from the reported rates, not an official calculator result.`,
+      },
+      {
+        heading: "Who else is affected",
+        body: `- **Sponsors.** Gulf News reported in 2024 that Kuwait's Ministry of Interior was going after visit visa violators **and their sponsors**, and gave a short window to correct the violation. If you invited a relative, you are responsible for making sure they leave or extend in time.\n- **Employers.** Residency and work visa violations can fall on both the worker and the company.\n- **Domestic workers** have lower daily fines and a lower cap than other categories.\n\nFor how Kuwait work visas currently work for Pakistani workers, read our Kuwait work visa guide.`,
+      },
+      {
+        heading: "How to avoid a fine",
+        body: `1. Write down your **visa expiry date**, not just your arrival date.\n2. If you need more time, ask your sponsor to apply for an **extension before expiry**.\n3. If you are leaving, check for any outstanding fines **before** you go to the airport.\n4. Keep proof of payment and your exit record.\n\nIf you have already overstayed, do not wait. The fine grows every day until you leave or regularise your status.`,
+      },
+      {
+        heading: "What is not confirmed",
+        body: `- Whether any **amnesty or correction window** is open now. Past windows have existed in Kuwait, but none is confirmed as active as of this update.\n- Exact **payment channels** and the current extension fee for each visa type.\n- How the rules apply to a specific visa category that is not listed above.\n\nThis is a news-based summary and not legal advice. Check the Ministry of Interior's official services for your own case.`,
+      },
+    ],
+  },
+  {
+    slug: "oman-visa-overstay-fine-omr-10-per-day-2026",
+    title: "Oman Overstay Fine: OMR 10 a Day, How to Pay at Exit",
+    metaDescription:
+      "Oman visa overstay fine: OMR 10 per day reported for visit visas, how Royal Oman Police e-payment works, extension options, fine waiver notices, and the 14-day visa-free stay rule.",
+    category: "country-guide",
+    publishedAt: "2026-12-23",
+    lastVerified: "2026-12-23",
+    readingTimeMinutes: 5,
+    tags: ["oman overstay fine", "oman visa overstay", "royal oman police fine", "oman visa extension", "oman 14 day visa free"],
+    sources: [
+      { label: "Major changes in Oman visa rules: all you need to know — Khaleej Times", url: "https://www.khaleejtimes.com/uae/major-changes-in-oman-visa-rules-all-you-need-to-know?amp=1" },
+      { label: "ROP launches e-payment service for overstaying fines — Oman Observer", url: "https://www.omanobserver.om/article/17116/Main/rop-launches-e-payment-service-for-overstaying-fines" },
+      { label: "Oman Visa Extension 2026: Current rules for visitors — Wego Blog (10 Sep 2026)", url: "https://blog.wego.com/stranded-in-oman-visa-extensions/" },
+      { label: "ROP clarifies on fine waivers for overstaying expats — Oman Observer", url: "https://www.omanobserver.om/article/1170046/oman/labour/rop-clarifies-on-fine-waivers-for-overstaying-expats" },
+      { label: "Oman introduces new penalties for expat permit delays — DLA Piper", url: "https://knowledge.dlapiper.com/dlapiperknowledge/globalemploymentlatestdevelopments/2025/Oman-introduces-new-penalties-for-expat-permit-delays" },
+    ],
+    sections: [
+      {
+        heading: "The short answer",
+        body: `Khaleej Times reported that Royal Oman Police (ROP) set the fine for not leaving Oman when your visa expires at **OMR 10 per day for all visa categories**. Travel sites in 2026 still quote the same OMR 10 a day, for example in coverage of the visa-free tourist stay.\n\nFor visit visas, the Oman Observer reported that fines are collected when a person overstays by **more than 24 hours** after the visa expires. The exact rule can change, so confirm it on the ROP service before you travel.`,
+      },
+      {
+        heading: "How to pay",
+        body: `The Oman Observer reported that ROP launched an **online fine payment service** for visitors and residents who are leaving the Sultanate. Wego's 2026 guide also lists an ROP exit penalty payment service among the official routes.\n\nIn practice, check for fines **before** your departure day, pay through the official ROP e-service, and keep the receipt. Do not pay anyone who says they can remove a fine for you.`,
+      },
+      {
+        heading: "Extending instead of overstaying",
+        body: `Wego says the official route to stay longer is the **ROP visit-visa extension service**. A 30-day sponsored tourist visa can reportedly be extended for a similar period, and approval depends on the case. Apply **before** the visa expires, not after.\n\nA 14-day visa-free stay for tourists was reported in 2026, and it is described as **not extendable**. Overstaying it is reported to cost OMR 10 per day as well. Check eligibility for your passport on the ROP eVisa portal before relying on it, since the reports do not list nationalities for Pakistani passport holders.`,
+      },
+      {
+        heading: "Fine waiver notices",
+        body: `The ROP has clarified publicly that certain overstaying workers and visitors could be exempted from fines or legal action if they used a **correction period** and met conditions. Oman Observer's report says the period was time-limited. **Do not assume a waiver is open now.** If you are overstaying, ask ROP directly whether any current exemption applies to you.`,
+      },
+      {
+        heading: "Employers and residents",
+        body: `DLA Piper reported in 2025 that Oman introduced penalties for late renewals and registrations: employers face **OMR 10 per month** per worker for late renewals, capped at **OMR 500 per worker**, with additional monthly penalties for mismanaging a worker's legal status (OMR 15 for individuals, OMR 20 for companies). If your employer handles your residence card, ask them to renew early.\n\nIf you are applying for an Oman work visa from Pakistan, read our Oman work visa guide for the reported process and fees.`,
+      },
+      {
+        heading: "What is not confirmed",
+        body: `- Whether the OMR 10 daily amount has a **cap**. The sources above do not state one.\n- The current **extension fee** for each visa type.\n- Which nationalities can use the **14-day visa-free** stay.\n\nThis is a news-based summary and not legal advice. Use the Royal Oman Police website or service centres for your own case.`,
+      },
+    ],
+  },
+  {
+    slug: "saudi-iqama-late-renewal-fine-absher-2026",
+    title: "Saudi Iqama Late Renewal Fine: SAR 500, SAR 1,000, Rules",
+    metaDescription:
+      "Saudi iqama late renewal fine: SAR 500 first delay, SAR 1,000 repeat, who pays, how to renew on Absher, the renewal fee, and what an expired iqama can lead to.",
+    category: "country-guide",
+    publishedAt: "2026-12-23",
+    lastVerified: "2026-12-23",
+    readingTimeMinutes: 5,
+    tags: ["iqama late renewal fine", "iqama renewal fee", "absher iqama renewal", "saudi iqama expired", "iqama fine check"],
+    sources: [
+      { label: "Saudi Arabia: Up to SR1,000 fine for delaying ID renewal — Gulf News", url: "https://gulfnews.com/amp/world/gulf/saudi/saudi-arabia-up-to-sr1000-fine-for-delaying-id-renewal-these-are-the-conditions-for-renewal-1.103900733" },
+      { label: "Iqama Fines in Saudi Arabia: Complete guide to checking and paying penalties — Wego Blog (8 May 2026)", url: "https://blog.wego.com/iqama-fine/" },
+      { label: "Iqama Renewal: How to renew your KSA Resident Identity Card — Wego Blog (15 Apr 2026)", url: "https://blog.wego.com/iqama-renewal/" },
+      { label: "Updated fee for Iqama renewal SR51.75 — Saudi Gazette (2 Jan 2025)", url: "https://saudigazette.com.sa/article/648316/SAUDI-ARABIA/Updated-fee-for-Iqama-renewal-SR5175-and-reentry-visa-extension-SR1035" },
+      { label: "Saudi Arabia flexible iqama renewal for domestic workers via Absher — KPMG Flash Alert 2026-194", url: "https://kpmg.com/xx/en/our-insights/gms-flash-alert/2026/flash-alert-2026-194.html" },
+    ],
+    sections: [
+      {
+        heading: "The short answer",
+        body: `Gulf News reported that for the first delay in renewing an iqama, a fine of **SAR 500** is imposed, and if renewal is delayed again the penalty rises to **SAR 1,000**. Wego's 2026 guide says the penalties escalate further and, by the third offence, can include deportation. Those later steps come from a travel blog, so verify them with Jawazat.\n\nRenewal is normally done online through **Absher** or **Muqeem**, and the iqama fine has to be paid before a new card is issued.`,
+      },
+      {
+        heading: "Late renewal fines",
+        body: `| Offence | Reported penalty |\n|---|---|\n| First delay | SAR 500 |\n| Second delay | SAR 1,000 |\n| Third delay | Reported by Wego to include deportation, so verify with Jawazat |\n\nWego also reports that an employer that is an individual or a private company may have to pay **double the renewal fee** as an extra penalty.`,
+      },
+      {
+        heading: "The deadline is not fully clear",
+        body: `Sources describe the deadline differently. Wego says Saudi law requires renewal **at least three days before** the expiry date. ARY News reported in 2025 that foreign nationals must renew within **three days of expiry**. Because the two readings conflict, **renew well before the expiry date** and do not use the last three days as your plan.`,
+      },
+      {
+        heading: "Who pays",
+        body: `Wego notes that under Article 40 of the Saudi Labor Law the **employer bears the iqama fee, work permit fee and any late-renewal fines**, while the resident sponsor pays the dependent levy. If your employer lets your iqama expire, keep records and ask your HR department or the Ministry of Human Resources (Qiwa) for the correct route. This is a general summary, so check your own contract.`,
+      },
+      {
+        heading: "How renewal works on Absher",
+        body: `Based on Wego's step list:\n\n1. Make sure the **work permit fee and any dependent levies** are paid first. The Absher transaction only completes when the fees show in the system.\n2. Clear any **traffic fines** on the sponsor or on dependants being renewed.\n3. Check that the **passport** and **medical insurance** are valid.\n4. In Absher or Muqeem, choose the duration (3, 6, 9 or 12 months are listed) and select renew.\n5. Pay the Jawazat fee. Saudi Gazette reported the **Absher service fee for iqama renewal at SAR 51.75** from January 2025.\n\nFor domestic workers, KPMG reports that employers can now renew for **3 to 24 months** through Absher.`,
+      },
+      {
+        heading: "What is not confirmed",
+        body: `- The **current 2026 base iqama fee** for each category varies between websites. Check the amount in Absher before paying.\n- The exact **third-offence penalty**.\n- Whether the 5-year physical iqama mentioned in some reports applies to your category.\n\nThis is a news-based summary and not legal advice. If your iqama has already expired, contact Jawazat on 992 or visit an office. See also our guide on Saudi visa overstay penalties.`,
+      },
+    ],
+  },
 ];

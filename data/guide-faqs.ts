@@ -348,4 +348,55 @@ export const GUIDE_FAQS: Record<string, GuideFaq[]> = {
         "KPMG notes travellers can check residency and compliance status, including unpaid fines, in the Metrash app before departure.",
     },
   ],
+  "kuwait-visa-overstay-fine-kd-10-per-day-2026": [
+    {
+      question: "What is the fine for overstaying a visit visa in Kuwait?",
+      answer:
+        "KD 10 per day, up to a maximum of KD 2,000, under the residency law that took effect on 5 January 2025, as reported by Gulf News and Deloitte.",
+    },
+    {
+      question: "Does Kuwait give a grace period after a visit visa expires?",
+      answer:
+        "The Arab Times reported in February 2026 that Kuwait offers no grace period, so even one day of overstay is a violation.",
+    },
+    {
+      question: "What is the fine for an expired Kuwait residency?",
+      answer:
+        "Reports give KD 2 per day for the first month and KD 4 per day after that, capped at KD 1,200. Domestic workers are reported at KD 2 per day with a KD 600 cap.",
+    },
+  ],
+  "oman-visa-overstay-fine-omr-10-per-day-2026": [
+    {
+      question: "How much is the overstay fine in Oman?",
+      answer:
+        "OMR 10 per day for all visa categories, according to Khaleej Times, and travel sites in 2026 still quote the same amount. No cap is stated in the sources.",
+    },
+    {
+      question: "How do I pay an Oman overstay fine?",
+      answer:
+        "The Oman Observer reported that the Royal Oman Police launched an online fine payment service for visitors and residents leaving the Sultanate. Check for fines before your departure day.",
+    },
+    {
+      question: "Is there an Oman overstay fine waiver now?",
+      answer:
+        "The ROP has announced time-limited correction periods in the past. Do not assume one is open, and ask the ROP directly about your case.",
+    },
+  ],
+  "saudi-iqama-late-renewal-fine-absher-2026": [
+    {
+      question: "What is the fine for late iqama renewal in Saudi Arabia?",
+      answer:
+        "Gulf News reports SAR 500 for the first delay and SAR 1,000 if renewal is delayed again. Wego says further offences can lead to deportation, which you should verify with Jawazat.",
+    },
+    {
+      question: "Who pays the iqama renewal fee and late fines?",
+      answer:
+        "Wego notes that under Article 40 of the Saudi Labor Law the employer bears the iqama fee, work permit fee and late-renewal fines, while the sponsor pays the dependent levy.",
+    },
+    {
+      question: "How much is the Absher fee for renewing an iqama?",
+      answer:
+        "Saudi Gazette reported the Absher service fee for iqama renewal as SAR 51.75 from January 2025. The base iqama fee varies by category, so check it in Absher before paying.",
+    },
+  ],
 };
