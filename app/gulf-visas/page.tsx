@@ -61,10 +61,13 @@ const GROUPS: { title: string; blurb: string; slugs: string[] }[] = [
     blurb: "Work visas for Pakistani workers in Kuwait, Saudi Arabia and Oman, Saudi tourist and family routes, and the Umrah visa through Nusuk.",
     slugs: [
       "kuwait-work-visa-pakistanis-status-2026",
+      "kuwait-visa-overstay-fine-kd-10-per-day-2026",
       "saudi-package-visa-pakistanis-what-is-known",
       "saudi-family-entry-visa-skilled-workers-pakistani-expats",
       "oman-work-visa-pakistanis-fees-process-2026",
       "saudi-visa-overstay-penalty-fine-jail-final-exit-2026",
+      "saudi-iqama-late-renewal-fine-absher-2026",
+      "oman-visa-overstay-fine-omr-10-per-day-2026",
       "umrah-visa-nusuk-apply-directly",
     ],
   },
