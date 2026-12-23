@@ -40,6 +40,7 @@ const GROUPS: { title: string; blurb: string; slugs: string[] }[] = [
       "qatar-free-visa-on-arrival-pakistan-india-thailand",
       "qatar-visit-visa-hayya-family-visit-companion",
       "qatar-family-residence-visa-salary-documents-2026",
+      "qatar-visa-overstay-fine-qar-200-per-day-2026",
     ],
   },
   {
@@ -52,6 +53,7 @@ const GROUPS: { title: string; blurb: string; slugs: string[] }[] = [
       "dubai-residence-visa-renewal-grace-period-fines",
       "dubai-family-visa-sponsorship-salary-documents-2026",
       "uae-freelance-visa-azad-visa-explained-2026",
+      "uae-visa-overstay-fine-per-day-grace-period-2026",
     ],
   },
   {
@@ -62,6 +64,7 @@ const GROUPS: { title: string; blurb: string; slugs: string[] }[] = [
       "saudi-package-visa-pakistanis-what-is-known",
       "saudi-family-entry-visa-skilled-workers-pakistani-expats",
       "oman-work-visa-pakistanis-fees-process-2026",
+      "saudi-visa-overstay-penalty-fine-jail-final-exit-2026",
       "umrah-visa-nusuk-apply-directly",
     ],
   },
