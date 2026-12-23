@@ -399,4 +399,38 @@ export const GUIDE_FAQS: Record<string, GuideFaq[]> = {
         "Saudi Gazette reported the Absher service fee for iqama renewal as SAR 51.75 from January 2025. The base iqama fee varies by category, so check it in Absher before paying.",
     },
   ],
+  "uae-visa-status-check-icp-gdrfa-overstay-2026": [
+    {
+      question: "How do I check my UAE visa status online?",
+      answer:
+        "For visas issued outside Dubai, use ICP Smart Services file validity with your passport number, expiry date and nationality. For Dubai-issued visas, use GDRFA Dubai, as ICP does not cover them, according to Wego.",
+    },
+    {
+      question: "Why does ICP show no record for my Dubai visa?",
+      answer:
+        "Wego notes the ICP portal does not cover visas issued by Dubai. Check on GDRFA Dubai instead.",
+    },
+    {
+      question: "Is a UAE travel ban the same as an entry ban?",
+      answer:
+        "No. A travel ban restricts leaving and is checked through different systems depending on the case. An entry ban stops you coming back in and is checked with the ICP or GDRFA.",
+    },
+  ],
+  "saudi-exit-re-entry-visa-fee-extension-status-2026": [
+    {
+      question: "How much is a Saudi exit re-entry visa?",
+      answer:
+        "Gulf News, citing Jawazat, reports SAR 200 for a single visa valid up to two months, plus SAR 100 for each extra month within the iqama validity. Confirm the amount on Absher before paying.",
+    },
+    {
+      question: "How can I extend a Saudi exit re-entry visa?",
+      answer:
+        "Online through Absher or Muqeem before it expires, as long as the iqama is valid. The sponsor or employer does it electronically, according to Wego.",
+    },
+    {
+      question: "Is the exit re-entry visa fee refundable?",
+      answer:
+        "No. Jawazat has stated that fees paid for an exit and re-entry visa are non-refundable even if the visa is cancelled.",
+    },
+  ],
 };
