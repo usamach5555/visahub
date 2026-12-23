@@ -54,6 +54,7 @@ const GROUPS: { title: string; blurb: string; slugs: string[] }[] = [
       "dubai-family-visa-sponsorship-salary-documents-2026",
       "uae-freelance-visa-azad-visa-explained-2026",
       "uae-visa-overstay-fine-per-day-grace-period-2026",
+      "uae-visa-status-check-icp-gdrfa-overstay-2026",
     ],
   },
   {
@@ -67,6 +68,7 @@ const GROUPS: { title: string; blurb: string; slugs: string[] }[] = [
       "oman-work-visa-pakistanis-fees-process-2026",
       "saudi-visa-overstay-penalty-fine-jail-final-exit-2026",
       "saudi-iqama-late-renewal-fine-absher-2026",
+      "saudi-exit-re-entry-visa-fee-extension-status-2026",
       "oman-visa-overstay-fine-omr-10-per-day-2026",
       "umrah-visa-nusuk-apply-directly",
     ],
