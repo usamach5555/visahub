@@ -297,4 +297,55 @@ export const GUIDE_FAQS: Record<string, GuideFaq[]> = {
         "Yes. Complete the e-Travel registration at etravel.gov.ph only after the e-Visa is issued, and within 72 hours before arrival.",
     },
   ],
+  "uae-visa-overstay-fine-per-day-grace-period-2026": [
+    {
+      question: "How much is the UAE overstay fine per day?",
+      answer:
+        "AED 50 per day is the amount most often reported for tourist, visit and residence visas, according to Gulf News and later explainers. Confirm your own total on the official ICP or GDRFA service.",
+    },
+    {
+      question: "Is there a grace period after a UAE tourist visa expires?",
+      answer:
+        "Arabian Business reported that Dubai scrapped the 10-day tourist grace period, but outlets describe it differently, so do not rely on one. Residents with a cancelled visa are generally reported to get 30 days.",
+    },
+    {
+      question: "Is the 2026 UAE overstay fine relief still active?",
+      answer:
+        "No. EY reports the ICP gave a temporary 30-day grace period from 10 June to 9 July 2026, and that window has closed.",
+    },
+  ],
+  "saudi-visa-overstay-penalty-fine-jail-final-exit-2026": [
+    {
+      question: "What is the penalty for overstaying a visa in Saudi Arabia?",
+      answer:
+        "The Ministry of Interior warned of a fine of up to SAR 50,000, imprisonment of up to six months and deportation. These are maximums, applied case by case.",
+    },
+    {
+      question: "What happens if a Saudi final exit visa expires?",
+      answer:
+        "Per Jawazat's 20 June 2026 clarification summarised by KPMG, the final exit visa is valid 60 days and failing to leave results in a SAR 1,000 fine. The employer can cancel it only after paying the fine.",
+    },
+    {
+      question: "Can a host or sponsor be punished if a visitor overstays?",
+      answer:
+        "Yes. Saudi Public Security and Jawazat warned in February 2026 that failing to report a visitor's overstay can lead to a fine of up to SAR 50,000 and up to six months in prison.",
+    },
+  ],
+  "qatar-visa-overstay-fine-qar-200-per-day-2026": [
+    {
+      question: "What is the overstay fine in Qatar?",
+      answer:
+        "Officials quoted by Gulf News, Deloitte and KPMG say overstaying a visit visa costs QAR 200 per day. Secondary reports mention a QAR 12,000 cap, which you should verify with the Ministry of Interior.",
+    },
+    {
+      question: "How long can I stay after my Qatar residence permit is cancelled?",
+      answer:
+        "14 days, reduced from 30 days, according to Fragomen and Deloitte. After that a fine of QAR 10 per day applies.",
+    },
+    {
+      question: "How can I check for fines before leaving Qatar?",
+      answer:
+        "KPMG notes travellers can check residency and compliance status, including unpaid fines, in the Metrash app before departure.",
+    },
+  ],
 };

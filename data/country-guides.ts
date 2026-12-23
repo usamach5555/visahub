@@ -1774,4 +1774,135 @@ export const COUNTRY_GUIDES: EditorialArticle[] = [
       },
     ],
   },
+  {
+    slug: "uae-visa-overstay-fine-per-day-grace-period-2026",
+    title: "UAE Overstay Fine: AED 50 a Day, Grace Period, How to Pay",
+    metaDescription:
+      "UAE visa overstay fine explained: AED 50 per day reported for tourist, visit and residence visas, who gets a grace period, how to check and pay, and what changed in 2026.",
+    category: "country-guide",
+    publishedAt: "2026-12-23",
+    lastVerified: "2026-12-23",
+    readingTimeMinutes: 6,
+    tags: ["uae overstay fine", "dubai overstay fine", "uae visa grace period", "overstay penalty uae", "icp overstay"],
+    sources: [
+      { label: "UAE unifies daily fine for expiry of residence visas, tourist and visit visas — Gulf News", url: "https://gulfnews.com/uae/government/uae-unifies-daily-fine-for-expiry-of-residence-visas-tourist-and-visit-visas-1.1691251991187" },
+      { label: "Dubai scraps 10-day visit visa grace period for tourists — Arabian Business", url: "https://www.arabianbusiness.com/industries/travel-hospitality/dubai-scraps-10-day-visit-visa-grace-period-for-tourists" },
+      { label: "UAE cancels waiver of overstay fines and introduces 30-day grace period — EY Global Tax News (6 Jul 2026)", url: "https://globaltaxnews.ey.com/news/2026-1405-uae-cancels-waiver-of-overstay-fines-and-introduces-30-day-grace-period-for-individuals-to-regularize-status-or-exit" },
+      { label: "UAE visa overstay fine: 5 ways to check and pay — Gulf News", url: "https://gulfnews.com/preview/story/IakidnqrrgtRpZZRyhd7WRDb3D_wQjR6yUoXVIGFPsyGQ7aODABSXc2p7a3fbVb6" },
+    ],
+    sections: [
+      {
+        heading: "The short answer",
+        body: `The overstay fine most often reported for the UAE is **AED 50 for each day** you stay after your permitted period, whether you hold a tourist visa, a visit visa or a residence visa. Gulf News reported that the UAE unified the daily fine across these categories, and later explainers say the same amount applies in every emirate.\n\nTwo things are less certain, so read them carefully below: **whether tourists still get a grace period**, and **how the 2026 emergency relief ended**.`,
+      },
+      {
+        heading: "Grace periods: what is reported",
+        body: `| Situation | What is reported |\n|---|---|\n| Tourist or visit visa expires | Arabian Business reported that Dubai scrapped the **10-day grace period** for tourists. Fines of AED 50 a day then start the day after expiry. |\n| Residence visa cancelled | Residents are generally reported to get a **30-day period** after cancellation to leave or change status, then AED 50 a day. |\n| 2026 emergency relief | EY reports the ICP gave a temporary **30-day grace period from 10 June to 9 July 2026** to regularise status or leave without overstay fines. That window has **closed**. |\n\nNot every outlet describes the tourist rule the same way, and Gulf News has also published an article headlined that the authority clarified there was no change in fines. Because of that, **do not plan to rely on a grace period**. Check your own file on the official ICP or GDRFA channels before the visa expires.`,
+      },
+      {
+        heading: "How the fine adds up",
+        body: `The fine is counted in **calendar days**. Weekends and public holidays are included. The count starts the day after your permitted stay ends, unless a grace period applies to your visa type.\n\n| Days overstayed | Fine at AED 50 a day |\n|---|---|\n| 5 | AED 250 |\n| 10 | AED 500 |\n| 30 | AED 1,500 |\n| 60 | AED 3,000 |\n\nThese are simple multiplications of the reported daily rate. Your own total can differ if other fees or fines are on your file.`,
+      },
+      {
+        heading: "How to check and pay",
+        body: `Gulf News and Emirates247 describe checking and paying through the **ICP** (smart services or app) and, for Dubai visas, **GDRFA Dubai**. In practice:\n\n1. Check the **expiry date** on your visa or e-visa, not just your entry stamp.\n2. Look up your file on the official ICP or GDRFA service using your passport or Emirates ID details.\n3. If a fine is shown, pay it **before you travel** so it does not delay you at the airport.\n4. If you need more time, apply for an **extension or status change before expiry**, rather than after.\n\nUse only the official government channels. Do not pay a third party who promises to "remove" a fine.`,
+      },
+      {
+        heading: "What to do if you have already overstayed",
+        body: `- **Do not ignore it.** The daily amount keeps growing.\n- Confirm your total on the official portal, then pay and exit, or ask the issuing authority about regularising your status.\n- If your visa was sponsored by a company or family member, contact the sponsor, as they may also be involved.\n- Keep proof of payment and your exit stamp. It helps with future visa applications.\n\nIf you are in a difficult situation, such as no funds for the fine, contact your embassy or consulate. For Pakistani citizens, that is the Pakistan Embassy in Abu Dhabi or the Consulate in Dubai.`,
+      },
+      {
+        heading: "What is not confirmed",
+        body: `- The **exact date** the tourist grace period ended differs between outlets, so verify it with the ICP.\n- Whether a particular visa category, such as a visa on arrival or a special permit, has its own grace rule.\n- Any new emergency relief. None is active as of this update, and the 10 June to 9 July 2026 window is over.\n\nThis guide is a news-based summary, not legal advice. Fines and grace rules can change, so confirm with the ICP or GDRFA before acting.`,
+      },
+    ],
+  },
+  {
+    slug: "saudi-visa-overstay-penalty-fine-jail-final-exit-2026",
+    title: "Saudi Visa Overstay Penalty: SAR 50,000 Fine and Jail",
+    metaDescription:
+      "Saudi Arabia visa overstay penalties in 2026: up to SAR 50,000 fine, up to 6 months jail and deportation for visitors, sponsor liability, and the SAR 1,000 expired final exit visa fine.",
+    category: "country-guide",
+    publishedAt: "2026-12-23",
+    lastVerified: "2026-12-23",
+    readingTimeMinutes: 6,
+    tags: ["saudi overstay penalty", "saudi visa overstay", "saudi final exit visa expired", "jawazat fine", "absher visa extension"],
+    sources: [
+      { label: "Saudi Arabia: SR50,000 fine, jail and deportation for visa overstays — Gulf News", url: "https://gulfnews.com/amp/story/world%2Fgulf%2Fsaudi%2Fsaudi-arabia-sr50000-fine-jail-and-deportation-for-visa-overstays-1.500606665" },
+      { label: "Saudi Interior Ministry warns expatriates of SAR50,000 fine for visa overstays — Asharq Al-Awsat", url: "https://english.aawsat.com/gulf/5135051-saudi-interior-ministry-warns-expatriates-sar50000-fine-visa-overstays" },
+      { label: "Saudi Arabia: Clarification on procedures and penalties for expired final exit visas — KPMG Flash Alert 2026-164", url: "https://kpmg.com/xx/en/our-insights/gms-flash-alert/2026/flash-alert-2026-164.html" },
+      { label: "Saudi Arabia announces huge fines and jail time for visa violations — ProPakistani (17 Feb 2026)", url: "https://propakistani.pk/2026/02/17/saudi-arabia-announces-huge-fines-and-jail-time-for-visa-violations/" },
+      { label: "Saudi visa relief deadline has passed — Wego Blog (12 May 2026)", url: "https://blog.wego.com/stranded-in-saudi-visa-extensions/" },
+    ],
+    sections: [
+      {
+        heading: "The short answer",
+        body: `Saudi Arabia's Ministry of Interior has repeatedly warned that foreigners who overstay a visa face **a fine of up to SAR 50,000, imprisonment of up to six months, and deportation**. The warning was reported in April, May and July 2026, including by Gulf News and Asharq Al-Awsat. These are **maximum** penalties, not a fixed charge for every case.\n\nThere is also a separate, smaller penalty for **residents whose final exit visa expires** before they leave.`,
+      },
+      {
+        heading: "Visitors who overstay",
+        body: `For visit and entry visas, the reported consequences are:\n\n| Penalty | Reported maximum |\n|---|---|\n| Fine | Up to **SAR 50,000** |\n| Prison | Up to **6 months** |\n| Other | **Deportation** |\n\nThe ministry linked these warnings to the Hajj and Umrah seasons and urged visitors to follow official guidelines and leave before their visa expires. If you came for **Umrah**, plan your departure date from the start, because a long Umrah stay on a short visa is a common source of overstays. See our Umrah visa guide for how the visa works.`,
+      },
+      {
+        heading: "Sponsors and hosts are liable too",
+        body: `In February 2026 Saudi Public Security and Jawazat warned that anyone who **fails to report a visitor overstaying** may face a fine of up to **SAR 50,000** and up to six months in prison, according to ProPakistani and VisaVerge. A foreign resident in that position could also face deportation.\n\nIf you invited family or friends on a visit visa, you are responsible for making sure they leave or extend in time.`,
+      },
+      {
+        heading: "Expired final exit visa: SAR 1,000",
+        body: `On 20 June 2026 Jawazat clarified the rules for residents whose **final exit visa expires** before they leave. KPMG summarises:\n\n- The final exit visa is valid for **60 days** from issue, regardless of Iqama expiry.\n- You must leave within that period.\n- Failing to leave results in a **SAR 1,000 fine**.\n- The employer can cancel the expired visa **only after paying the fine**, provided the Iqama is still valid.\n\nKPMG notes an expired final exit visa can also delay repatriation and complicate future entry or employment.`,
+      },
+      {
+        heading: "Extensions and the 2026 relief",
+        body: `Wego reports that Saudi Arabia's emergency visa relief for people stranded by the regional airspace disruption **ended on 18 April 2026**. It says border officials no longer waive overstay fines at exit, and that the **SAR 500 late-application fee** for visa extensions on Absher was reinstated. These details come from a travel blog, so confirm them on Absher or with Jawazat.\n\nIf you need more time, **extend before the visa expires**. Waiting until after expiry is what leads to the heavy penalties.`,
+      },
+      {
+        heading: "What to do",
+        body: `1. Check the **exact expiry date** of your visa and the permitted stay.\n2. If you need longer, apply for an extension through the official channels (Absher or the Visit Saudi portal as applicable) **before** it ends.\n3. If you have already overstayed, contact **Jawazat (call 992)** or visit a Jawazat office to understand your case before you try to leave.\n4. Pakistani citizens in difficulty can contact the Pakistan Embassy in Riyadh or the Consulate in Jeddah.\n\nThis is a news-based summary and not legal advice. Penalties are applied case by case, and the amounts above are the maximums that officials have announced.`,
+      },
+    ],
+  },
+  {
+    slug: "qatar-visa-overstay-fine-qar-200-per-day-2026",
+    title: "Qatar Overstay Fine: QAR 200 a Day and 14-Day Grace",
+    metaDescription:
+      "Qatar visa overstay fine in 2026: QAR 200 per day for visit visas (capped at QAR 12,000 per reports), the new 14-day grace after residence cancellation, and how to check status on Metrash.",
+    category: "country-guide",
+    publishedAt: "2026-12-23",
+    lastVerified: "2026-12-23",
+    readingTimeMinutes: 5,
+    tags: ["qatar overstay fine", "qatar visit visa overstay", "qatar residence cancellation grace period", "metrash", "qatar visa extension"],
+    sources: [
+      { label: "Qatar cuts post-cancellation residency grace period to 14 days — Gulf News", url: "https://gulfnews.com/world/gulf/qatar/qatar-cuts-post-cancellation-residency-grace-period-to-14-days-1.500577009" },
+      { label: "Qatar: Reduced grace period following residence permit cancellation or expiry — Fragomen", url: "https://www.fragomen.com/insights/qatar-reduced-grace-period-following-residence-permit-cancellation-or-expiry.html" },
+      { label: "Qatar residence permit cancellation grace period reduced to 14 days — Deloitte Middle East", url: "https://www.deloitte.com/middle-east/en/services/tax/perspectives/deloitte-immigration-update-qatar-residence-permit-cancellation-grace-period-reduced-to-14-days.html" },
+      { label: "Qatar flash alert 2026-167 — KPMG", url: "https://kpmg.com/xx/en/our-insights/gms-flash-alert/2026/flash-alert-2026-167.html" },
+      { label: "Qatar visa extension for stranded travellers has ended — Wego Blog (9 Jun 2026)", url: "https://blog.wego.com/qatar-visa-extension-stranded-travelers-2026/" },
+    ],
+    sections: [
+      {
+        heading: "The short answer",
+        body: `Officials quoted by Gulf News, Deloitte and KPMG say that overstaying a **visit visa** in Qatar carries a fine of **QAR 200 per day**. Separately, people whose **residence permit is cancelled** now have **14 days** to leave (down from 30), and after that a fine of **QAR 10 per day** applies.\n\nDo not mix the two. They are different situations with very different daily amounts.`,
+      },
+      {
+        heading: "Visit visa and tourist visa overstay",
+        body: `| Item | What is reported |\n|---|---|\n| Daily fine | **QAR 200** per day |\n| Cap | Reported at **QAR 12,000** in total (Wego and other outlets) |\n| Grace period | None reported for visit visas |\n| Leaving | Wego says fines must be settled before you can exit |\n\nFamily visit visas are granted for one month, and a medical checkup is needed before the month ends if you want to extend. The cap and exit rule come from secondary reports, so check them with the Ministry of Interior before you rely on them.\n\nIf you came on a free visa on arrival, see our Qatar visa on arrival guide. For family visits, see the Qatar visit visa guide.`,
+      },
+      {
+        heading: "Residence permit cancelled: 14-day grace",
+        body: `Fragomen and Deloitte report that the period to remain in Qatar after a residence permit is cancelled or expires is now **14 days**, down from 30 days, effective immediately when announced in June 2026. After those 14 days the fine is **QAR 10 per day**.\n\nThis matters for anyone changing jobs or leaving Qatar: your sponsor cancels the permit, and the 14-day clock starts. Plan your exit or your new sponsorship within that time.`,
+      },
+      {
+        heading: "Extensions and the 2026 relief",
+        body: `Qatar's free automatic visa extensions for travellers stranded by the early-2026 airspace disruption **ended on 7 June 2026**, according to Wego, and VisaVerge reports the Ministry of Interior confirmed standard renewal fees apply. A tourist visa can reportedly be extended **once for 30 days** for a fee through the Ministry of Interior portal or the Metrash app. Confirm the current fee on the official service, because it can change.\n\nIf you had a violation from before 28 February 2026, Deloitte notes you had to pay the overstay fine first before benefiting from the relief.`,
+      },
+      {
+        heading: "How to check your status",
+        body: `KPMG notes that travellers can check their residency and compliance status, such as unpaid fines or overstay penalties, through the **Metrash** mobile app **before departure**. A simple routine:\n\n1. Read the **stay period printed on your visa**, not only the entry date.\n2. Check it in Metrash or on the Ministry of Interior portal.\n3. Extend **before** expiry if you need more time.\n4. Pay any fine through official channels and keep the receipt.\n\nPakistani citizens who need help can contact the Embassy of Pakistan in Doha.`,
+      },
+      {
+        heading: "What is not confirmed",
+        body: `- The **QAR 12,000 cap** appears in secondary reports and should be verified on the official portal.\n- The exact **fee for extending** a visit visa now.\n- Some websites describe a longer grace period after residence expiry (for example 90 days). That conflicts with the 14-day rule reported by Gulf News, Deloitte, Fragomen and KPMG, so rely on the official portal.\n\nThis is a news-based summary and not legal advice.`,
+      },
+    ],
+  },
 ];
