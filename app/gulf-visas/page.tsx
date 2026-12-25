@@ -71,6 +71,7 @@ const GROUPS: { title: string; blurb: string; slugs: string[] }[] = [
       "saudi-exit-re-entry-visa-fee-extension-status-2026",
       "oman-visa-overstay-fine-omr-10-per-day-2026",
       "umrah-visa-nusuk-apply-directly",
+      "umrah-visa-fee-status-check-pakistan-nusuk-2026",
     ],
   },
   {
@@ -81,6 +82,7 @@ const GROUPS: { title: string; blurb: string; slugs: string[] }[] = [
       "eu-entry-exit-system-uae-advisory-airport-queues",
       "us-immigrant-visa-pause-ended-pakistan-visa-bond",
       "us-spouse-immigrant-visa-pakistan-wait-time-2026",
+      "malaysia-evisa-pakistani-citizens-fee-process-2026",
       "uk-visa-changes-january-2027-graduate-visa-settlement",
     ],
   },
