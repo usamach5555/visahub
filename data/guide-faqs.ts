@@ -433,4 +433,38 @@ export const GUIDE_FAQS: Record<string, GuideFaq[]> = {
         "No. Jawazat has stated that fees paid for an exit and re-entry visa are non-refundable even if the visa is cancelled.",
     },
   ],
+  "umrah-visa-fee-status-check-pakistan-nusuk-2026": [
+    {
+      question: "Can Pakistanis apply for an Umrah visa directly on Nusuk?",
+      answer:
+        "Wego reports that Pakistani passport holders cannot apply directly on Nusuk. The practical route is a licensed Umrah operator in Pakistan, and every visa must be tied to a verified Nusuk booking.",
+    },
+    {
+      question: "How do I check my Umrah visa status by passport number?",
+      answer:
+        "Use the Saudi visa portal and enter any two of visa number, passport number, application number, Ministry of Hajj reference or first name, plus nationality and captcha. You can also log in at umrah.nusuk.sa and open My Applications.",
+    },
+    {
+      question: "What is the Umrah visa fee for Pakistanis?",
+      answer:
+        "Sources disagree. One guide says SAR 300 plus insurance, an operator site says about SAR 850 with transport. Ask your operator for a written breakdown and confirm the government fee.",
+    },
+  ],
+  "malaysia-evisa-pakistani-citizens-fee-process-2026": [
+    {
+      question: "Do Pakistanis need a visa for Malaysia?",
+      answer:
+        "Yes. Pakistani news reports say a visa is required before travel and that arriving without one risks refusal of entry. The visit visa is applied for online as an eVisa.",
+    },
+    {
+      question: "How much is the Malaysia eVisa for Pakistanis?",
+      answer:
+        "Sources report RM 20 visa fee plus RM 105 processing fee, about RM 125 in total, with possible card or e-wallet charges. Check the final total on the official portal.",
+    },
+    {
+      question: "Is eNTRI available for Pakistani passport holders?",
+      answer:
+        "No. OraVisa states Pakistani passport holders are not on the eNTRI list, so the eVisa is required.",
+    },
+  ],
 };

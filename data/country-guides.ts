@@ -2128,4 +2128,94 @@ export const COUNTRY_GUIDES: EditorialArticle[] = [
       },
     ],
   },
+  {
+    slug: "umrah-visa-fee-status-check-pakistan-nusuk-2026",
+    title: "Umrah Visa from Pakistan: Fee, Nusuk Rule, Status Check",
+    metaDescription: "Umrah visa for Pakistanis in 2026: why you cannot apply directly on Nusuk, the unconfirmed fee figures, season dates and how to check visa status by passport number.",
+    category: "country-guide",
+    publishedAt: "2026-12-26",
+    lastVerified: "2026-12-26",
+    readingTimeMinutes: 6,
+    tags: ["Umrah visa", "Pakistan", "Saudi Arabia", "Nusuk", "visa status check"],
+    sources: [
+      { label: "Wego: Umrah visa fee and trip cost for Pakistani pilgrims 2026", url: "https://blog.wego.com/pakistan-umrah-visa-fee-cost-2026/" },
+      { label: "Wego: Umrah visa check 2026", url: "https://blog.wego.com/umrah-visa-check/" },
+      { label: "Wego: Umrah visa price 2026 and the Nusuk rule", url: "https://blog.wego.com/2026-umrah-visa-price/" },
+      { label: "Trips.pk: Umrah visa requirements 2026", url: "https://www.trips.pk/umrah/umrah-visa-requirements/" },
+      { label: "Nusuk Umrah platform", url: "https://umrah.nusuk.sa" },
+    ],
+    sections: [
+      {
+        heading: "Short answer",
+        body: `As reported by Wego (updated September 2026), **Pakistani passport holders cannot apply for an Umrah visa directly on Nusuk**. The practical route is a **licensed Umrah operator in Pakistan** working through the Nusuk Masar system.\n\nOur general Nusuk guide describes the platform for pilgrims outside the Kingdom, but Wego says this direct route does not currently apply to Pakistani passport holders, so check with your operator.\n\nWego also reports that standalone Umrah visa applications are no longer accepted for international pilgrims. **Every visa must be tied to a verified Nusuk booking** for hotel and transport.`,
+      },
+      {
+        heading: "Season dates",
+        body: `Wego reports that the **1448 AH season** is open. Saudi Arabia resumed Umrah visa issuance on **31 May 2026**, and the final visa this season is due to be issued on **9 March 2027**.\n\nDates can change, so confirm them with your operator before paying.`,
+      },
+      {
+        heading: "What the fee is: sources disagree",
+        body: `We could not confirm one official figure. Different sources give different numbers:\n\n| Source | Figure reported |\n|---|---|\n| GoTest guide | SAR 300 plus mandatory insurance |\n| Trips.pk (operator) | about SAR 850 with transport, from a 2026 policy |\n| Wego | a separate official fee, plus a trip cost of PKR 220,000 and up |\n\nOperator sites also sell visas, so their numbers may include service charges. **Ask your operator for a written breakdown** that separates the government visa fee, insurance, transport and their own charge.`,
+      },
+      {
+        heading: "What you usually need",
+        body: `Trips.pk and Wego list these common requirements:\n\n- Passport valid for at least **6 months** from the entry date, with blank pages.\n- A confirmed **Nusuk booking reference** covering every night of the stay.\n- Health and vaccination requirements from the Saudi Ministry of Health. Trips.pk mentions a NADRA digital vaccination certificate.\n- Passport name, date of birth and passport number must match everywhere. Mismatches delay or reject applications, says Wego.\n\nRequirements change, so check the current list with your operator.`,
+      },
+      {
+        heading: "How to check your Umrah visa status",
+        body: `Wego says the check works for all nationalities and takes under a minute. The Saudi visa portal asks for **any two** of these, plus nationality and a captcha:\n\n- Visa number\n- Passport number\n- Application number\n- Ministry of Hajj reference number\n- First name\n\nYou can also log in at **umrah.nusuk.sa** and open My Applications or My Bookings to see status next to your package and permit.\n\nAn older Maqam service (eservices.haj.gov.sa) is also described by some sites. We have not tested it, so use the Saudi visa portal or Nusuk first.`,
+      },
+      {
+        heading: "A valid visa is not enough",
+        body: `Wego warns that without a confirmed Nusuk-linked booking and an Umrah permit, **you cannot perform Umrah even with a valid visa**. This applies to tourist visa holders too.`,
+      },
+      {
+        heading: "What is not confirmed",
+        body: `- The **exact government fee** for Pakistanis (see the table).\n- Whether the **one-year multiple-entry option** mentioned by Trips.pk is open to your operator.\n- Any change in season dates after September 2026.\n\nThis is a news and industry-source summary and not official advice. Use your licensed operator and the Saudi visa portal for your own case.`,
+      },
+    ],
+  },
+  {
+    slug: "malaysia-evisa-pakistani-citizens-fee-process-2026",
+    title: "Malaysia eVisa for Pakistanis: Fee, Documents, Stay",
+    metaDescription: "Malaysia visa for Pakistani citizens: eVisa required, no eNTRI, RM 125 fee, 30-day stay, documents, and the validity detail where sources conflict.",
+    category: "country-guide",
+    publishedAt: "2026-12-26",
+    lastVerified: "2026-12-26",
+    readingTimeMinutes: 5,
+    tags: ["Malaysia visa", "Pakistan", "eVisa", "visit visa"],
+    sources: [
+      { label: "Visa-requirements.io: Malaysia e-Visa for Pakistani citizens (as of 8 Sep 2026)", url: "https://www.visa-requirements.io/visa-requirements/malaysia/from/pakistani-passport-holders/" },
+      { label: "Visa Fee Calculator: Malaysia visa for Pakistan citizens", url: "https://visafeecalculator.com/malaysia/tourist-visa/pakistan/" },
+      { label: "Daily Pakistan: Malaysia visit visa process and fee, April 2025", url: "https://en.dailypakistan.com.pk/19-Apr-2025/malaysia-visit-visa-process-and-fee-update-for-april-2025" },
+      { label: "ARY News: Malaysia visit visa requirements for Pakistanis", url: "https://arynews.tv/malaysia-visit-visa-requirements-pakistani-citizens-april-2025" },
+      { label: "OraVisa: Malaysia visa for Pakistani passport holders in Dubai", url: "https://oravisa.com/blog/malaysia-visa-pakistani-passport-dubai/" },
+    ],
+    sections: [
+      {
+        heading: "Short answer",
+        body: `Pakistani citizens need a visa before travelling to Malaysia. Daily Pakistan and ARY News both report that arriving without one risks being refused entry or deported. The visit visa is applied for online as an **eVisa**.\n\nThe **eNTRI** (free, instant travel registration) is **not available** to Pakistani passport holders, according to OraVisa.`,
+      },
+      {
+        heading: "Fee",
+        body: `Two sources agree on this breakdown:\n\n| Item | Amount |\n|---|---|\n| Visa fee | RM 20 |\n| Processing fee | RM 105 |\n| Total | about RM 125 |\n\nVisa Fee Calculator adds that online payment can carry extra charges of 0.8% for cards and 1.7% for e-wallets, and that PKR amounts move with exchange rates. One Dubai-focused site quotes about MYR 200, which we could not match to an official figure, so check the total on the portal before paying.`,
+      },
+      {
+        heading: "Stay and processing time",
+        body: `- **Stay:** 30 days per entry, per Visa-requirements.io and Bol News.\n- **Processing:** Visa-requirements.io says 2 working days as standard. Visa Fee Calculator says 2 to 10 working days. Apply well ahead of travel.\n- **Validity (sources conflict):** Visa-requirements.io, citing the Immigration Department list of 8 September 2026, says single entry valid for **three months** from issue. Older Pakistani news reports say **six months**. Treat the shorter period as the safe assumption and check the issued visa.`,
+      },
+      {
+        heading: "Documents commonly asked for",
+        body: `Pakistani news reports list:\n\n- A digital copy of the passport biographical page.\n- A recent passport-size photograph.\n- Return ticket and accommodation proof.\n- Proof of funds. Visa Fee Calculator suggests recent salary slips for employed applicants and NTN or business registration for self-employed applicants.\n\nUpload clear, readable files. Daily Pakistan notes that unreadable documents are a common reason for problems.`,
+      },
+      {
+        heading: "If you live in the UAE",
+        body: `OraVisa says Pakistani passport holders with a valid UAE residence visa can apply for the Malaysia eVisa from the UAE, using the same online route.`,
+      },
+      {
+        heading: "What is not confirmed",
+        body: `- The **exact portal address**: Visa-requirements.io names malaysiavisa.imi.gov.my and OraVisa names evisa.imi.gov.my. Use only the address linked from the official Malaysian Immigration Department site.\n- **Approval rates** quoted by third-party sites. We do not repeat them.\n- Any fee change after December 2026.\n\nThis is a summary of published sources and not legal advice. The Malaysian Immigration Department decides each application.`,
+      },
+    ],
+  },
 ];
