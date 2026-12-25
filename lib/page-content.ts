@@ -2076,9 +2076,11 @@ export function generatePageContent(
       heroSubtitle = `Complete guide to all visa types, requirements, fees, and processes for ${country.name}. Updated for ${yr}.`;
       // People search "uk visa", not "united kingdom visa": use the short form in the snippet.
       const hubName = country.slug === "uk" ? "UK" : country.name;
-      metaTitle = `${hubName} Visa Guide ${yr} — Types, Requirements & Fees | VisaProcessInfo`;
+      metaTitle = country.slug === "uk"
+        ? `UK Visas ${yr}: Types, Requirements & Fees`
+        : `${hubName} Visa Guide ${yr} — Types, Requirements & Fees | VisaProcessInfo`;
       metaDescription = country.slug === "uk"
-        ? `UK visa guide for ${yr}: visitor, student, work and family visas, fees (from ${feeLabel(country, "visit")}), processing times and the latest rule changes.`
+        ? `UK visas and immigration in ${yr}: visitor, student, work and family visas, fees (from ${feeLabel(country, "visit")}), processing times and the latest rule changes.`
         : `Complete ${country.name} visa guide for ${yr}. All visa types, requirements, fees (from ${feeLabel(country, "visit")}), processing times, and step-by-step guides.`;
       break;
 
