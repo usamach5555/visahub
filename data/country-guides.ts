@@ -2218,4 +2218,100 @@ export const COUNTRY_GUIDES: EditorialArticle[] = [
       },
     ],
   },
+  {
+    slug: "turkey-visa-pakistani-citizens-evisa-sticker-visa-2026",
+    title: "Turkey Visa for Pakistanis: e-Visa or Sticker Visa?",
+    metaDescription: "Turkey visa for Pakistani citizens in 2026: who qualifies for the conditional e-Visa, when you need a sticker visa, reported fees and what is not confirmed.",
+    category: "country-guide",
+    publishedAt: "2026-12-26",
+    lastVerified: "2026-12-26",
+    readingTimeMinutes: 5,
+    tags: ["Turkey visa", "Pakistan", "e-Visa", "sticker visa"],
+    sources: [
+      { label: "Turkish Consulate General Karachi: Visa regime for Pakistani nationals", url: "https://karachi-cg.mfa.gov.tr/Mission/ShowInfoNote/390232" },
+      { label: "Wego: Turkey visa for Pakistanis", url: "https://blog.wego.com/turkey-visa-for-pakistanis/" },
+      { label: "My Turkey Adventure: Turkey visa for Pakistan citizens 2026", url: "https://myturkeyadventure.com/s/turkey-visa-for-pakistan" },
+      { label: "Abroadmate: Turkey tourist visa from Pakistan", url: "https://abroadmate.me/guides/turkey-tourist-visa-pakistan" },
+      { label: "Bloom Pakistan: Turkey visa policy news", url: "https://bloompakistan.com/turkey-visa-policy-news-pakistan/" },
+      { label: "Official Turkish e-Visa portal", url: "https://www.evisa.gov.tr" },
+    ],
+    sections: [
+      {
+        heading: "Short answer",
+        body: `Pakistani passport holders need a visa before travelling to Turkey. There are two routes:\n\n- A **conditional e-Visa** applied for online, only for those who meet extra conditions.\n- A **sticker visa** from a visa application centre in Pakistan for everyone else.\n\nThe Turkish Consulate General in Karachi states that Pakistani nationals who are not eligible for an e-visa can apply for a sticker visa through authorised Anatolia Travel Services application centres in Pakistan. Its note is dated May 2022, so check the current rule on the official portals.`,
+      },
+      {
+        heading: "Who can use the e-Visa",
+        body: `My Turkey Adventure and Wego both describe the e-Visa for Pakistanis as **conditional**. They say it is available to Pakistani citizens who hold a **valid multiple-entry visa or residence permit** for the **United States, United Kingdom, Ireland or the Schengen area**.\n\nApply only on the official portal, evisa.gov.tr. Copycat sites charge extra.\n\nIf you do not hold one of those visas or permits, or you plan to stay longer than the e-Visa allows, Wego says you apply for a visit or sticker visa instead.`,
+      },
+      {
+        heading: "Fee: sources do not agree",
+        body: `We could not confirm one figure:\n\n| Source | Reported cost |\n|---|---|\n| My Turkey Adventure | e-Visa about USD 50 to 60 |\n| Visa Fee Calculator | USD 60 |\n| A visa assistance service | USD 97.95 government fee plus its own service fee |\n\nThe portal shows the real price at the end of the form, so check it there. Sticker visa fees depend on the validity you choose, according to Abroadmate, and agencies add service charges.`,
+      },
+      {
+        heading: "Validity and processing time (reported)",
+        body: `- **e-Visa validity:** 180 days, per Abroadmate. Check the issued document for the exact stay allowed.\n- **Sticker visa validity:** 3, 6 or 12 months depending on the fee paid, per Abroadmate.\n- **Processing:** Bloom Pakistan reports 24 to 48 hours for the e-Visa and 10 to 15 working days for a sticker visa. Another site lists 15 to 20 working days. These are estimates, so apply early.`,
+      },
+      {
+        heading: "Documents commonly asked for",
+        body: `Based on Trips.pk and Bloom Pakistan:\n\n- Passport with at least **6 months** validity.\n- For the e-Visa: a copy of the qualifying US, UK, Ireland or Schengen visa or residence permit.\n- For a sticker visa: the application centre's own checklist, which usually includes travel and accommodation plans and proof of funds.\n\nKeep a printed copy of an e-Visa. Bol News advises this in case of system problems at entry points.`,
+      },
+      {
+        heading: "Is there a visa ban on Pakistanis?",
+        body: `Bloom Pakistan says that as of May 2025 Turkey had not imposed a visa ban or new restriction on Pakistani citizens, and that reports of extra restrictions in April 2022 were clarified by the Pakistan Embassy in Turkey. It is an older statement, so check before travel.`,
+      },
+      {
+        heading: "What is not confirmed",
+        body: `- The **exact current e-Visa fee** and any sticker visa fee.\n- Whether the **eligibility conditions** changed after the 2022 Karachi notice.\n- **Processing times**, which differ between sources.\n\nThis is a summary of published sources and not legal advice. Use evisa.gov.tr and the Turkish mission for your own case.`,
+      },
+    ],
+  },
+  {
+    slug: "china-visa-pakistani-citizens-fee-waiver-gerrys-2026",
+    title: "China Visa for Pakistanis: Fee Waiver, Gerry's, Steps",
+    metaDescription: "China visa for Pakistani citizens: a visa is required, the Chinese visa fee is waived, Gerry's centre charges PKR 13,200 regular, with timing, steps and open points.",
+    category: "country-guide",
+    publishedAt: "2026-12-26",
+    lastVerified: "2026-12-26",
+    readingTimeMinutes: 5,
+    tags: ["China visa", "Pakistan", "L visa", "visa fee"],
+    sources: [
+      { label: "Visabeat: China tourist visa for Pakistan citizens", url: "https://visabeat.com/visa/pakistan/china/tourist" },
+      { label: "Travel China Guide: Chinese embassy in Pakistan", url: "https://travelchinaguide.com/embassy/pakistan.htm" },
+      { label: "Times Consultant: China study visa from Pakistan 2026", url: "https://timesconsultant.com/blog/how-to-apply-for-china-study-visa-from-pakistan/" },
+      { label: "Visarun: China visa cost and fees for Pakistanis", url: "https://visarun.ai/blog/china-visa-cost-and-fees-for-pakistanis-2027" },
+      { label: "Entrybrief: China entry requirements for Pakistan passport holders", url: "https://entrybrief.com/pk-passport/cn/" },
+      { label: "Chinese Visa Application Service Centre, Islamabad", url: "https://www.visaforchina.cn/ISB2_EN/" },
+    ],
+    sections: [
+      {
+        heading: "Short answer",
+        body: `Pakistani passport holders need a visa to enter mainland China. Entrybrief says there is **no visa on arrival and no e-visa** for Pakistani citizens, so you apply before you travel.\n\nThe good news is cost. Travel China Guide says Pakistanis are **exempt from Chinese visa fees** for mainland China. You still pay the **service centre charge**.`,
+      },
+      {
+        heading: "What you pay",
+        body: `Visabeat lists the centre charges for Pakistani applicants:\n\n| Item | Amount |\n|---|---|\n| Chinese visa fee | Waived for Pakistani citizens |\n| Gerry's centre, regular service | PKR 13,200 (tax included) |\n| Gerry's centre, express service | PKR 19,800 (tax included) |\n\nTimes Consultant puts the regular centre charge at roughly PKR 13,300, so small differences exist between sources. Confirm the current table with the visa centre before paying.`,
+      },
+      {
+        heading: "How long the waiver lasts: sources differ",
+        body: `Times Consultant says the Chinese Embassy in Pakistan lists the exemption as valid until **31 December 2026**. Visarun says Chinese embassies announced in December 2026 that the general temporary fee reduction would continue through **31 December 2027**, and that the Pakistani exemption already brings the mainland fee to zero.\n\nWe could not confirm either date on an official page, so check with the embassy or the visa centre when you apply. The waiver is also described as covering mainland China only. Hong Kong and Macao are handled separately.`,
+      },
+      {
+        heading: "Where and how to apply",
+        body: `Visabeat says the tourist (L) visa for Pakistanis is applied for through **Gerry's Chinese Visa Application Service Centres**, authorised by the Chinese embassy and consulates in Pakistan. Entrybrief names the embassy in Islamabad and the consulate in Karachi, and another source mentions Lahore.\n\nThe general steps are:\n\n1. Check the visa category and the document list on the visa centre website.\n2. Prepare the passport, photos and the supporting papers for your trip.\n3. Submit at the centre and pay the service charge.\n4. Collect the passport using the pick-up receipt.`,
+      },
+      {
+        heading: "Processing time",
+        body: `Visabeat gives **4 working days** for regular service. Chinafortravelers lists a typical 4 to 10 working days, and other agency sites quote longer. Treat it as an estimate and apply at least a few weeks ahead, as Entrybrief suggests.`,
+      },
+      {
+        heading: "Tourist visa and the group rule",
+        body: `Visarun says the Chinese embassy in Islamabad lists a **group tourist visa for at least five people**, and that a couple booking their own flights and hotels may not meet that published requirement. Other sites describe a normal individual L visa with an invitation or itinerary.\n\nThis is a point where sources conflict. Check the embassy's current tourist visa rules for your exact situation before you book.`,
+      },
+      {
+        heading: "What is not confirmed",
+        body: `- The **end date of the fee waiver** (31 December 2026 or 2027).\n- Whether an **individual tourist visa** is accepted without an invitation letter.\n- Current **service charges** at the centre.\n\nThis is a summary of published sources and not legal advice. The Chinese embassy and the visa centre decide your application.`,
+      },
+    ],
+  },
 ];

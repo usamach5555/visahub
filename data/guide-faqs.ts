@@ -467,4 +467,38 @@ export const GUIDE_FAQS: Record<string, GuideFaq[]> = {
         "No. OraVisa states Pakistani passport holders are not on the eNTRI list, so the eVisa is required.",
     },
   ],
+  "turkey-visa-pakistani-citizens-evisa-sticker-visa-2026": [
+    {
+      question: "Can Pakistanis get a Turkey e-Visa?",
+      answer:
+        "Sources describe it as conditional. Pakistani citizens with a valid multiple-entry visa or residence permit for the US, UK, Ireland or the Schengen area can apply on evisa.gov.tr. Others need a sticker visa from an application centre in Pakistan.",
+    },
+    {
+      question: "How much is the Turkey visa for Pakistanis?",
+      answer:
+        "Sources disagree: about USD 50 to 60 for the e-Visa in some guides, while an assistance service lists a higher government fee. Check the final price on the official portal.",
+    },
+    {
+      question: "Has Turkey banned visas for Pakistanis?",
+      answer:
+        "Bloom Pakistan says that as of May 2025 Turkey had not imposed a visa ban or new restriction on Pakistani citizens. Check current rules before travelling.",
+    },
+  ],
+  "china-visa-pakistani-citizens-fee-waiver-gerrys-2026": [
+    {
+      question: "Do Pakistanis need a visa for China?",
+      answer:
+        "Yes. Entrybrief says there is no visa on arrival or e-visa for Pakistani citizens, so a visa must be obtained before travel.",
+    },
+    {
+      question: "Is the China visa free for Pakistanis?",
+      answer:
+        "The Chinese visa fee is reported as waived for Pakistani passport holders, but you still pay the visa centre service charge, listed at PKR 13,200 for regular service by Visabeat.",
+    },
+    {
+      question: "How long does the China visa fee waiver last?",
+      answer:
+        "Sources differ: one says 31 December 2026, another says the reduction continues through 31 December 2027. Check with the embassy or visa centre when you apply.",
+    },
+  ],
 };
