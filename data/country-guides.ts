@@ -1974,11 +1974,15 @@ export const COUNTRY_GUIDES: EditorialArticle[] = [
       "Kuwait visa overstay fines under the 2025 residency law: KD 10 per day for visit visas (max KD 2,000), KD 2 to KD 4 a day for residency violations, no grace period, and how to avoid fines.",
     category: "country-guide",
     publishedAt: "2026-12-23",
-    lastVerified: "2026-12-23",
-    readingTimeMinutes: 5,
+    lastVerified: "2026-12-26",
+    readingTimeMinutes: 8,
     tags: ["kuwait overstay fine", "kuwait visit visa overstay", "kuwait residency law fines", "kuwait visa penalty", "kuwait iqama expired fine"],
     sources: [
       { label: "Kuwait's new residency law takes effect; hefty fines for violators — Gulf News", url: "https://gulfnews.com/world/gulf/kuwait/kuwaits-new-residency-law-takes-effect-hefty-fines-for-violators-1.500010914" },
+      { label: "Kuwait overstay fine calculator 2026 — Wathim", url: "https://www.wathim.com/tools/kuwait-overstay-fine-calculator" },
+      { label: "Kuwait residency violation fines 2026 and how to pay — Kuwaiti Expats", url: "https://kuwaitiexpats.com/residency-violation-fines-kuwait/" },
+      { label: "How to check and pay Kuwait Civil ID fines online — Indian in Q8", url: "https://indianinq8.com/how-to-check-pay-kuwait-civil-id-fines/" },
+      { label: "Visit visa overstay fines updated in Kuwait — Travel And Tour World", url: "https://www.travelandtourworld.com/news/article/visit-visa-overstay-fines-updated-in-kuwait-what-foreign-visitors-need-to-know/" },
       { label: "Kuwait: Important updates on penalties and residency law violations — Deloitte Middle East", url: "https://www.deloitte.com/middle-east/en/services/tax/perspectives/deloitte-immigration-news-kuwait-important-updates-on-penalties-and-residency-law-violations.html" },
       { label: "Know the fines for visit visa overstay in Kuwait — Arab Times (10 Feb 2026)", url: "https://www.arabtimesonline.com/news/know-the-fines-for-visit-visa-overstay-in-kuwait" },
       { label: "Kuwait introduces new fines for residency and visit visa violations — ProPakistani", url: "https://propakistani.pk/2025/01/05/kuwait-introduces-new-fines-for-residency-and-visit-visa-violations/" },
@@ -2005,8 +2009,26 @@ export const COUNTRY_GUIDES: EditorialArticle[] = [
         body: `1. Write down your **visa expiry date**, not just your arrival date.\n2. If you need more time, ask your sponsor to apply for an **extension before expiry**.\n3. If you are leaving, check for any outstanding fines **before** you go to the airport.\n4. Keep proof of payment and your exit record.\n\nIf you have already overstayed, do not wait. The fine grows every day until you leave or regularise your status.`,
       },
       {
+        heading: "When the clock starts",
+        body: `Travel And Tour World explains that the time limit counts from the **day of arrival**, not the day the visa was issued. A visitor must leave before the permitted period ends. Wathim and Travel And Tour World both say there is **no grace period**, and that the KD 10 fine starts on the day after the visit visa expires.\n\nThe same rule is reported for every visit visa category: family, tourist, commercial and repeat entry.`,
+      },
+      {
+        heading: "How to check and pay",
+        body: `Wathim says Ministry of Interior fines and overstay are handled through **Sahel**, the unified government app, using the PACI Civil ID and the **Kuwait Mobile ID**, with payment by KNET. For a visit visa, Wathim also says you can pay **through Sahel or at the airport before you exit**. Indian in Q8 says residency violations are handled by the Ministry of Interior and checked separately from PACI Civil ID fines.\n\nBecause visitors may not have a Kuwait Mobile ID, the sponsor often has to check the file. If you cannot check it yourself, ask the sponsor to do it **before the travel date**.`,
+      },
+      {
+        heading: "Sources disagree on residency fines",
+        body: `The visit visa figure (KD 10 a day, maximum KD 2,000) is consistent across sources. The **residency** figures are not:\n\n| Source | Expired residency |\n|---|---|\n| Gulf News and Deloitte coverage | KD 2 a day for the first month, then KD 4, maximum KD 1,200 |\n| Kuwaiti Expats | The same KD 2 then KD 4, maximum KD 1,200, with no general grace period |\n| An eVisa guide | KD 2 a day for the first 60 days, then KD 10, with no cap on visit visas |\n\nThe eVisa guide's no-cap statement also conflicts with the KD 2,000 maximum reported by Gulf News, Deloitte, Wathim and Arab Times. We treat the **KD 2,000 maximum as the better-supported figure** and the other as unconfirmed.`,
+      },
+      {
+        heading: "Common mistakes",
+        body: `- Counting from the date the visa was issued instead of the date of arrival.\n- Assuming a grace period exists because other Gulf countries had one.\n- Leaving fines unpaid and discovering them at the airport.\n- Forgetting that the sponsor is also exposed.\n- Relying on an old amnesty announcement that has already closed.`,
+      },
+      {
         heading: "What is not confirmed",
-        body: `- Whether any **amnesty or correction window** is open now. Past windows have existed in Kuwait, but none is confirmed as active as of this update.\n- Exact **payment channels** and the current extension fee for each visa type.\n- How the rules apply to a specific visa category that is not listed above.\n\nThis is a news-based summary and not legal advice. Check the Ministry of Interior's official services for your own case.`,
+        body: `- Whether any **amnesty or correction window** is open now. Past windows have existed in Kuwait, but none is confirmed as active as of this update.\n- The current **extension fee** for each visa type.
+- Whether the airport can always settle a fine on the day of travel.
+- The **residency** fine scale where sources disagree (see above).\n- How the rules apply to a specific visa category that is not listed above.\n\nThis is a news-based summary and not legal advice. Check the Ministry of Interior's official services for your own case.`,
       },
     ],
   },
