@@ -83,6 +83,8 @@ const GROUPS: { title: string; blurb: string; slugs: string[] }[] = [
       "us-immigrant-visa-pause-ended-pakistan-visa-bond",
       "us-spouse-immigrant-visa-pakistan-wait-time-2026",
       "malaysia-evisa-pakistani-citizens-fee-process-2026",
+      "turkey-visa-pakistani-citizens-evisa-sticker-visa-2026",
+      "china-visa-pakistani-citizens-fee-waiver-gerrys-2026",
       "uk-visa-changes-january-2027-graduate-visa-settlement",
     ],
   },
