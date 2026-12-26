@@ -2039,14 +2039,20 @@ export const COUNTRY_GUIDES: EditorialArticle[] = [
       "Oman visa overstay fine: OMR 10 per day reported for visit visas, how Royal Oman Police e-payment works, extension options, fine waiver notices, and the 14-day visa-free stay rule.",
     category: "country-guide",
     publishedAt: "2026-12-23",
-    lastVerified: "2026-12-23",
-    readingTimeMinutes: 5,
+    lastVerified: "2026-12-26",
+    readingTimeMinutes: 8,
     tags: ["oman overstay fine", "oman visa overstay", "royal oman police fine", "oman visa extension", "oman 14 day visa free"],
     sources: [
       { label: "Major changes in Oman visa rules: all you need to know — Khaleej Times", url: "https://www.khaleejtimes.com/uae/major-changes-in-oman-visa-rules-all-you-need-to-know?amp=1" },
       { label: "ROP launches e-payment service for overstaying fines — Oman Observer", url: "https://www.omanobserver.om/article/17116/Main/rop-launches-e-payment-service-for-overstaying-fines" },
       { label: "Oman Visa Extension 2026: Current rules for visitors — Wego Blog (10 Sep 2026)", url: "https://blog.wego.com/stranded-in-oman-visa-extensions/" },
       { label: "ROP clarifies on fine waivers for overstaying expats — Oman Observer", url: "https://www.omanobserver.om/article/1170046/oman/labour/rop-clarifies-on-fine-waivers-for-overstaying-expats" },
+      { label: "Overstayed your visa in Oman? Fines, tolerances and how to fix it — Sanad Service", url: "https://sanadservice.com/en/guides/overstay-oman/" },
+      { label: "Your visa when you resign, are sacked, or the company closes in Oman — Sanad Service", url: "https://sanadservice.com/en/guides/visa-when-job-ends-oman/" },
+      { label: "Oman overstay fine calculator 2026 — Wathim", url: "https://www.wathim.com/tools/oman-overstay-fine-calculator" },
+      { label: "Oman tourist visa complete guide 2026 — Oman Visa Check", url: "https://omanvisacheck.com/oman-tourist-visa/" },
+      { label: "Oman visa guide 2026: all types — Oman Business Setup", url: "https://omanbusinesssetup.com/blog/oman-visa-guide/" },
+      { label: "Gulf exit re-entry fine estimator — Visaora", url: "https://visaora.io/gulf-exit-re-entry-fine-estimator/" },
       { label: "Oman introduces new penalties for expat permit delays — DLA Piper", url: "https://knowledge.dlapiper.com/dlapiperknowledge/globalemploymentlatestdevelopments/2025/Oman-introduces-new-penalties-for-expat-permit-delays" },
     ],
     sections: [
@@ -2071,8 +2077,25 @@ export const COUNTRY_GUIDES: EditorialArticle[] = [
         body: `DLA Piper reported in 2025 that Oman introduced penalties for late renewals and registrations: employers face **OMR 10 per month** per worker for late renewals, capped at **OMR 500 per worker**, with additional monthly penalties for mismanaging a worker's legal status (OMR 15 for individuals, OMR 20 for companies). If your employer handles your residence card, ask them to renew early.\n\nIf you are applying for an Oman work visa from Pakistan, read our Oman work visa guide for the reported process and fees.`,
       },
       {
+        heading: "Visit visa: when the fine starts",
+        body: `Sanad Service, citing the Royal Oman Police Exit Penalty Payment service, says a visit visa attracts a fine **only once you exceed 24 hours past expiry**. Oman Visa Check says the same, and calls it effectively **no meaningful grace period**. After that, the reported rate is **OMR 10 for every day**.\n\n| Days over | Fine at OMR 10 a day |\n|---|---|\n| 5 | OMR 50 |\n| 12 | OMR 120 |\n| 30 | OMR 300 |\n\nSanad Service says no cap is published. One site says fines are payable in cash or by card at the airport or land border before you are allowed to leave. Another says the ROP service lets you settle online, print the receipt and show it at the exit desk.`,
+      },
+      {
+        heading: "Residence visa: sources disagree",
+        body: `This is the part where careful readers should slow down. The visit visa rate is consistent across sources. The **residence visa** figures are not:\n\n| Source | Reported residence overstay |\n|---|---|\n| Sanad Service, citing the gov.om departure page | OMR 20 a day, with a 30-day tolerance period, no cap published |\n| Visaora | OMR 20 a day on residence visas |\n| Wathim | A flat OMR 10 a day for all visa types, applying only after more than 30 days past expiry |\n| Oman Business Setup | OMR 1.5 a day for work and family residence cards |\n| A resident card renewal guide | OMR 10 a day from day one, described as previously OMR 20 |\n\nThese cannot all be right. Sanad Service warns that consultancy pages often quote the visit visa figure for residents, which understates the exposure. We could not confirm which number is current from an official page, so **if you hold a residence card, check your actual amount on the ROP service before you travel**. Do not budget using any single figure from this table.`,
+      },
+      {
+        heading: "If your job ends",
+        body: `Sanad Service says nothing stops a residence from expiring on the day it expires, even if your job ends earlier, and that the residence overstay clock follows the card's rules. If you resign, are dismissed or the company closes, check your status on the ROP portal right away, and ask your employer for a written record of the cancellation date.`,
+      },
+      {
+        heading: "Common mistakes",
+        body: `- Using the visit visa rate for a residence card without checking.\n- Counting a grace period for visitors beyond the 24 hours that is reported.\n- Waiting until the airport, where unpaid fines can block the exit.\n- Believing an old fine waiver is still open.\n- Paying agents or third parties to clear a fine.`,
+      },
+      {
         heading: "What is not confirmed",
-        body: `- Whether the OMR 10 daily amount has a **cap**. The sources above do not state one.\n- The current **extension fee** for each visa type.\n- Which nationalities can use the **14-day visa-free** stay.\n\nThis is a news-based summary and not legal advice. Use the Royal Oman Police website or service centres for your own case.`,
+        body: `- Whether the OMR 10 daily amount has a **cap**. Sanad Service says none is published.
+- The **residence visa** daily fine, where sources give OMR 20, OMR 10 and OMR 1.5.\n- The current **extension fee** for each visa type.\n- Which nationalities can use the **14-day visa-free** stay.\n\nThis is a news-based summary and not legal advice. Use the Royal Oman Police website or service centres for your own case.`,
       },
     ],
   },
