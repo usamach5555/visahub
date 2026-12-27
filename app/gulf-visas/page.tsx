@@ -64,6 +64,7 @@ const GROUPS: { title: string; blurb: string; slugs: string[] }[] = [
       "kuwait-work-visa-pakistanis-status-2026",
       "kuwait-visa-overstay-fine-kd-10-per-day-2026",
       "saudi-package-visa-pakistanis-what-is-known",
+      "saudi-tourist-evisa-pakistani-us-uk-schengen-visa-2026",
       "saudi-family-entry-visa-skilled-workers-pakistani-expats",
       "oman-work-visa-pakistanis-fees-process-2026",
       "saudi-visa-overstay-penalty-fine-jail-final-exit-2026",
