@@ -2171,14 +2171,18 @@ export const COUNTRY_GUIDES: EditorialArticle[] = [
       "How to check your UAE visa or residency status online: ICP Smart Services for most emirates, GDRFA for Dubai, what Active and Expired mean, and what to do about overstay fines.",
     category: "country-guide",
     publishedAt: "2026-12-23",
-    lastVerified: "2026-12-23",
-    readingTimeMinutes: 5,
+    lastVerified: "2026-12-27",
+    readingTimeMinutes: 8,
     tags: ["uae visa status check", "icp visa validity", "gdrfa dubai visa check", "uae visa expiry check", "uae entry ban check"],
     sources: [
       { label: "How to check your UAE visa status on the ICP website (2026 guide) — Wego Blog", url: "https://blog.wego.com/icp-visa-status/" },
       { label: "UAE overstay fine waiver 2026: who qualifies and how to check your status — Gulf News", url: "https://gulfnews.com/living-in-uae/visa-immigration/uae-overstay-fine-waiver-2026-who-qualifies-and-how-to-check-your-status-1.500464243" },
       { label: "UAE cancels waiver of overstay fines and introduces 30-day grace period — EY Global Tax News", url: "https://globaltaxnews.ey.com/news/2026-1405-uae-cancels-waiver-of-overstay-fines-and-introduces-30-day-grace-period-for-individuals-to-regularize-status-or-exit" },
       { label: "How to check travel ban in UAE — Property Finder", url: "https://www.propertyfinder.ae/blog/how-to-check-travel-ban-in-uae/" },
+      { label: "Track visa application and validity — UAE Government Portal (u.ae)", url: "https://u.ae/en/information-and-services/visa-and-emirates-id/Apply-and-track-visa/track-visa-application-and-validity" },
+      { label: "How to check UAE visa validity, issuance and expiry dates — Gulf News", url: "https://gulfnews.com/living-in-uae/visa-immigration/how-to-check-uae-visa-validity-issuance-and-expiry-dates-1.1677511820536" },
+      { label: "How to check UAE visa status online using your passport details — The National", url: "https://thenationalnews.com/news/uae/2024/07/31/check-visa-status-online-uae-passport" },
+      { label: "How to check your UAE visa status online — Property Finder", url: "https://www.propertyfinder.ae/blog/visa-status-check-uae" },
     ],
     sections: [
       {
@@ -2206,6 +2210,26 @@ export const COUNTRY_GUIDES: EditorialArticle[] = [
         body: `People often mix these up. Property Finder explains that checking for a **travel ban** can involve different systems depending on the emirate and the type of case, including Dubai Police for financial cases. An **entry ban** is a separate restriction that stops you from coming back in, and it is checked with the ICP or GDRFA.\n\nOne explainer says an overstay generally creates an immigration violation and fines rather than an automatic judicial travel ban, while some law-firm pages describe a re-entry ban after absconding or deportation. These sources disagree, so **do not assume either outcome**. Check your own file, and if you are unsure, ask the ICP or GDRFA or consult a licensed lawyer.`,
       },
       {
+        heading: "What you need before you search",
+        body: `You can search in two ways: by **file number** or by **passport information**. Gulf News lists the details you may be asked for: the file number, the Emirates Unified Number (UID), and, if you choose the residency option, your Emirates ID number.\n\n- **File number:** Gulf News says it is printed on the visa sticker in your passport, or on the e-visa you received as a visitor. The National adds that if your passport has no sticker, you can download or print the digital visa document and read the file number from it.\n- **Passport details:** Wego and Property Finder both list the passport number, passport expiry date and nationality.\n- **Entry permit or residence:** the ICP page asks you to choose **Visa** for an entry permit or **Residency** for a residence visa. Picking the wrong one is a common reason for a "not found" result.\n\nGulf News also points out that a passport-only search shows the status and validity only **after the visa has been issued**, not while the application is still being processed. For a pending application, use the application number from your sponsor, employer or travel agent instead.`,
+      },
+      {
+        heading: "Where the ICP file validity page is",
+        body: `Several outlets (Gulf News, The National, Khaleej Times) describe the same route: open ICP Smart Services, go to **Public Services**, then choose **File Validity**. Property Finder's wording varies slightly ("Online Visa Status Check"), so look for the file-validity option if the menu names differ on the day you visit. The UAE Government Portal (u.ae) confirms the split between portals: ICP for Abu Dhabi, Sharjah, Ajman, Umm Al Quwain, Ras Al Khaimah and Fujairah, and GDRFA for Dubai.`,
+      },
+      {
+        heading: "What details the result shows",
+        body: `ARY News and Gulf News list what a successful search displays:\n\n- File number\n- Unified ID (UID) number\n- File status\n- Visa issue date\n- Visa expiry date\n\nProperty Finder reports that the file status can show as **Active**, **Cancelled** or **Expired**. Cancelled and expired are not the same thing. A cancelled file means the sponsor or an authority has ended the visa. An expired file means the validity period ran out. In either case, check the date on your own record and read our UAE overstay fine guide before you decide what to do next.`,
+      },
+      {
+        heading: "Dubai visas: GDRFA details",
+        body: `Wego says to choose the **File** option on the GDRFA status tracking page. Property Finder describes a route through **Services, Residency Services, File Status Inquiry** and says Dubai's tracking options are more detailed than ICP's. ARY News says you can search by application number (for a recent application), by file number (if the visa has been issued) or by passport number plus date of birth, then complete the captcha.\n\nThese outlets describe the menus differently, which suggests the site layout has changed over time. Trust the labels you see on the live GDRFA page over any written guide, ours included.`,
+      },
+      {
+        heading: "If the portal shows no record or an error",
+        body: `- **Check the emirate.** A Dubai visa will not show on ICP, and the reverse. Try the other portal before worrying.\n- **Check the details.** Enter the passport number exactly as printed, and use the date format the page expects.\n- **Check the category.** Switch between Visa and Residency.\n- **Do not use third-party sites** that ask for your passport scan or payment to "unlock" the result. The official check is free to view.\n- **Call ICP.** The UAE Government Portal and Gulf News both give the ICP toll-free number **600522222** for questions about visa issuance, types and validity.\n\nIf you are outside the UAE, remember that some details, such as a pending ban or fine, may need your sponsor or a licensed typing centre to look into your file.`,
+      },
+      {
         heading: "Quick checklist",
         body: `1. Find out which emirate issued your visa.\n2. Check the status on ICP or GDRFA **at least a week before** expiry.\n3. If it is close to expiry, apply for renewal or an extension early.\n4. If it has expired, check for fines, pay through official channels and keep the receipt.\n\nThis is a news-based summary and not legal advice. Portal steps can change.`,
       },
@@ -2218,8 +2242,8 @@ export const COUNTRY_GUIDES: EditorialArticle[] = [
       "Saudi exit re-entry visa explained: SAR 200 single visa fee, SAR 100 per extra month, extension on Absher or Muqeem, how to check status, and the difference from a final exit visa.",
     category: "country-guide",
     publishedAt: "2026-12-23",
-    lastVerified: "2026-12-23",
-    readingTimeMinutes: 5,
+    lastVerified: "2026-12-27",
+    readingTimeMinutes: 8,
     tags: ["saudi exit re-entry visa", "exit reentry visa fee", "absher exit reentry extension", "muqeem visa check", "saudi final exit visa"],
     sources: [
       { label: "Saudi Arabia: No refunds for cancelled exit and re-entry visas — Gulf News", url: "https://gulfnews.com/world/gulf/saudi/saudi-arabia-no-refunds-for-canceled-exit-and-re-entry-visas-1.500163506" },
@@ -2227,6 +2251,9 @@ export const COUNTRY_GUIDES: EditorialArticle[] = [
       { label: "Saudi Exit/Re-Entry Visa 2026: Check status on Muqeem, fees, validity and penalties — Wego Blog (11 Jun 2026)", url: "https://blog.wego.com/saudi-exit-re-entry-visa/" },
       { label: "Saudi Arabia revises fees for seven services, including visa and Iqama renewals — Gulf News", url: "https://gulfnews.com/world/gulf/saudi/saudi-arabia-revises-fees-for-seven-services-including-visa-and-iqama-renewals-1.500010679" },
       { label: "Exit re-entry visa in Saudi Arabia: types, fees, requirements — Sabbar (6 Dec 2026)", url: "https://sabbar.com/en/blog/exit-reentry-visa-saudi-arabia" },
+      { label: "Saudi Arabia lifts 3-year entry ban on expats who fail to return before expiry of visa — Saudi Gazette (17 Jan 2024)", url: "https://saudigazette.com.sa/article/639701" },
+      { label: "Three-year ban lifted for foreign workers who did not return before exit and re-entry visa expiry — Deloitte (31 Jan 2024)", url: "https://www2.deloitte.com/om/en/pages/tax/articles/three-year-ban-lifted-for-foreign-workers-not-return-kingdom-before-the-expiry-visa.html" },
+      { label: "Exit and re-entry visa not convertible to final exit while outside the Kingdom — Saudi Gazette (Okaz)", url: "https://www.saudigazette.com.sa/article/611166" },
       { label: "Saudi Arabia: Clarification on procedures and penalties for expired final exit visas — KPMG Flash Alert 2026-164", url: "https://kpmg.com/xx/en/our-insights/gms-flash-alert/2026/flash-alert-2026-164.html" },
     ],
     sections: [
@@ -2237,6 +2264,26 @@ export const COUNTRY_GUIDES: EditorialArticle[] = [
       {
         heading: "Fees",
         body: `Gulf News, citing Jawazat, reports that the fee for a **single** exit and re-entry visa is **SAR 200**, valid for up to two months, with **SAR 100 for each extra month** within the validity of the iqama. The same report gives a fee of 500 riyals for multiple exit and re-entry visas. Sabbar describes the same single-visa structure.\n\nFor **extending** an exit and re-entry visa, Gulf News reported a fee of **SAR 103.5** (an Absher Business fee update in January 2025). An older Gulf News report, based on press coverage at the time, said the fee is higher for expatriates who are outside the Kingdom. Fee schedules change, so confirm the amount in Absher before you pay.\n\nJawazat has also stated that fees paid for an exit and re-entry visa are **non-refundable** even if the visa is cancelled.`,
+      },
+      {
+        heading: "Fee table: single and multiple visas",
+        body: `Gulf News, Wego, Sabbar and Arab Times all report the same schedule, attributed to Jawazat:\n\n| Visa | Base fee | Each extra month (inside the Kingdom) | Extension from outside the Kingdom |\n|---|---|---|---|\n| Single | SAR 200 (up to 2 months) | SAR 100 | SAR 200 per month |\n| Multiple | SAR 500 (up to 3 months) | SAR 200 | SAR 400 per month |\n\nSabbar adds that a month means anything from 1 to 30 days, so part of a month is charged as a full month. Extending from abroad costs double the in-Kingdom rate. One smaller site quoted SAR 400 and SAR 800 for extensions from abroad, but that does not match Jawazat's figures reported by Gulf News, Wego and Arab Times, so we do not rely on it.`,
+      },
+      {
+        heading: "Example: how the cost adds up",
+        body: `These are worked examples from the schedule above, not quotes from Jawazat:\n\n- **Single visa for 2 months:** SAR 200.\n- **Single visa for 3 months, issued inside the Kingdom:** SAR 200 + SAR 100 = SAR 300.\n- **Multiple visa for 3 months:** SAR 500.\n- **Multiple visa for 4 months:** SAR 500 + SAR 200 = SAR 700.\n- **Single visa extended by 1 month while you are abroad:** SAR 200.\n\nBecause the fee is non-refundable, choose the duration carefully. Jawazat has said a fee is not returned even if the visa is cancelled, and that an issued visa cannot be amended, only cancelled and re-issued with a new fee. The Saudi Gazette (2019) reported the same no-amendment rule.`,
+      },
+      {
+        heading: "Iqama and passport conditions",
+        body: `Sabbar reports that Jawazat requires the iqama to be valid, with at least **90 days** left, to extend a visa. An older Saudi Gazette report (2017) also notes that returning after an expired re-entry visa is only possible if the iqama still has enough validity. If your iqama is close to expiry, renew it first. Our Saudi iqama renewal guide covers that step. Passport validity rules also apply, so check the minimum on Absher before you apply.`,
+      },
+      {
+        heading: "What if you do not return in time",
+        body: `This area has changed, so read the dates carefully.\n\n- **Earlier rule (2019 to 2023):** Jawazat reported that residents who did not return before the visa expired would face a **three-year entry ban** counted from the expiry date, with the status "exited and did not return" recorded automatically after a grace period (Gulf News, Saudi Gazette).\n- **Current position:** Saudi Gazette reported on 17 January 2024 that Jawazat **lifted** that three-year ban and told entry points to allow such expatriates in. Deloitte confirmed the decision took effect on **16 January 2024**.\n\nLifting the ban does not mean the iqama stays usable. The older Saudi Gazette reports said the residency of a person who stays out past the visa is cancelled and the record becomes "left and not returned". Domestic workers were reported to be removed from Absher automatically six months after expiry. Those details are from earlier reports and may have changed, so the safe approach is simple: **extend before expiry**, and if you are already late, ask your sponsor or Jawazat before you travel.`,
+      },
+      {
+        heading: "Cancel, convert and common mistakes",
+        body: `- **Cancel:** Wego and Arab Times say cancelling or extending can be done on Absher. The fee is not refunded.\n- **No conversion abroad:** Saudi Gazette (Okaz) reports that an exit and re-entry visa cannot be converted into a final exit visa while the holder is outside the Kingdom.\n- **Counting the validity:** Saudi Gazette reported that the validity of the visa is calculated from the date you actually leave the Kingdom. Check the exact start date on your own record.\n- **Waiting until the last day:** extending from abroad costs double, so ask your sponsor early.\n- **Dependents:** the sponsor issues dependent visas through Absher.`,
       },
       {
         heading: "How to extend",
