@@ -2127,10 +2127,17 @@ export const COUNTRY_GUIDES: EditorialArticle[] = [
       "Saudi iqama late renewal fine: SAR 500 first delay, SAR 1,000 repeat, who pays, how to renew on Absher, the renewal fee, and what an expired iqama can lead to.",
     category: "country-guide",
     publishedAt: "2026-12-23",
-    lastVerified: "2026-12-23",
-    readingTimeMinutes: 5,
+    lastVerified: "2026-12-27",
+    readingTimeMinutes: 8,
     tags: ["iqama late renewal fine", "iqama renewal fee", "absher iqama renewal", "saudi iqama expired", "iqama fine check"],
     sources: [
+      { label: "Expats face fines, deportation for failure to renew resident IDs — Saudi Gazette (10 Jun 2019)", url: "https://www.saudigazette.com.sa/article/568501" },
+      { label: "SR500 fine for failing to renew iqama 3 days after its expiry — Saudi Gazette (19 Nov 2017)", url: "https://saudigazette.com.sa/article/522258" },
+      { label: "Latest fine amount for late renewal of Saudi Arabia Iqama — ARY News (16 Oct 2024)", url: "https://arynews.tv/latest-fine-amount-for-late-renewal-saudi-arabia-iqama-october-2024" },
+      { label: "A guide to Saudi labor and immigration rules (Ministry of Interior penalty list) — Philippines DFA", url: "https://dfa.gov.ph/public-advisory/164-a-guide-to-saudi-labor-and-immigration-rules" },
+      { label: "Iqama Renewal in Saudi Arabia: Requirements, Fees, Steps and Late Fines 2026 — Sabbar (6 Dec 2026)", url: "https://sabbar.com/en/blog/iqama-renewal-saudi-arabia" },
+      { label: "Iqama Renewal Fees for 1 Year in Saudi Arabia 2026 — Saudi Life Guide", url: "https://saudilifeguide.com/iqama-renewal-fees-for-1-year/" },
+      { label: "Iqama Renewal Fees 2026: Costs, Levy and Fines — Moaqeb", url: "https://moaqeb.com/en/iqama-renewal-fees-employees/" },
       { label: "Saudi Arabia: Up to SR1,000 fine for delaying ID renewal — Gulf News", url: "https://gulfnews.com/amp/world/gulf/saudi/saudi-arabia-up-to-sr1000-fine-for-delaying-id-renewal-these-are-the-conditions-for-renewal-1.103900733" },
       { label: "Iqama Fines in Saudi Arabia: Complete guide to checking and paying penalties — Wego Blog (8 May 2026)", url: "https://blog.wego.com/iqama-fine/" },
       { label: "Iqama Renewal: How to renew your KSA Resident Identity Card — Wego Blog (15 Apr 2026)", url: "https://blog.wego.com/iqama-renewal/" },
@@ -2157,6 +2164,26 @@ export const COUNTRY_GUIDES: EditorialArticle[] = [
       {
         heading: "How renewal works on Absher",
         body: `Based on Wego's step list:\n\n1. Make sure the **work permit fee and any dependent levies** are paid first. The Absher transaction only completes when the fees show in the system.\n2. Clear any **traffic fines** on the sponsor or on dependants being renewed.\n3. Check that the **passport** and **medical insurance** are valid.\n4. In Absher or Muqeem, choose the duration (3, 6, 9 or 12 months are listed) and select renew.\n5. Pay the Jawazat fee. Saudi Gazette reported the **Absher service fee for iqama renewal at SAR 51.75** from January 2025.\n\nFor domestic workers, KPMG reports that employers can now renew for **3 to 24 months** through Absher.`,
+      },
+      {
+        heading: "Fine timeline: what Jawazat has said over the years",
+        body: `The SAR 500 and SAR 1,000 figures are not new. They come from several Jawazat statements reported by the press:\n\n| Date | Source | What was reported |\n|---|---|---|\n| Nov 2017 | Saudi Gazette | SAR 500 fine for delaying renewal, with a **three-day grace period** |\n| Jun 2019 | Saudi Gazette | SAR 500 first time, SAR 1,000 second time, **deportation the third time** |\n| Feb 2022 | Saudi Expatriates (quoting a Jawazat reply) | Fine imposed 3 days after expiry: SAR 500, then SAR 1,000 on repetition |\n| Oct 2024 | ARY News | Same amounts, renew within three days of expiry |\n\nWego (May 2026) repeats the SAR 500 and SAR 1,000 amounts and says the third offence carries SAR 1,000 plus possible deportation in one table, and "SAR 2,000 or more" in another article. Because outlets disagree on the third step, treat the third-offence amount as **unconfirmed**.`,
+      },
+      {
+        heading: "A conflicting older list: SAR 1,000, 2,000 and 3,000",
+        body: `A Philippines Department of Foreign Affairs advisory, which says it reproduces the Saudi Ministry of Interior penalty list, shows a different scale for "non-reporting for iqama renewal prior to 3 days of its expiry without applicable reason": **SAR 1,000** for the first instance, **SAR 2,000** for the second and **SAR 3,000** for the third.\n\nThat document is older and is a third-party copy, so we do not treat it as current. We mention it because it shows why people see different numbers online. If you are asked to pay something different from SAR 500, check the violation on your own Absher record before paying, and ask Jawazat (992) what it is for.`,
+      },
+      {
+        heading: "What does an iqama renewal cost?",
+        body: `Several 2026 guides (Saudi Life Guide, Moaqeb, Sabbar) list the same building blocks. These come from secondary websites, **not from a Jawazat price list**, so confirm in Absher or Muqeem:\n\n| Item | Amount reported |\n|---|---|\n| Iqama fee, company or institution worker | SAR 650 a year (about SAR 163 per quarter) |\n| Iqama fee, domestic workers, drivers, guards | SAR 600 a year |\n| Iqama fee, dependants over 18 | SAR 500 a year |\n| Work permit fee (HRSD, through Qiwa) | SAR 100 a year (SAR 25 per quarter) |\n| Work permit levy (expat levy) | SAR 800 a month, or SAR 700 a month where expats do not outnumber Saudi staff |\n| Dependent levy | SAR 400 a month per dependant |\n| Absher processing fee | SAR 51.75 (Saudi Gazette, Jan 2025) |\n\nMoaqeb adds up a full year for one worker at about SAR 10,350 (or SAR 9,150 at the lower levy) before insurance. That is an illustration, and the real amount depends on your employer's category and Saudisation ratio. Under Article 40, Sabbar and Wego both say the employer carries the iqama fee, work permit fee and late fines, while the sponsor pays the dependent levy.`,
+      },
+      {
+        heading: "Before you renew: the checklist",
+        body: `Sabbar and Wego list the same prerequisites:\n\n1. **Work permit** renewed and paid on Qiwa first. Iqama renewal depends on it.\n2. **Medical insurance** valid for the worker and any dependants.\n3. **Passport** valid.\n4. **Traffic fines** on the sponsor or dependants cleared.\n5. **Jawazat fee** paid through the government payment system.\n\nFor domestic workers and dependants, the individual employer or family head does the same on Absher Individuals, without the work permit step.`,
+      },
+      {
+        heading: "If your iqama has already expired",
+        body: `- Check the status on Absher or Muqeem so you know the exact expiry date and whether any fine is recorded.\n- If it is **within the three-day window**, renew immediately. If it is past that, the fine reported above applies.\n- Some secondary guides say an expired iqama can affect bank services, SIM top-ups and exit re-entry visas. Those are not official statements, so confirm with your bank or Jawazat.\n- **Do not travel** on an expired iqama without asking Jawazat first. Our exit re-entry guide explains why the visa and the iqama validity must match.\n- If you think the employer is responsible, keep records and ask the employer or Qiwa to resolve it. Do not pay fixers.`,
       },
       {
         heading: "What is not confirmed",
@@ -2486,6 +2513,68 @@ export const COUNTRY_GUIDES: EditorialArticle[] = [
       {
         heading: "What is not confirmed",
         body: `- The **end date of the fee waiver** (31 December 2026 or 2027).\n- Whether an **individual tourist visa** is accepted without an invitation letter.\n- Current **service charges** at the centre.\n\nThis is a summary of published sources and not legal advice. The Chinese embassy and the visa centre decide your application.`,
+      },
+    ],
+  },
+  {
+    slug: "saudi-tourist-evisa-pakistani-us-uk-schengen-visa-2026",
+    title: "Saudi Tourist eVisa for Pakistanis: US, UK, Schengen Visa",
+    metaDescription:
+      "Can Pakistanis get a Saudi tourist eVisa? Who qualifies (US, UK, Schengen visa or residence, GCC residents), the fee sources disagree on, the package eVisa, and what to check first.",
+    category: "country-guide",
+    publishedAt: "2026-12-27",
+    lastVerified: "2026-12-27",
+    readingTimeMinutes: 8,
+    tags: ["saudi evisa pakistan", "saudi tourist visa pakistani", "saudi visa on arrival pakistan", "saudi visa fee pakistan", "saudi visa us uk schengen holders"],
+    sources: [
+      { label: "Saudi Tourist eVisa for Pakistanis with a US, UK or Schengen Visa — Sky Raah (19 Nov 2026)", url: "https://www.skyraah.com/blog/saudi-evisa-for-pakistani-with-us-visa" },
+      { label: "Saudi Visit Visa Fee: eVisa and Package Visa for Pakistanis — Qaaf", url: "https://qaaf.com.pk/saudi-visa-fee-calculator/" },
+      { label: "Saudi Visit Visa from Pakistan 2026 — Westside Visa", url: "https://westsidevisa.com/saudi-visit-visa/" },
+      { label: "Saudi Arabia tourist visa for Pakistanis — Visa Planner", url: "https://www.visa-planner.com/guides/pk/sa/visit" },
+      { label: "Saudi e-Visa 2026: Eligible countries, fees and how to apply — Wego Blog", url: "https://blog.wego.com/saudi-e-visa/" },
+      { label: "Saudi Arabia visit visa guide: eVisa, visa on arrival and transit — Gulf News", url: "https://gulfnews.com/preview/story/kxPSLz6dyeu59ninGIXqRljCPxqYSF0HHSlpRLdzLCaz1E2tYfQSIUF8twDtgdlD" },
+      { label: "Saudi Ministry of Foreign Affairs (UK mission): visa on arrival and eVisa rules", url: "https://embassies.mofa.gov.sa/sites/uk/EN/DiplomaticMissionServices/Consulates/ConsulatesServices/Other%20Visas%20Services%20e/Pages/UK-Travel-Agents-for-Visa-Services14.aspx" },
+      { label: "Saudi Arabia introduces visa-on-arrival facility for Pakistanis — Dawn", url: "https://www.dawn.com/news/1536405" },
+      { label: "Saudi Arabia eVisa for GCC Residents — Wego Blog (26 May 2026)", url: "https://blog.wego.com/saudi-arabia-evisa-for-gcc-residents/" },
+      { label: "Saudi Arabia visa for Pakistanis — Visarun", url: "https://visarun.ai/blog/saudi-arabia-visa-for-pakistanis-2027" },
+      { label: "Saudi Arabia entry requirements — Roafly", url: "https://www.roafly.com/blog/saudi-arabia-entry-requirements" },
+    ],
+    sections: [
+      {
+        heading: "The short answer",
+        body: `Pakistani passport holders **cannot get the Saudi tourist eVisa on their passport alone**. Sky Raah and Visa Planner both say Pakistan is not on Saudi Arabia's list of nationalities for the standard online tourist eVisa (the list is reported as 66 countries).\n\nPakistanis can still use the online eVisa if they fall into one of the **special categories**:\n\n- they hold a valid **US, UK or Schengen** tourist or business visa that has already been used, or\n- they hold **permanent residence** in the US, UK or EU, or\n- they are **residents of a GCC country**.\n\nOtherwise the routes are a **package eVisa** (if you buy an approved travel package), a **family or personal visit visa** through the Saudi visa system, or an application through a Tasheer visa office or Saudi mission.`,
+      },
+      {
+        heading: "Who qualifies for the eVisa or visa on arrival",
+        body: `The Saudi Ministry of Foreign Affairs page for its UK mission says US, UK or Schengen (business or tourist) visa holders are eligible for the visa on arrival, that **the visa must have been used at least once and carry an entry stamp from the issuing country**, and that permanent residents of the UK are also eligible. Dawn reported the same used-at-least-once condition when the facility was introduced for Pakistanis.\n\nSky Raah (rules stated as of October 2026) adds these details:\n\n- Only **business or tourist** visas count. Student, work and transit visas do not.\n- The page says **digital entry stamps are not accepted**; a physical stamp is needed.\n- The passport must be valid for at least **six months** beyond your Saudi entry date.\n- US, UK or EU **permanent residence** qualifies through the residence permit.\n- **GCC residents** need a residence permit valid for at least three more months beyond entry.\n- Applicants must be **18 or older** unless with a legal guardian.\n\nGulf News and Wego both list GCC residents as eligible, and Wego says all GCC residents have qualified since March 2023 regardless of profession. Some travel sites say the sticker or stamp can be in an old passport. If your valid visa is in an expired passport, carry both and ask your airline.`,
+      },
+      {
+        heading: "Fee: the sources disagree",
+        body: `This is the biggest problem for Pakistani applicants. We found **at least four different figures** for the same route:\n\n| Figure | Reported by | Notes |\n|---|---|---|\n| **SAR 339.44** plus insurance | Sky Raah, Qaaf, Visarun | Described as the official price for the US/UK/Schengen route. Sky Raah breaks it down as USD 80 visa fee, USD 10.50 visa digital services fee and USD 10.50 insurance digital services fee, plus the insurance premium |\n| **SAR 300** plus insurance | Westside Visa | Older visa-fee headline, before added digital charges |\n| **SAR 395** including insurance | Sky Raah, Roafly | Quoted for the visa on arrival route |\n| **SAR 535** | Wego, Visa Planner | Wego gives this for citizens of eligible countries; Visa Planner applies it to Pakistanis using a used US/UK/Schengen visa |\n\nWe cannot tell you which figure is current. The portal total depends on the route, the insurance chosen and the day. Apply only through the official Saudi eVisa platform (visa.visitsaudi.com) or the Ministry of Foreign Affairs visa platform, and read the **final payment screen** before you pay. If a website or agent quotes a lot more, ask them to itemise it.`,
+      },
+      {
+        heading: "Validity and stay",
+        body: `Sky Raah reports the eVisa can be **multiple entry for one year** or **single entry for three months**, with stays of **up to 90 consecutive days**, and processing from about one minute to three business days. Wego reports a one-year multiple-entry visa for GCC residents and for the instant visa. These are consistent, but the final decision on validity is the ministry's, so read your visa after it is issued.`,
+      },
+      {
+        heading: "The package eVisa",
+        body: `Sky Raah says Pakistan is one of **seven countries** on Visit Saudi's package visa page. The package eVisa costs **SAR 402.21 including insurance**, is **single entry and valid three months**, and requires a package of **flights and a hotel rated four stars or higher** from an approved provider. Visa Planner reports a SAR 4,000 minimum package, which we could not confirm. Sky Raah also says these packages cover destinations **excluding Makkah and Madinah**, so they are not for Umrah. We cover what is and is not known in our Saudi package visa guide.`,
+      },
+      {
+        heading: "Umrah and Hajj season",
+        body: `The Saudi Ministry of Foreign Affairs page says eVisa holders can perform Umrah, **but not during the Hajj season**. Pakistanis should also read our Umrah visa fee and status guide, because Umrah for Pakistanis is mostly arranged through agents and the Saudi visa platform rather than a direct Nusuk application.`,
+      },
+      {
+        heading: "Family visit visa",
+        body: `If you do not qualify for the eVisa, a Saudi resident or citizen can invite relatives through the family visit route on the Saudi visa platform. Visarun's blog lists the family visit visa fee as **SAR 300 plus SAR 78.75 in digital charges** before insurance, while Sky Raah gives no conditions and warns that each traveller should be treated separately. Our Saudi family entry visa guide explains how it applies to skilled-worker expats. Check the platform for the current fee and conditions.`,
+      },
+      {
+        heading: "Before you apply: checklist",
+        body: `1. Confirm the foreign visa is **tourist or business**, **already used**, with a **physical entry stamp**.\n2. Check passport validity (six months beyond entry is reported).\n3. Open the **official** Saudi eVisa platform yourself. Do not follow links from messages.\n4. Read the **final total** and what insurance is included before paying.\n5. Save the visa PDF and insurance document.\n6. Book flights only after approval if your visa is not yet issued.`,
+      },
+      {
+        heading: "What is not confirmed",
+        body: `- The **exact current fee** and insurance charge for Pakistanis, which differ between websites.\n- Whether **first-degree relatives** of qualifying visa holders can use the visa on arrival: Gulf News (2023) reported it, but Sky Raah advises treating each traveller separately.\n- Whether the minimum package amount for the package eVisa is SAR 4,000.\n\nThis is a news-based summary, not legal or immigration advice, and Saudi rules change often.`,
       },
     ],
   },

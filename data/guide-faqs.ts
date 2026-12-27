@@ -501,4 +501,21 @@ export const GUIDE_FAQS: Record<string, GuideFaq[]> = {
         "Sources differ: one says 31 December 2026, another says the reduction continues through 31 December 2027. Check with the embassy or visa centre when you apply.",
     },
   ],
+  "saudi-tourist-evisa-pakistani-us-uk-schengen-visa-2026": [
+    {
+      question: "Can Pakistanis get the Saudi tourist eVisa?",
+      answer:
+        "Not on a Pakistani passport alone. Sky Raah and Visa Planner say Pakistan is not on the standard eVisa nationality list. Pakistanis who hold a used US, UK or Schengen tourist or business visa, permanent residence in the US, UK or EU, or GCC residence can use the eVisa or visa on arrival.",
+    },
+    {
+      question: "How much is the Saudi eVisa for Pakistanis?",
+      answer:
+        "Sources disagree. Sky Raah, Qaaf and Visarun report SAR 339.44 plus insurance, Westside Visa reports SAR 300 plus insurance, and Wego and Visa Planner report SAR 535. Read the final total on the official platform before paying.",
+    },
+    {
+      question: "Does the US, UK or Schengen visa need to be used first?",
+      answer:
+        "Yes. The Saudi Ministry of Foreign Affairs says the visa must have been used at least once and carry an entry stamp from the issuing country, and Sky Raah says digital stamps are not accepted.",
+    },
+  ],
 };
