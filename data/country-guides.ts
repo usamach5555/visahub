@@ -1930,14 +1930,19 @@ export const COUNTRY_GUIDES: EditorialArticle[] = [
       "Qatar visa overstay fine in 2026: QAR 200 per day for visit visas (capped at QAR 12,000 per reports), the new 14-day grace after residence cancellation, and how to check status on Metrash.",
     category: "country-guide",
     publishedAt: "2026-12-23",
-    lastVerified: "2026-12-23",
-    readingTimeMinutes: 5,
+    lastVerified: "2026-12-26",
+    readingTimeMinutes: 8,
     tags: ["qatar overstay fine", "qatar visit visa overstay", "qatar residence cancellation grace period", "metrash", "qatar visa extension"],
     sources: [
       { label: "Qatar cuts post-cancellation residency grace period to 14 days — Gulf News", url: "https://gulfnews.com/world/gulf/qatar/qatar-cuts-post-cancellation-residency-grace-period-to-14-days-1.500577009" },
       { label: "Qatar: Reduced grace period following residence permit cancellation or expiry — Fragomen", url: "https://www.fragomen.com/insights/qatar-reduced-grace-period-following-residence-permit-cancellation-or-expiry.html" },
       { label: "Qatar residence permit cancellation grace period reduced to 14 days — Deloitte Middle East", url: "https://www.deloitte.com/middle-east/en/services/tax/perspectives/deloitte-immigration-update-qatar-residence-permit-cancellation-grace-period-reduced-to-14-days.html" },
       { label: "Qatar flash alert 2026-167 — KPMG", url: "https://kpmg.com/xx/en/our-insights/gms-flash-alert/2026/flash-alert-2026-167.html" },
+      { label: "Qatar visa overstay fine 2026: online check and pay — Qatar Visa Status", url: "https://qatarvissastatus.com/qatar-visa-overstay-fine/" },
+      { label: "Qatar visa overstay: penalties, fines and what to do — QVC Visa Check", url: "https://qvcvisacheck.com/qatar-visa-overstay/" },
+      { label: "Qatar visa extension: can you extend your stay in 2026? — QVC Visa Check", url: "https://qvcvisacheck.com/qatar-visa-extension/" },
+      { label: "Qatar suspension of entry visa extension 2026: new MOI rules — Qatar Visa Help", url: "https://qatarvisahelp.com/qatar-suspension-of-entry-visa-extension-2026/" },
+      { label: "Qatar overstay fine 2026 — Commoner Law", url: "https://commoner-law.com/qatar/immigration-rights/overstay-penalties" },
       { label: "Qatar visa extension for stranded travellers has ended — Wego Blog (9 Jun 2026)", url: "https://blog.wego.com/qatar-visa-extension-stranded-travelers-2026/" },
     ],
     sections: [
@@ -1960,6 +1965,22 @@ export const COUNTRY_GUIDES: EditorialArticle[] = [
       {
         heading: "How to check your status",
         body: `KPMG notes that travellers can check their residency and compliance status, such as unpaid fines or overstay penalties, through the **Metrash** mobile app **before departure**. A simple routine:\n\n1. Read the **stay period printed on your visa**, not only the entry date.\n2. Check it in Metrash or on the Ministry of Interior portal.\n3. Extend **before** expiry if you need more time.\n4. Pay any fine through official channels and keep the receipt.\n\nPakistani citizens who need help can contact the Embassy of Pakistan in Doha.`,
+      },
+      {
+        heading: "How a visit visa overstay adds up",
+        body: `Several 2026 guides describe the same pattern: the fine starts **the day after expiry**, there is **no grace period** for visit and tourist visas, and the fine is **paid before you can exit**. One guide says the amount is not negotiable. The reported cap is **QAR 12,000**.\n\n| Days over | Fine at QAR 200 a day |\n|---|---|\n| 1 | QAR 200 |\n| 5 | QAR 1,000 |\n| 10 | QAR 2,000 |\n| 30 | QAR 6,000 |\n| 60 | QAR 12,000 (the reported cap) |\n\nThe cap is reached after 60 days if it applies as reported. One law-firm style page says someone who cannot pay may wait for a Ministry of Interior amnesty period. Do not plan around that, because amnesties are announced by the authority for specific periods and none is confirmed open now.`,
+      },
+      {
+        heading: "Extending a tourist visa before expiry",
+        body: `QVC Visa Check says you must apply before your current visa status expires, pay the fee and meet the conditions for your visa type, and that after expiry the extension option closes and overstay fines take over. Several guides report that most tourist visas can be extended **once for another 30 days**, bringing the total stay to about 60 days.\n\nThe extension fee is quoted as **QAR 200 per month** by QVC Visa Check and other secondary sites, and one site describes up to two additional months. These are not official figures, and QVC itself tells readers to verify the rate on Metrash or the MOI portal. Use the official service to see the real amount.\n\nA practical path, based on the guides:\n\n1. Open the Metrash app or the Ministry of Interior portal.\n2. Register as a visitor with the visa number if asked.\n3. Apply for the extension **before** the visa expires.\n4. Pay the fee and keep the new validity date.`,
+      },
+      {
+        heading: "Residents: 14 days or 90 days?",
+        body: `The 14-day period after a residence permit is cancelled or expires is reported by Gulf News, Deloitte, Fragomen and KPMG. Some other sites still describe a **90-day grace period** for expired residence permits (QID) before the QAR 10 daily rate applies. Those pages conflict with the 14-day rule and may reflect older rules or confusion between **renewal** and **cancellation**.\n\nWhat to do: assume **14 days** after a cancellation, because it is the shorter and safer assumption, and check your own file on Metrash. The QAR 10 a day fine after the period is reported with no published cap.`,
+      },
+      {
+        heading: "Common mistakes",
+        body: `- Treating the QAR 10 resident fine as if it applied to visitors. Visitors pay QAR 200.\n- Assuming a grace period for a visit visa.\n- Counting the 14 days from the last working day instead of the cancellation date.\n- Waiting for another automatic extension. The free extension ended on 7 June 2026.\n- Forgetting a pre-March 2026 fine, which stands and must be settled separately.`,
       },
       {
         heading: "What is not confirmed",
