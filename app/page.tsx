@@ -21,6 +21,7 @@ import AdSlot from "@/components/ads/AdSlot";
 import { VISA_TYPES } from "@/data/visa-types";
 import { COUNTRIES_EXTENDED } from "@/data/countries-extended";
 import { faqSchema } from "@/lib/jsonld";
+import { EDITORIAL_ARTICLES } from "@/data/editorial-articles";
 
 export const metadata: Metadata = {
   title: { absolute: "VisaProcessInfo — Visa Guides for 127 Countries" },
@@ -358,6 +359,37 @@ export default function HomePage() {
               Explore Countries
               <ChevronRight className="w-4 h-4" />
             </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* ─── LATEST GUIDES ──────────────────────────────────────────────────── */}
+      <section className="py-14 bg-white border-t border-gray-100">
+        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h2 className="text-2xl sm:text-3xl font-extrabold text-primary-800 mb-2">
+            Latest Visa Guides
+          </h2>
+          <p className="text-gray-500 text-sm mb-6 max-w-2xl">
+            Recently researched guides on overstay fines, visa status checks, e-visas and residence rules, with each source linked and unconfirmed details labelled.
+          </p>
+          <div className="grid sm:grid-cols-2 gap-3">
+            {[...EDITORIAL_ARTICLES]
+              .sort((a, b) => (b.lastVerified ?? b.publishedAt ?? "").localeCompare(a.lastVerified ?? a.publishedAt ?? "") || (b.publishedAt ?? "").localeCompare(a.publishedAt ?? ""))
+              .slice(0, 12)
+              .map((g) => (
+                <Link
+                  key={g.slug}
+                  href={`/guides/${g.slug}`}
+                  className="block rounded-xl border border-gray-200 p-4 hover:border-primary-300 hover:shadow-sm transition-all"
+                >
+                  <p className="font-semibold text-primary-800 text-sm leading-snug">{g.title}</p>
+                  <p className="text-xs text-gray-500 mt-1 line-clamp-2">{g.metaDescription}</p>
+                </Link>
+              ))}
+          </div>
+          <div className="mt-5 flex flex-wrap gap-4 text-sm font-semibold">
+            <Link href="/gulf-visas" className="text-primary-700 hover:underline">Gulf visa updates</Link>
+            <Link href="/guides" className="text-primary-700 hover:underline">All guides</Link>
           </div>
         </div>
       </section>
