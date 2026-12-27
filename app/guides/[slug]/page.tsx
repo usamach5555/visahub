@@ -84,7 +84,7 @@ export default async function EditorialGuidePage({ params }: Props) {
     }))
     .filter((x) => x.score > 0)
     .sort((x, y) => y.score - x.score || y.a.publishedAt.localeCompare(x.a.publishedAt))
-    .slice(0, 3)
+    .slice(0, 5)
     .map((x) => x.a);
   const faqs = GUIDE_FAQS[slug] ?? [];
 
@@ -316,6 +316,15 @@ export default async function EditorialGuidePage({ params }: Props) {
                   ))}
                 </div>
               </section>
+            )}
+
+            {/* Hub link */}
+            {/(uae|dubai|saudi|iqama|umrah|qatar|kuwait|oman|bahrain|gulf)/i.test(article.slug) && (
+              <p className="mt-8 text-sm">
+                <Link href="/gulf-visas" className="font-semibold text-primary-700 hover:underline">
+                  See all Gulf visa updates for UAE, Saudi Arabia, Qatar, Kuwait and Oman
+                </Link>
+              </p>
             )}
 
             {/* Related guides */}
