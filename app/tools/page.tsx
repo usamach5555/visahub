@@ -51,6 +51,13 @@ const tools = [
     color: "from-red-700 to-red-500",
     icon: "⚠",
   },
+  {
+    title: "Gulf Overstay Fine Calculator",
+    description: "Estimate an overstay fine for UAE, Qatar, Kuwait and Oman from reported daily rates and caps, with the sources behind each rate.",
+    href: "/tools/gulf-overstay-fine-calculator",
+    color: "from-teal-700 to-teal-500",
+    icon: "AED",
+  },
 ];
 
 export default function ToolsPage() {
@@ -60,7 +67,7 @@ export default function ToolsPage() {
       <div className="bg-gradient-to-br from-primary-900 to-primary-700 text-white pt-24 pb-14">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <div className="inline-flex items-center gap-2 bg-white/15 border border-white/25 rounded-full px-4 py-1.5 text-sm font-semibold mb-5">
-            <span>6 Free Tools</span>
+            <span>7 Free Tools</span>
           </div>
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white mb-4 leading-tight">
             Free Visa Application Tools
