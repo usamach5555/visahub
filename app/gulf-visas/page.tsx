@@ -68,6 +68,7 @@ const GROUPS: { title: string; blurb: string; slugs: string[] }[] = [
       "saudi-family-entry-visa-skilled-workers-pakistani-expats",
       "oman-work-visa-pakistanis-fees-process-2026",
       "saudi-visa-overstay-penalty-fine-jail-final-exit-2026",
+      "saudi-free-visa-azad-visa-illegal-pakistani-workers-2026",
       "saudi-iqama-late-renewal-fine-absher-2026",
       "saudi-exit-re-entry-visa-fee-extension-status-2026",
       "oman-visa-overstay-fine-omr-10-per-day-2026",
