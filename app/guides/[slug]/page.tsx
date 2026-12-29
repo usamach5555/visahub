@@ -327,6 +327,14 @@ export default async function EditorialGuidePage({ params }: Props) {
               </p>
             )}
 
+            {article.slug.includes("overstay") && (
+              <p className="mt-3 text-sm">
+                <Link href="/tools/gulf-overstay-fine-calculator" className="font-semibold text-primary-700 hover:underline">
+                  Estimate your overstay fine with the Gulf overstay fine calculator
+                </Link>
+              </p>
+            )}
+
             {/* Related guides */}
             {relatedArticles.length > 0 && (
               <div className="mt-10">
