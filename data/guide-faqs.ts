@@ -518,4 +518,21 @@ export const GUIDE_FAQS: Record<string, GuideFaq[]> = {
         "Yes. The Saudi Ministry of Foreign Affairs says the visa must have been used at least once and carry an entry stamp from the issuing country, and Sky Raah says digital stamps are not accepted.",
     },
   ],
+  "saudi-free-visa-azad-visa-illegal-pakistani-workers-2026": [
+    {
+      question: "Is a free visa legal in Saudi Arabia?",
+      answer:
+        "No. Pakistan's Foreign Ministry told the National Assembly in December 2026 that free visas have no legal status in Saudi Arabia, according to Pakistan Connect, Times of Islamabad and Daily Pakistan. Workers on them risk arrest and deportation.",
+    },
+    {
+      question: "Who pays for the iqama in Saudi Arabia?",
+      answer:
+        "Reports of the ministry's reply say the employer pays iqama issuance and renewal, work permit fees, late-renewal fines, exit and re-entry visas and the return ticket. The ministry also said basic iqama and work permit fees have not been raised.",
+    },
+    {
+      question: "What penalty can employers face for hiring illegal workers?",
+      answer:
+        "Times of Islamabad and Pakistan Connect report a fine of up to SAR 100,000, six months in prison and a recruitment ban of up to five years. The reports do not cite the Saudi legal article, so confirm with Saudi authorities.",
+    },
+  ],
 };

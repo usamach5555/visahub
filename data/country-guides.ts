@@ -2644,4 +2644,60 @@ export const COUNTRY_GUIDES: EditorialArticle[] = [
       },
     ],
   },
+  {
+    slug: "saudi-free-visa-azad-visa-illegal-pakistani-workers-2026",
+    title: "Saudi Free Visa (Azad Visa): Illegal, Foreign Office Warns",
+    metaDescription:
+      "Pakistan's Foreign Ministry says free visas have no legal status in Saudi Arabia. What was reported, employer penalties, who pays iqama fees, and warning signs.",
+    category: "country-guide",
+    publishedAt: "2026-12-29",
+    lastVerified: "2026-12-29",
+    readingTimeMinutes: 6,
+    tags: ["saudi free visa pakistan", "azad visa saudi arabia", "free visa illegal saudi", "saudi iqama employer pays", "pakistani workers saudi arabia warning"],
+    sources: [
+      { label: "Saudi Arabia has no legal status for free visas, warns Foreign Office — Pakistan Connect (18 Dec 2026)", url: "https://thepakistanconnect.com/saudi-arabia-fr-ee-visas/" },
+      { label: "Foreign Ministry warns Pakistanis in Saudi Arabia over free visas — Times of Islamabad (18 Dec 2026)", url: "https://timesofislamabad.com/18-12-2026/foreign-ministry-warns-pakistanis-in-saudi-arabia-over-free-visas/" },
+      { label: "Pakistanis on open visas in Saudi Arabia at risk of arrest — Daily Pakistan", url: "https://en.dailypakistan.com.pk/?p=354704" },
+      { label: "Saudi Arabia free visas illegal for Pakistani workers — Bloom Pakistan", url: "https://bloompakistan.com/saudi-arabia-free-visas-illegal-pakistani-workers/" },
+      { label: "Update for Pakistanis on Azad Visa of Gulf countries — Pakistan Observer", url: "https://pakobserver.net/?p=726746" },
+    ],
+    sections: [
+      {
+        heading: "The short answer",
+        body: `Pakistan's Foreign Ministry told the National Assembly in mid-December 2026 that so-called **free visas (azad visas) have no legal status in Saudi Arabia**. Pakistan Connect, Times of Islamabad, Daily Pakistan and Bloom Pakistan all report the same core message: Pakistanis working on them **risk arrest, detention and deportation**, and the employers who hire such workers face penalties.\n\nThis is a warning about working outside the sponsor named on your visa or iqama. It is **not** a new law, and the reports do not describe any new Saudi rule. It restates how Saudi labour and residency rules already work.`,
+      },
+      {
+        heading: "What was said, and by whom",
+        body: `Pakistan Connect dated its report **18 December 2026** and says the ministry gave a **written reply during National Assembly question hour**, chaired by Speaker Ayaz Sadiq. Bloom Pakistan adds that the reply was submitted by Deputy Prime Minister and Foreign Minister Ishaq Dar in answer to a question from MNA Muhammad Bashir Khan. Other outlets attribute it simply to the Ministry of Foreign Affairs. We have not seen the Assembly record itself, so treat the wording as **reported by news sites**.\n\nAccording to these reports, the ministry said:\n\n- Many Pakistanis buy free visas from **unauthorised agents** and then make **informal payments to sponsors** to get an iqama.\n- Those workers often work for someone other than their registered sponsor, which breaks Saudi labour rules.\n- Saudi Arabia has **not raised the basic iqama or work permit fees**.\n- Pakistanis with legal employment contracts face a **lower risk** from the labour reforms.`,
+      },
+      {
+        heading: "Penalties reported for employers",
+        body: `Times of Islamabad and Pakistan Connect report that employers who hire illegal workers can face a fine of **up to SAR 100,000**, **six months in prison** and a **ban of up to five years** on recruiting foreign workers. Daily Pakistan reports the SAR 100,000 fine. The reports do not give the Saudi legal article, so confirm the exact penalties with the Saudi authorities.\n\nFor the worker, the reports describe arrest and deportation as the risk. They do not give a fixed fine or ban period, so we are not stating one.`,
+      },
+      {
+        heading: "Who pays for what, according to the ministry",
+        body: `Pakistan Connect and Bloom Pakistan report that under Saudi labour rules the **employer** is responsible for:\n\n| Cost | Who pays (as reported) |\n|---|---|\n| Recruitment and employment expenses | Employer |\n| Iqama issuance and renewal | Employer |\n| Work permit fees | Employer |\n| Late-renewal fines | Employer |\n| Exit and re-entry visas | Employer |\n| Return ticket when employment ends | Employer |\n\nIf a sponsor asks you to pay these yourself every year, that is the arrangement the ministry describes as an informal payment outside legal employment. For related costs see our guides on the iqama late renewal fine and the exit re-entry visa fee.`,
+      },
+      {
+        heading: "The small-business levy point",
+        body: `Pakistan Connect reports that Saudi businesses with **nine or fewer workers** currently have temporary relief from the financial levy on foreign workers, and that the relief is **expected to end in early 2027**. We found this only in that report, so we cannot call it confirmed. If it applies, those businesses would start paying the levy, which could change how many foreign workers they hire. The ministry also said less-skilled Pakistani workers could see fewer opportunities.`,
+      },
+      {
+        heading: "Pakistan's emigration bureau says the same",
+        body: `A separate advisory reported by Pakistan Observer says the **Bureau of Emigration and Overseas Employment** told the public that **no foreign country offers a legal category called azad visa**, that work visas are tied to a specific company or sponsor, and that workers must serve only the employer named in their contract. The report is undated in the text we saw, so check the bureau's own notice for the current wording.`,
+      },
+      {
+        heading: "Warning signs before you pay anyone",
+        body: `These are our cautions based on what the ministry and bureau describe, not an official checklist:\n\n1. An agent sells a visa and says you can **work for anyone** or choose your own employer.\n2. You are asked to pay a sponsor **cash outside a contract**, or to pay yearly for iqama renewal.\n3. There is **no written employment contract** naming a real company and your job.\n4. The agent is **not registered** and will not give a receipt.\n5. You are told the visa is legal because other people use it.\n\nIf any of these apply, stop and check the job through official channels before travelling.`,
+      },
+      {
+        heading: "If you are already in Saudi Arabia on this arrangement",
+        body: `The sources we reviewed do not give a step-by-step process for people already on an azad arrangement, and we will not invent one. What the reports do say is that working for a non-sponsor is a violation and carries arrest and deportation risk. If you are affected, speak to the **Pakistan Embassy in Riyadh or the Consulate in Jeddah** and to a licensed Saudi labour adviser. Our Saudi overstay and iqama guides explain related fines and status checks.`,
+      },
+      {
+        heading: "What is not confirmed",
+        body: `- The **Assembly record** itself, and whether the reply came from the ministry or the minister personally (reports differ on wording).\n- The **legal basis** for the employer penalties.\n- The **end date** of the small-business levy relief.\n- Any change to the iqama or work permit fees, which the ministry says has not happened.\n\nWe will update this guide when an official Saudi or Pakistani notice is published.`,
+      },
+    ],
+  },
 ];
