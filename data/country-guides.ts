@@ -1585,14 +1585,17 @@ export const COUNTRY_GUIDES: EditorialArticle[] = [
       "Saudi Arabia's Package Visa bundles flights, hotel and an e-tourist visa in one booking. What the Saudi Tourism Authority announced in July 2026, what is reported, and what is still unclear.",
     category: "country-guide",
     publishedAt: "2026-12-21",
-    lastVerified: "2026-12-21",
-    readingTimeMinutes: 5,
+    lastVerified: "2026-12-28",
+    readingTimeMinutes: 8,
     tags: ["saudi package visa", "saudi tourist visa pakistan", "saudi etourist visa", "visit saudi arabia", "package visa pilot"],
     sources: [
       { label: "Saudi Arabia launches 'Package Visa' to simplify travel for Pakistanis, other visitors — Arab News Pakistan (7 Jul 2026)", url: "https://www.arabnews.pk/node/2649936" },
       { label: "All You Need to Know About Saudi Arabia's New Package Visa for Pakistanis — ProPakistani (13 Jul 2026)", url: "https://propakistani.pk/2026/07/13/all-you-need-to-know-about-saudi-arabias-new-package-visa-for-pakistanis/amp/" },
       { label: "KSA launches 'Package Visa' — Daily Times (8 Jul 2026)", url: "https://dailytimes.com.pk/1519166/ksa-launches-package-visa-to-simplify-travel-for-pakistanis-other-visitors/" },
       { label: "Saudi Arabia's official tourist visa portal", url: "https://visa.visitsaudi.com/" },
+      { label: "Saudi Tourist eVisa for Pakistanis with a US, UK or Schengen Visa — Sky Raah (19 Nov 2026)", url: "https://www.skyraah.com/blog/saudi-evisa-for-pakistani-with-us-visa" },
+      { label: "Saudi Arabia tourist visa for Pakistanis — Visa Planner", url: "https://www.visa-planner.com/guides/pk/sa/visit" },
+      { label: "Visa policy of Saudi Arabia — Wikipedia", url: "https://en.wikipedia.org/wiki/Visa_policy_of_Saudi_Arabia" },
     ],
     sections: [
       {
@@ -1608,6 +1611,22 @@ export const COUNTRY_GUIDES: EditorialArticle[] = [
         body: `- Which **Pakistani passport holders** qualify automatically.\n- Which **providers and platforms** are approved.\n- **Validity, length of stay** and whether it is single or multiple entry.\n- **Which countries** are in the first phase, and when it expands.\n\nPakistani travel to Saudi Arabia is large, with industry estimates cited by Arab News of about **2.87 million trips in 2025**, which is also why scammers target the topic.`,
       },
       {
+        heading: "Details reported since launch",
+        body: `Sky Raah (19 November 2026, rules as of October 2026) and Visa Planner add details that the July reports did not have:\n\n- Pakistan is **one of seven countries** listed on Visit Saudi's package visa page.\n- The visa fee and insurance are reported at **SAR 402.21 including insurance**, which matches ProPakistani's figure.\n- The package must include **flights and a hotel rated four stars or higher**, bought from an approved provider. Visa Planner reports a **SAR 4,000 minimum package**, consistent with ProPakistani's SAR 4,000 for the first two days.\n- The visa is **single entry and valid for three months**.\n- Sky Raah says packages cover destinations **excluding Makkah and Madinah**, so it is not suitable for Umrah.\n\nWikipedia's page on Saudi visa policy also describes the scheme as starting in July 2026 and says eligibility depends on buying a qualifying package from an approved tourism provider.`,
+      },
+      {
+        heading: "Worked example of the reported pricing",
+        body: `Using ProPakistani's reported structure, SAR 4,000 per adult for the first two days and SAR 1,000 for each extra day, plus the SAR 402.21 visa and insurance:\n\n| Trip length | Package (reported) | Visa and insurance | Estimated total per adult |\n|---|---|---|---|\n| 2 days | SAR 4,000 | SAR 402.21 | about SAR 4,402 |\n| 5 days | SAR 7,000 | SAR 402.21 | about SAR 7,402 |\n| 7 days | SAR 9,000 | SAR 402.21 | about SAR 9,402 |\n\nThese are our calculations from the reported figures, not a quote. Whether the SAR 402.21 sits inside or on top of the package price is unclear in the reports, so ask the provider to itemise it in writing.`,
+      },
+      {
+        heading: "Package visa, eVisa or family visit: which is for you?",
+        body: `| Situation | Likely route |\n|---|---|\n| Pakistani passport only, want a tourist trip to cities such as Riyadh, Jeddah or AlUla | Package visa (flights and 4-star hotel bundled) |\n| Hold a **used** US, UK or Schengen visa, or US/UK/EU permanent residence, or GCC residence | Tourist eVisa or visa on arrival. See our Saudi tourist eVisa guide |\n| Relative lives in Saudi Arabia | Family visit visa through the host |\n| Umrah | Umrah route through the Saudi system and licensed agents. See our Umrah visa guide. The package is not for Makkah or Madinah |\n| Work | Employer-sponsored work visa. Not a tourist route |`,
+      },
+      {
+        heading: "Warning signs",
+        body: `- An agent who says "Package Visa" but cannot name the **approved provider** or show the booking on an official channel.\n- A price far **below** SAR 4,000 for the first two days of a package.\n- Requests to pay into a **personal account** or to send passport copies through a messaging app.\n- Promises of Makkah or Madinah hotels under a package visa. Sky Raah says those cities are excluded.\n- No written answer on what is **refundable** if the visa is refused.`,
+      },
+      {
         heading: "Before you pay",
         body: `1. Ask the agent for the **provider's name as shown by Saudi tourism channels**, not a screenshot.\n2. Check the **total price** against the figures above and ask what is refundable if the visa is refused.\n3. If you only want a visit and your passport qualifies, compare with the **regular e-visa** on the official portal, which does not need a package.\n4. Never send passport copies to an unknown number or pay into a personal account.\n5. Remember that **Umrah, Hajj and work** each have their own routes. A tourist package does not cover them.`,
       },
@@ -1617,36 +1636,54 @@ export const COUNTRY_GUIDES: EditorialArticle[] = [
     slug: "saudi-family-entry-visa-skilled-workers-pakistani-expats",
     title: "Saudi Family Visa for Skilled Workers: What Changed",
     metaDescription:
-      "Saudi Arabia lets eligible skilled workers arrange family entry visas while their own visa is processed. Who is covered, what the Ministry of Interior announced, and what is still not published.",
+      "Saudi Arabia lets highly skilled expat workers process family entry visas alongside their work visa. Who is covered, the 6 October 2026 announcement, and what is still not published.",
     category: "country-guide",
     publishedAt: "2026-12-21",
-    lastVerified: "2026-12-21",
-    readingTimeMinutes: 4,
+    lastVerified: "2026-12-28",
+    readingTimeMinutes: 7,
     tags: ["saudi family visa", "saudi family entry visa", "skilled expatriate workers", "saudi dependants", "pakistani workers saudi arabia"],
     sources: [
-      { label: "Saudi Arabia eases family visa rules for workers from Pakistan, other countries — Pakistan Observer (dated 8 Oct 2026)", url: "https://pakobserver.net/?p=780816" },
+      { label: "Saudi Arabia allows highly skilled expats to bring families alongside work visa process — Saudi Gazette", url: "https://saudigazette.com.sa/article/665166/saudi-arabia/saudi-arabia-streamlines-family-visas-for-highly-skilled-foreign-workers" },
+      { label: "Saudi Arabia allows skilled expats to bring families during work visa process — Gulf News", url: "https://gulfnews.com/world/gulf/saudi/saudi-arabia-allows-highly-skilled-expats-to-bring-families-during-work-visa-process-1.500700473" },
+      { label: "Expats in Saudi can now bring families during work visa process — Siasat (6 Oct 2026)", url: "https://www.siasat.com/expats-in-saudi-can-now-bring-families-during-work-visa-process-3553368/" },
+      { label: "Saudi Arabia changes family visa rules for skilled expatriate workers — Nairametrics (7 Oct 2026)", url: "https://nairametrics.com/2026/10/07/saudi-arabia-changes-family-visa-rules-for-skilled-expatriate-workers/" },
+      { label: "Saudi Arabia allows skilled expatriates to bring families with them — The Kathmandu Post (7 Oct 2026)", url: "https://kathmandupost.com/national/2026/10/07/saudi-arabia-allows-skilled-expatriates-to-bring-families-with-them" },
+      { label: "Saudi Arabia eases family visa rules for workers from Pakistan, other countries — Pakistan Observer (8 Oct 2026)", url: "https://pakobserver.net/?p=780816" },
+      { label: "Bring your family to Saudi Arabia with your work visa — Pakera", url: "https://pakera.pk/saudi-family-visa-skilled-workers-pakistan/" },
       { label: "Saudi Ministry of Interior (Absher)", url: "https://www.absher.sa/" },
     ],
     sections: [
       {
         heading: "Quick answer",
-        body: `Saudi Arabia's Ministry of Interior has announced a measure that lets **eligible skilled expatriate workers** arrange **entry visas for certain family members at the same time** as their own employment visa, instead of waiting until the worker has arrived.\n\nThe only source we found is a **Pakistan Observer report dated 8 October 2026**. It names Pakistan in the headline but does not list countries, and it **does not define "skilled"**. We could not open the Ministry of Interior's own notice, so check Absher or your employer's Qiwa account before you plan anything.`,
+        body: `Saudi Arabia's Ministry of Interior announced a change that lets **highly skilled expatriate heads of household** process **entry visas for eligible family members at the same time as their own work visa**, instead of waiting until the work visa is finished.\n\nSiasat, Gulf News and Saudi Gazette report the announcement as made on **Tuesday, 6 October 2026**. Nairametrics says Wednesday, and Pakistan Observer's report is dated 8 October, so outlets differ by a day or two. All of them describe the same measure, coordinated with the Ministries of Foreign Affairs and Human Resources and Social Development, and Saudi Gazette frames it as part of improving quality of life for residents.`,
       },
       {
-        heading: "Who is reported to be covered",
-        body: `Qualifying dependants are listed as:\n\n- the worker's **spouse**\n- **sons younger than 25**\n- **unmarried daughters**\n\nThe report does not say whether parents or other relatives are included, and it does not say whether the age limit is exactly 25.`,
+        heading: "Who can be added",
+        body: `Every outlet we read lists the same three groups:\n\n| Family member | Covered? |\n|---|---|\n| Spouse | Yes |\n| Sons **under 25** | Yes |\n| **Unmarried** daughters | Yes. One summary notes the announcement gives no age limit for daughters |\n| Sons aged 25 or over | Not named |\n| Married daughters | Not named |\n| Parents | Not named |\n\nThe Saudi Arabia OFW site and 4StoGo both note that parents, married daughters and sons aged 25 or older were **not included** in the announced arrangement. That is their reading of what the ministry listed, not a separate ministry statement, so check Absher before you assume anyone else can be added.`,
       },
       {
-        heading: "How it is said to work",
-        body: `- Family entry visas are **processed alongside the worker's own employment visa**, so the family does not wait for that to finish first.\n- After dependants enter the Kingdom, their **residency formalities** are completed under Saudi Arabia's existing laws and administrative rules.\n- The Ministry of Interior announced it, **developed with the Ministries of Foreign Affairs and Human Resources and Social Development**.`,
+        heading: "What changed from the old process",
+        body: `Nairametrics describes the earlier process: skilled workers generally had to **finish their own work visa procedures first** and only then obtain entry visas for qualifying family members. Under the new arrangement, the family entry visas are processed **concurrently**. After the dependants enter the Kingdom, residence procedures are completed under the existing laws and rules (Saudi Gazette and TrueScho both describe it this way).\n\nThis is why the headline matters for people who were separated from their families for months. It does **not** remove the other requirements of a Saudi family visa. It changes the **timing**.`,
+      },
+      {
+        heading: "Is it only for skilled workers? What counts as skilled?",
+        body: `Yes, the announcement is about **skilled** (several outlets say **highly skilled**) expatriates. Gulf News, Saudi Gazette and Siasat use "highly skilled", while Nairametrics and The Kathmandu Post say "skilled". 4StoGo adds that workers outside the skilled category are **not described as covered**.\n\nNone of the reports we found **defines the category**. Whether your profession qualifies depends on your job title in the system, which the employer sees on Qiwa and Absher. The Kathmandu Post notes the measure could help skilled Nepali workers, and Pakistan Observer and Pakera frame it for Pakistanis, but the ministry's statement as reported does **not list nationalities**. Treat any claim that "all Pakistanis qualify" as unverified.`,
       },
       {
         heading: "What has not been published",
-        body: `- What counts as a **skilled** worker, and whether every nationality is eligible.\n- The **application steps**, platform, **fees** and processing time.\n- Whether the visa is for **visit or residence** until formalities are done.\n\nUntil these are published, ask your employer's government-relations officer what applies to your job title and contract.`,
+        body: `- A **definition of skilled**, and which job categories or professions qualify.\n- The **application steps** and the platform used (Absher, the Saudi visa platform, or Qiwa through the employer).\n- **Fees**, insurance and processing time for the family entry visas.\n- Whether the entry visa is a **visit visa** before residence is issued, and how long it lasts.\n- Whether **every nationality** is covered.\n\nPakera says the visa platform route applies, but we could not confirm the exact service name from an official page. Ask your employer's government-relations officer, and look for a Ministry of Interior or Absher notice rather than relying on agents.`,
+      },
+      {
+        heading: "How this compares with other Saudi family routes",
+        body: `| Route | Best for | Notes |\n|---|---|---|\n| **This new measure** | Highly skilled workers whose own visa is still being processed | Spouse, sons under 25, unmarried daughters; details of steps and fees not published |\n| **Family visit visa** (host applies on the Saudi visa platform) | Relatives visiting a resident | See our Saudi tourist eVisa guide for the fee figures sources give |\n| **Dependent iqama** | Families of residents already working in the Kingdom | Sponsor pays the dependent levy, reported at SAR 400 a month per dependant by secondary sites |\n| **Tourist eVisa / package visa** | Pakistanis with a US, UK or Schengen visa, or buying a package | Not a family residence route |`,
       },
       {
         heading: "Checklist before you bring family",
-        body: `1. Get **written confirmation** from your employer that you qualify.\n2. Prepare **attested marriage and birth certificates**, as for any family visa.\n3. Confirm **housing and cost of living** before travel, since fees and insurance rules can apply.\n4. Do not pay anyone who promises a "special family visa" outside the official platforms.`,
+        body: `1. Get **written confirmation** from your employer that your job category qualifies as skilled under the new measure.\n2. Prepare **attested marriage and birth certificates**, as for any family visa, and passports valid for at least six months.\n3. Check that your family list only includes the **spouse, sons under 25 and unmarried daughters**.\n4. Confirm housing, insurance and the cost of living before travel, since fees and insurance rules may apply.\n5. Do not pay anyone who promises a "special skilled family visa" outside the official platforms.`,
+      },
+      {
+        heading: "What we could not confirm",
+        body: `We did not open the Ministry of Interior's own notice, so every detail above comes from news outlets quoting the ministry. If anything on Absher or the Saudi visa platform differs from what we wrote, trust the official page and tell us. This is a summary of published reports, not legal or immigration advice.`,
       },
     ],
   },
@@ -2383,8 +2420,8 @@ export const COUNTRY_GUIDES: EditorialArticle[] = [
     metaDescription: "Malaysia visa for Pakistani citizens: eVisa required, no eNTRI, RM 125 fee, 30-day stay, documents, and the validity detail where sources conflict.",
     category: "country-guide",
     publishedAt: "2026-12-26",
-    lastVerified: "2026-12-26",
-    readingTimeMinutes: 5,
+    lastVerified: "2026-12-28",
+    readingTimeMinutes: 8,
     tags: ["Malaysia visa", "Pakistan", "eVisa", "visit visa"],
     sources: [
       { label: "Visa-requirements.io: Malaysia e-Visa for Pakistani citizens (as of 8 Sep 2026)", url: "https://www.visa-requirements.io/visa-requirements/malaysia/from/pakistani-passport-holders/" },
@@ -2392,6 +2429,11 @@ export const COUNTRY_GUIDES: EditorialArticle[] = [
       { label: "Daily Pakistan: Malaysia visit visa process and fee, April 2025", url: "https://en.dailypakistan.com.pk/19-Apr-2025/malaysia-visit-visa-process-and-fee-update-for-april-2025" },
       { label: "ARY News: Malaysia visit visa requirements for Pakistanis", url: "https://arynews.tv/malaysia-visit-visa-requirements-pakistani-citizens-april-2025" },
       { label: "OraVisa: Malaysia visa for Pakistani passport holders in Dubai", url: "https://oravisa.com/blog/malaysia-visa-pakistani-passport-dubai/" },
+      { label: "Malaysia eVisa for Pakistanis: requirements and validity — 3Musafir (verified 12 Oct 2026)", url: "https://3musafir.com/easyvisa/malaysia" },
+      { label: "MyVISA portal upload and photo tutorial for Malaysia (2026) — AMG Visa", url: "https://amgvisa.com/blog/malaysia-visa-from-pakistan-requirements-documents-guide" },
+      { label: "Malaysia tourist visa from Pakistan — MyTravel.pk", url: "https://mytravel.pk/visas/malaysia" },
+      { label: "Malaysia visa from Pakistan 2026 — DTravel", url: "https://dtravel.pk/visas/malaysia" },
+      { label: "Malaysia eVisa for Pakistanis: 2026 application guide — Kimi.pk", url: "https://kimi.pk/blogs/malaysia-evisa-pakistanis-2026-guide" },
     ],
     sections: [
       {
@@ -2409,6 +2451,30 @@ export const COUNTRY_GUIDES: EditorialArticle[] = [
       {
         heading: "Documents commonly asked for",
         body: `Pakistani news reports list:\n\n- A digital copy of the passport biographical page.\n- A recent passport-size photograph.\n- Return ticket and accommodation proof.\n- Proof of funds. Visa Fee Calculator suggests recent salary slips for employed applicants and NTN or business registration for self-employed applicants.\n\nUpload clear, readable files. Daily Pakistan notes that unreadable documents are a common reason for problems.`,
+      },
+      {
+        heading: "Validity: 3 months or 6 months?",
+        body: `We found the conflict has two camps, and it matters for when you can fly:\n\n| Says | Sources |\n|---|---|\n| **3 months** from issue | Visa-requirements.io (citing the Immigration Department list of 8 Sep 2026), AMG Visa, Kimi.pk |\n| **6 months** from issue | 3Musafir, which says Malaysia's eVISA portal states the journey must be made within six months of issue; MyTravel.pk; older Pakistani news |\n\nWe cannot settle this from here. The practical rule is simple: read the validity printed on **your approved eVisa** and book flights inside the shorter period unless the visa clearly shows longer. Do not buy tickets that depend on the longer period.`,
+      },
+      {
+        heading: "Malaysia Digital Arrival Card (MDAC)",
+        body: `AMG Visa and 3Musafir both mention the **Malaysia Digital Arrival Card (MDAC)**, a separate online arrival form. AMG Visa says all Pakistani travellers must complete it within **three days before landing**. The eVisa and the MDAC are two different things, so having one does not replace the other. Check the Malaysian Immigration Department's official MDAC page before you fly. Never pay a third party to fill it in.`,
+      },
+      {
+        heading: "Passport and photo conditions",
+        body: `Most sources say the passport should be valid for **at least six months**. MyTravel.pk says seven months from departure, so if your passport is close to six months, renew it first rather than risk a rejection. Several sites say the portal wants JPEG files, a white-background photo and a clear passport bio-data page, and MyTravel.pk also lists CNIC copies and, for minors, the birth certificate. Requirements can change, so match the portal's own upload instructions.`,
+      },
+      {
+        heading: "Bank statement: what agents ask for",
+        body: `There is **no single official figure** we could confirm. Third-party Pakistani sites suggest:\n\n- DTravel: a six-month statement with about PKR 300,000 closing balance.\n- MyTravel.pk: six months with a minimum balance of PKR 500,000.\n- AMG Visa: six months, recommending roughly PKR 400,000 to 500,000 for an individual and PKR 800,000 or more for a family.\n\nThese are agency guidelines, not Malaysian government rules. A stronger application usually shows steady income, a real return ticket and a genuine accommodation booking. Do not fake or inflate statements. False documents can lead to refusal and a record against your passport.`,
+      },
+      {
+        heading: "Agent prices in rupees and processing time",
+        body: `The government amount is RM 20 plus RM 105 (see above). Pakistani agencies quote a final price in rupees that includes their service charge: MyTravel.pk lists PKR 12,000 for a single-entry eVisa and DTravel lists PKR 18,000, while also saying the government fee is roughly PKR 8,000 to 12,000. Processing is quoted as 3 to 5 working days (MyTravel.pk, OraVisa, AMG Visa), 2 to 7 (Kimi.pk) and 10 to 15 (DTravel). Plan for the longer end, especially around holidays.`,
+      },
+      {
+        heading: "Step-by-step",
+        body: `1. Check that your passport has at least six months left, and scan the bio-data page.\n2. Prepare a plain-background photo and your supporting documents as clear files.\n3. Start from the **official Malaysian Immigration Department** link, not an ad or messaging app link.\n4. Fill the form exactly as in your passport and upload the files.\n5. Pay the portal total and keep the receipt.\n6. Wait for the email decision, then print the approved eVisa.\n7. Complete the MDAC within the window before arrival and carry the ticket and hotel booking.`,
       },
       {
         heading: "If you live in the UAE",
