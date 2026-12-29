@@ -64,6 +64,7 @@ export function getAllSitemapEntries(): SitemapEntry[] {
     { url: `${BASE}/tools/document-checklist`,       lastModified: CONTENT_LAST_VERIFIED, changeFrequency: "monthly", priority: 0.85 },
     { url: `${BASE}/tools/country-comparison`,       lastModified: CONTENT_LAST_VERIFIED, changeFrequency: "monthly", priority: 0.85 },
     { url: `${BASE}/tools/rejection-risk`,           lastModified: CONTENT_LAST_VERIFIED, changeFrequency: "monthly", priority: 0.85 },
+    { url: `${BASE}/tools/gulf-overstay-fine-calculator`, lastModified: "2026-12-29", changeFrequency: "monthly", priority: 0.85 },
     { url: `${BASE}/visa/study`,                     lastModified: CONTENT_LAST_VERIFIED, changeFrequency: "monthly", priority: 0.75 },
     { url: `${BASE}/visa/work`,                      lastModified: CONTENT_LAST_VERIFIED, changeFrequency: "monthly", priority: 0.75 },
     { url: `${BASE}/visa/tourist`,                   lastModified: CONTENT_LAST_VERIFIED, changeFrequency: "monthly", priority: 0.75 },
