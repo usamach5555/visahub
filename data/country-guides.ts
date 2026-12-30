@@ -1096,7 +1096,7 @@ export const COUNTRY_GUIDES: EditorialArticle[] = [
       "Qatar's Ministry of Interior lists a free 30-day visa on arrival for Pakistani, Indian and Thai passport holders. The listed conditions, the Discover Qatar hotel rule, and what is still unconfirmed after the December entry-refusal reports.",
     category: "country-guide",
     publishedAt: "2026-12-21",
-    lastVerified: "2026-12-21",
+    lastVerified: "2026-12-30",
     readingTimeMinutes: 5,
     tags: ["qatar visa", "qatar visa on arrival", "pakistan qatar visa", "discover qatar", "hayya"],
     sources: [
@@ -1104,6 +1104,9 @@ export const COUNTRY_GUIDES: EditorialArticle[] = [
       { label: "How to Get Qatar Free 30-Day Tourist Visa as a Pakistani — ProPakistani, 3 Nov 2026", url: "https://propakistani.pk/2026/11/03/how-to-get-qatar-free-30-day-tourist-visa-as-a-pakistani/" },
       { label: "Qatar's Free Visa Entry turns into Nightmare for Pakistanis at Doha Airport — Daily Pakistan, 5 Dec 2026", url: "https://en.dailypakistan.com.pk/05-Dec-2026/qatars-free-visa-entry-turns-into-nightmare-for-pakistanis-at-doha-airport" },
       { label: "Qatar suspends visa-on-arrival for Pakistani nationals — Wego, 6 Apr 2026", url: "https://blog.wego.com/qatar-suspends-visa-on-arrival-for-pakistani-nationals-amid-middle-east-crisis/" },
+      { label: "Qatar announces suspension of visa-on-arrival facility for nationals of Pakistan — EY Tax News, 1 Apr 2026", url: "https://taxnews.ey.com/news/2026-0776-qatar-announces-suspension-of-visa-on-arrival-facility-for-nationals-of-pakistan" },
+      { label: "Qatar suspends visa-on-arrival for Pakistanis amid prevailing situation — Aaj English, 31 Mar 2026", url: "https://english.aaj.tv/news/amp/330456205" },
+      { label: "Qatar visa complete cost for Pakistanis — Pakistan Connect, 7 Oct 2026", url: "https://thepakistanconnect.com/?p=138045" },
     ],
     sections: [
       {
@@ -1112,7 +1115,7 @@ export const COUNTRY_GUIDES: EditorialArticle[] = [
       },
       {
         heading: "What happened, in order",
-        body: `| When | What was reported |\n|---|---|\n| April 2026 | Qatar temporarily suspended visa on arrival for Pakistanis during the regional crisis; Pakistanis had to get a visa in advance through the Hayya platform (Wego) |\n| 31 Oct – 3 Nov 2026 | Pakistani outlets reported that the MOI listed a free 30-day visa on arrival for Pakistanis, with four conditions (ARY News, ProPakistani) |\n| 5 Dec 2026 | Reports of refused entries at Doha; a Qatar Airways official was reportedly quoted as saying the matter was being handled between governments and had not reached airport immigration (Daily Pakistan) |`,
+        body: `| When | What was reported |\n|---|---|\n| 31 March 2026 | Qatar suspended visa on arrival for Pakistani nationals with immediate effect, following an advisory from the Pakistan Embassy in Doha; travellers had to secure a visa before departure (EY Tax Alert, Aaj English, Business Today). Wego, updated 6 April, says to apply through the Hayya platform |\n| 7 Oct 2026 | Pakistan Connect still warned that sites claiming visa on arrival or visa-free entry contradicted the March suspension |\n| 31 Oct – 3 Nov 2026 | Pakistani outlets reported that the MOI listed a free 30-day visa on arrival for Pakistanis, with four conditions (ARY News, ProPakistani) |\n| 5 Dec 2026 | Reports of refused entries at Doha; a Qatar Airways official was reportedly quoted as saying the matter was being handled between governments and had not reached airport immigration (Daily Pakistan) |`,
       },
       {
         heading: "Conditions reported for the free visa",
