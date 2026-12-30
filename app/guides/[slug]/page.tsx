@@ -86,6 +86,16 @@ export default async function EditorialGuidePage({ params }: Props) {
     .sort((x, y) => y.score - x.score || y.a.publishedAt.localeCompare(x.a.publishedAt))
     .slice(0, 5)
     .map((x) => x.a);
+  // "More guides": a deterministic ring through all guides so every guide
+  // receives several internal links (no orphan or near-orphan guides).
+  const ring = [...EDITORIAL_ARTICLES].sort((x, y) => x.slug.localeCompare(y.slug));
+  const ringIdx = ring.findIndex((g) => g.slug === slug);
+  const relatedSlugs = new Set(relatedArticles.map((r) => r.slug));
+  const moreGuides: typeof ring = [];
+  for (let step = 1; step < ring.length && moreGuides.length < 4; step++) {
+    const g = ring[(ringIdx + step) % ring.length];
+    if (g.slug !== slug && !relatedSlugs.has(g.slug)) moreGuides.push(g);
+  }
   const faqs = GUIDE_FAQS[slug] ?? [];
 
   const articleLd = articleSchema({
@@ -354,6 +364,20 @@ export default async function EditorialGuidePage({ params }: Props) {
                     </Link>
                   ))}
                 </div>
+              </div>
+            )}
+            {moreGuides.length > 0 && (
+              <div className="mt-10">
+                <h3 className="font-bold text-primary-800 mb-3 text-lg">More Guides</h3>
+                <ul className="space-y-2 text-sm">
+                  {moreGuides.map((g) => (
+                    <li key={g.slug}>
+                      <Link href={`/guides/${g.slug}`} className="text-primary-700 hover:underline">
+                        {g.title}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
               </div>
             )}
           </article>
