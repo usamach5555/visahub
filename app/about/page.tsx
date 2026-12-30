@@ -4,9 +4,9 @@ import { CheckCircle2 } from "lucide-react";
 import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "About Us",
+  title: "About VisaProcessInfo",
   description:
-    "VisaProcessInfo is a free, independent visa information site launched in 2026, focused on Gulf visa rules. How we research and source guides, what we do not do, and how to report an error.",
+    "Free, independent visa information site focused on Gulf visa rules. How we research and source guides, what we do not do, and how to report errors.",
   alternates: { canonical: `${SITE_URL}/about` },
 };
 
