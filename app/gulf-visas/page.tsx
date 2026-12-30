@@ -55,6 +55,7 @@ const GROUPS: { title: string; blurb: string; slugs: string[] }[] = [
       "uae-freelance-visa-azad-visa-explained-2026",
       "uae-visa-overstay-fine-per-day-grace-period-2026",
       "uae-visa-status-check-icp-gdrfa-overstay-2026",
+      "uae-golden-visa-requirements-categories",
     ],
   },
   {
