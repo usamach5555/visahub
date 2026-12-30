@@ -1333,41 +1333,65 @@ export const COUNTRY_GUIDES: EditorialArticle[] = [
 
   {
     slug: "pak-id-online-passport-visa-services-overseas-pakistanis-2027",
-    title: "Pak ID Online Passport and Visa Services for Pakistanis",
+    title: "Pak ID for Overseas Pakistanis: Passport, NICOP From Jan 2027",
     metaDescription:
-      "Interior Minister Mohsin Naqvi says overseas Pakistanis can get passport, NICOP and visa services through the Pak ID platform from 1 January 2027. What was announced, NADRA's warning about agents, and what is still unclear.",
+      "From 1 Jan 2027 NADRA and passport offices abroad stop routine services and move to Pak ID. What changes, NICOP fees for the Middle East, steps, and what is unclear.",
     category: "country-guide",
     publishedAt: "2026-12-21",
-    lastVerified: "2026-12-21",
-    readingTimeMinutes: 4,
-    tags: ["pak id", "nadra", "nicop", "overseas pakistanis", "pakistan passport online", "uae pakistanis"],
+    lastVerified: "2026-12-30",
+    readingTimeMinutes: 6,
+    tags: ["pak id", "nadra", "nicop", "overseas pakistanis", "pakistan passport online", "nicop fee uae saudi", "nadra uan overseas"],
     sources: [
-      { label: "Pakistanis in UAE to get online passport and visa services from Jan 1, 2027 — Gulf Today, 13 Dec 2026", url: "https://www.gulftoday.ae/news/2026/12/13/pakistanis-in-uae-to-get-online-passport-and-visa-services-from-jan1-2027" },
+      { label: "Pakistanis in UAE to get online passport and visa services from Jan 1, 2027 — Gulf Today (13 Dec 2026)", url: "https://www.gulftoday.ae/news/2026/12/13/pakistanis-in-uae-to-get-online-passport-and-visa-services-from-jan1-2027" },
+      { label: "Overseas Pakistanis to access passport, CNIC and visa services via Pak ID — Business Recorder", url: "https://www.brecorder.com/news/40453364" },
+      { label: "Overseas Nadra, passport desks to shift routine services online from Jan 1 — Dawn", url: "https://dawn.com/news/2050758" },
+      { label: "NADRA launches dedicated UAN helpline for overseas Pakistanis — Dawn", url: "https://www.dawn.com/news/2053004/nadra-launches-dedicated-uan-helpline-to-facilitate-overseas-pakistanis" },
+      { label: "NADRA, passport offices abroad to stop routine services from January 1 — Daily Pakistan (12 Dec 2026)", url: "https://en.dailypakistan.com.pk/12-Dec-2026/nadra-pakistan-passport-offices-abroad-to-stop-routine-services-from-january-1-naqvi" },
+      { label: "Overseas Pakistanis to access passport, NADRA services online through Pak ID — Pakistan Connect", url: "https://thepakistanconnect.com/overseas-pakistanis-pak-id/" },
+      { label: "How Overseas Pakistanis Can Apply for NICOP — ProPakistani (23 Jul 2026)", url: "https://propakistani.pk/2026/07/23/how-overseas-pakistanis-can-apply-for-nicop/" },
+      { label: "NADRA explains how overseas Pakistanis can apply for first NICOP online — TechJuice", url: "https://techjuice.pk/nadra-explains-how-overseas-pakistanis-can-apply-for-first-nicop-online" },
+      { label: "NADRA Smart NICOP fee for UAE, Saudi Arabia (Feb 2024) — Pakistan Observer", url: "https://pakobserver.net/nadra-smart-nicop-fee-for-uae-saudi-arabia-feb-2024-update/" },
+      { label: "No entry for overseas Pakistanis on expired Nicop under new rules — Khaleej Times", url: "https://www.khaleejtimes.com/uae/no-entry-for-overseas-pakistanis-on-expired-nicop-under-new-rules" },
     ],
     sections: [
       {
         heading: "Quick answer",
-        body: `Pakistan's Interior Minister **Mohsin Naqvi** announced that **overseas Pakistanis** will be able to get **passport, identity card (NICOP) and visa services** through the **Pak ID online platform** from **1 January 2027**, according to Gulf Today (13 December 2026).\n\nHe said people would **no longer need to visit embassies or stand in queues**, adding: "No waiting, no agent mafia and no recommendations."`,
+        body: `Pakistan's Interior Minister **Mohsin Naqvi** announced on **Saturday 12 December 2026** that from **1 January 2027** NADRA and passport offices abroad will **stop routine public services**, and overseas Pakistanis will use the **Pak ID** platform and mobile app for **passports, identity cards (including NICOP) and visa-related services**. Business Recorder, Dawn, Daily Pakistan and Pakistan Connect report this. Gulf Today dates its story 13 December.\n\nThe offices abroad are to stay open only for **two designated categories and emergency cases**. Naqvi said the aim is to end queues, long appointment waits and what he called the \"agent mafia\".`,
       },
       {
-        heading: "What is clear",
-        body: `- **Services named:** passport, NICOP and visa services.\n- **Platform:** the **Pak ID** online platform. NADRA also promotes its **Pak ID mobile app** for ID cards, family registration certificates (FRCs) and other documents.\n- **Start date:** **1 January 2027**.\n- The app lets users **complete biometric verification, upload documents and track applications**, and officials say it handles **over 10,000 cases daily** (an official claim, not independently verified).`,
+        heading: "What changes on 1 January 2027",
+        body: `| Item | What was reported |\n|---|---|\n| Routine services at NADRA and passport offices abroad | Stop from 1 January 2027 |\n| Where services move | Pak ID platform and mobile app |\n| Services named | Passports, identity cards, visa-related services |\n| Offices that stay open | Two designated categories plus emergency cases |\n| New support line | NADRA UAN **111-092-786**, with the number of service agents reported as **quadrupled** (announced 22 December) |\n\nDawn says Naqvi did not name the two categories, and that **an official** described them as people **seeking modifications** and people **applying for the first time**. We treat that as reported, not official. Dawn also notes the app launched in 2021 and that some citizens had waited **over two months** for appointments.`,
+      },
+      {
+        heading: "NICOP online: fees reported for the Middle East",
+        body: `You can already apply for a NICOP through the Pak ID app. ProPakistani (July 2026) lists two fee zones for a new Smart NICOP:\n\n| Processing | Zone A: US and Europe | Zone B: Middle East and Africa | NADRA processing time |\n|---|---|---|---|\n| Normal | USD 39 | USD 20 | 31 days |\n| Urgent | USD 57 | USD 30 | 23 days |\n| Executive | USD 75 | USD 40 | 9 days |\n\nThat page does not list which countries sit in each zone. A February 2024 Pakistan Observer report put the **UAE and Saudi Arabia in Zone B at USD 20, 30 and 40**, which matches. Local service charges, currency conversion or delivery costs may apply, so **confirm the amount in the app before you pay**.`,
+      },
+      {
+        heading: "How to apply for a NICOP in the app",
+        body: `ProPakistani and TechJuice describe these steps for overseas applicants aged 18 and over:\n\n1. Download the official **NADRA Pak ID** app from Google Play or the App Store and check the publisher is NADRA.\n2. Create an account with email, mobile number and identity details.\n3. Choose **NICOP** and the type: fresh, renewal, modification or lost/reprint.\n4. Enter personal, parent, spouse, address, contact and passport or nationality details.\n5. Upload a photo that meets NADRA's rules.\n6. Complete **biometric verification**. Depending on the case this may need a parent or blood relative, or a visit to a registration centre.\n7. Upload the required documents.\n8. Complete **attestation or witness verification** if the app asks.\n9. Pay by debit or credit card, submit, and save the **tracking number**.\n\nProPakistani says a Pakistani passport is commonly used as proof but is **not stated as strictly required**. A foreign passport, residence permit or an undertaking verified by a Pakistani mission may be accepted depending on the case.`,
+      },
+      {
+        heading: "Passport services: what is and is not clear",
+        body: `The announcement says passport services will be available through Pak ID from 1 January 2027. The reports we found do **not** explain how a **first-time or renewal passport** will handle fingerprints and photographs abroad, what the **fees** will be, or how the **passport is delivered**. Until NADRA or the Passport Office publishes a process, use only the **Pak ID app and official sites**, and do not pay anyone for a \"special online passport slot\".`,
+      },
+      {
+        heading: "Expired NICOP warning",
+        body: `Khaleej Times (July 2026) reported that overseas Pakistanis travelling on foreign passports must carry a **valid NICOP** for visa-free entry into Pakistan, and that an **invalid or expired NICOP** may mean they are not allowed to enter. If yours expires soon, renew it **before** you travel, and before the January change adds new demand on the app.`,
       },
       {
         heading: "NADRA's warning about private agents",
-        body: `NADRA urged applicants to use **official offices and authorised online platforms**, including Pak ID. It warned against private firms that reportedly sell **preferential NICOP and passport appointments** in London for a fee while displaying government insignia, naming one company. NADRA says it has **authorised no such firms**, will **not take responsibility** for financial or data losses from unauthorised services, and that **legal action** is being started against them.\n\nThe lesson: **do not pay a third party for a "priority appointment"** unless NADRA or the embassy itself lists them.`,
+        body: `NADRA urged applicants to use **official offices and authorised online platforms**. It warned against private firms that reportedly sold **preferential NICOP and passport appointments** in London for a fee while displaying government insignia. NADRA says it has **authorised no such firms**, will **not take responsibility** for financial or data losses, and has begun **legal action**.\n\nThe lesson is simple: **do not pay a third party for a \"priority appointment\"** unless NADRA or the embassy itself lists them.`,
       },
       {
         heading: "What is still unclear",
-        body: `The report does **not** say:\n\n- the **eligibility, fees and step-by-step process** for the online passport and visa services,\n- whether the service is **only for the UAE** (the headline) or for **all overseas Pakistanis** (the body),\n- whether **biometric passport enrolment and delivery** will be fully online.\n\nUntil NADRA or the Ministry publishes a guide, treat the details as **announced, not yet confirmed**.`,
+        body: `- **Which two categories** stay open abroad (reports differ in detail, and the minister did not name them).\n- **Whether it applies to every country** from day one. Dawn names no countries.\n- **What \"visa-related services\" means** in practice. The reports do not say whether this covers visas for foreign nationals or services for Pakistanis.\n- **The date**: Business Recorder, Dawn and Daily Pakistan give 12 December for the announcement, Gulf Today 13 December.\n- **Fees and delivery** for passports through the app.\n\nThis guide will be updated after 1 January 2027 when official instructions appear.`,
       },
       {
         heading: "How to prepare",
-        body: `1. Bookmark **NADRA's official website and the Pak ID app** and avoid links sent over social media or messaging apps.\n2. Check your **CNIC/NICOP and passport expiry dates** and renew early.\n3. After 1 January 2027, read the **official instructions** before paying any fee.\n4. Report anyone offering a "guaranteed" or "priority" service in your name to NADRA.`,
+        body: `1. Install the **official NADRA Pak ID** app now and create your account while the load is low.\n2. Check your **NICOP, CNIC and passport expiry dates** and renew early.\n3. Keep clear scans of your documents, a recent photo and your **tracking number** for any pending application.\n4. Save the NADRA UAN **111-092-786** from NADRA's own channels.\n5. Ignore links on social media or messaging apps. Report anyone offering a \"guaranteed\" or \"priority\" service in your name to NADRA.`,
       },
     ],
   },
-
   {
     slug: "qatar-family-residence-visa-salary-documents-2026",
     title: "Qatar Family Residence Visa 2026: Salary, Documents, Steps",

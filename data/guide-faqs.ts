@@ -112,19 +112,19 @@ export const GUIDE_FAQS: Record<string, GuideFaq[]> = {
   ],
   "pak-id-online-passport-visa-services-overseas-pakistanis-2027": [
     {
-      question: "When do online passport and visa services start for overseas Pakistanis?",
+      question: "What changes for overseas Pakistanis on 1 January 2027?",
       answer:
-        "Interior Minister Mohsin Naqvi announced that passport, NICOP and visa services will be available through the Pak ID platform from 1 January 2027.",
+        "Business Recorder, Dawn and Daily Pakistan report that NADRA and passport offices abroad will stop routine public services from 1 January 2027 and move them to the Pak ID platform and app, keeping offices open only for two designated categories and emergency cases.",
     },
     {
-      question: "What are the fees and steps?",
+      question: "How much is a NICOP for Pakistanis in the Middle East?",
       answer:
-        "The announcement did not give eligibility, fees or step-by-step procedures, so treat the details as announced but not yet confirmed until NADRA publishes them.",
+        "ProPakistani (July 2026) lists Zone B (Middle East and Africa) at USD 20 normal, USD 30 urgent and USD 40 executive for a new Smart NICOP, with processing of 31, 23 and 9 days. Confirm the fee in the Pak ID app before paying.",
     },
     {
-      question: "Should I pay agents for priority NICOP or passport appointments?",
+      question: "Is there a NADRA helpline for overseas Pakistanis?",
       answer:
-        "NADRA warned against private firms selling preferential appointments, said it has authorised none, and urged people to use official offices and platforms such as Pak ID.",
+        "Dawn reports NADRA introduced a dedicated UAN, 111-092-786, and quadrupled its service agents in December 2026. Complaints can also be lodged by email, NADRA's online portal or the Pak ID app.",
     },
   ],
   "qatar-family-residence-visa-salary-documents-2026": [
