@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import { fitTitle, fitDescription } from "@/lib/seo";
 import EligibilityChecker from "@/components/EligibilityChecker";
 
 export const metadata: Metadata = {
-  title: "Free Visa Eligibility Checker — Check Your Visa Chances",
-  description: "Check your visa eligibility instantly. Our free visa eligibility checker analyzes your age, education, income, bank balance, English level, and travel history to estimate your chances of visa approval.",
+  title: { absolute: fitTitle("Visa Eligibility Checker: Check Your Chances") },
+  description: fitDescription("Free visa eligibility checker. Enter your age, education, income, funds and travel history to see an estimated approval score and what to improve."),
   alternates: { canonical: "https://visaprocessinfo.com/tools/eligibility-checker" },
 };
 
